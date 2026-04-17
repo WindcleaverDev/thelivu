@@ -1,0 +1,29 @@
+[project]
+name = "thelivu"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "bertopic>=0.17.4",
+    "chainlit>=2.11.0",
+    "chromadb>=1.5.7",
+    "curl-cffi>=0.15.0",
+    "fastapi>=0.135.3",
+    "google-genai>=1.72.0",
+    "google-generativeai>=0.8.6",
+    "groq>=1.1.2",
+    "hdbscan>=0.8.42",
+    "langgraph>=1.1.6",
+    "lxml>=6.0.2",
+    "pdfplumber>=0.11.9",
+    "python-dotenv>=1.2.2",
+    "rank-bm25>=0.2.2",
+    "requests>=2.33.1",
+    "scikit-learn>=1.8.0",
+    "sentence-transformers>=5.4.0",
+    "umap-learn>=0.5.12",
+    "uvicorn>=0.44.0",
+    "voyageai>=0.3.7",
+]

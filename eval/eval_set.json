@@ -1,0 +1,152 @@
+[
+  {
+    "id": "T001",
+    "query": "How has Parliament's discussion of coal changed since 1999?",
+    "query_type": "temporal",
+    "notes": "Should retrieve chunks spanning LS13-LS16 on coal policy"
+  },
+  {
+    "id": "T002",
+    "query": "Has the government's position on farmer suicides changed over 20 years?",
+    "query_type": "temporal",
+    "notes": "Should retrieve agriculture ministry chunks across multiple Lok Sabhas"
+  },
+  {
+    "id": "T003",
+    "query": "How has nuclear energy policy evolved across Lok Sabhas?",
+    "query_type": "temporal",
+    "notes": "Should retrieve atomic energy/power ministry chunks"
+  },
+  {
+    "id": "T004",
+    "query": "Has Parliament's attention to climate change grown over time?",
+    "query_type": "temporal",
+    "notes": "Should retrieve environment ministry chunks across all terms"
+  },
+  {
+    "id": "T005",
+    "query": "How did water scarcity discussions change between UPA and BJP terms?",
+    "query_type": "temporal",
+    "notes": "Should retrieve water resources chunks from LS13-16"
+  },
+  {
+    "id": "F001",
+    "query": "What did the government say about AIIMS expansion?",
+    "query_type": "factual",
+    "notes": "Should retrieve health ministry chunks about AIIMS"
+  },
+  {
+    "id": "F002",
+    "query": "How many jobs were created under MGNREGA?",
+    "query_type": "factual",
+    "notes": "Should retrieve rural development chunks mentioning MGNREGA employment figures"
+  },
+  {
+    "id": "F003",
+    "query": "What is the government's position on GM crops?",
+    "query_type": "factual",
+    "notes": "Should retrieve agriculture ministry chunks on genetically modified crops"
+  },
+  {
+    "id": "F004",
+    "query": "What has Parliament said about air quality monitoring?",
+    "query_type": "factual",
+    "notes": "Should retrieve environment ministry chunks on pollution monitoring"
+  },
+  {
+    "id": "F005",
+    "query": "What did ministers say about the Swachh Bharat Mission?",
+    "query_type": "factual",
+    "notes": "Should retrieve urban affairs/housing chunks on Swachh Bharat"
+  },
+  {
+    "id": "C001",
+    "query": "How did UPA and BJP approach renewable energy differently?",
+    "query_type": "comparative",
+    "notes": "Should retrieve new and renewable energy chunks across LS13-16"
+  },
+  {
+    "id": "C002",
+    "query": "How did UPA and BJP handle coal block allocation differently?",
+    "query_type": "comparative",
+    "notes": "Should retrieve coal ministry chunks from both government periods"
+  },
+  {
+    "id": "C003",
+    "query": "Compare UPA and BJP approaches to farmer loan waivers",
+    "query_type": "comparative",
+    "notes": "Should retrieve agriculture and finance chunks across governments"
+  },
+  {
+    "id": "C004",
+    "query": "How did environment policy differ between LS14 and LS16?",
+    "query_type": "comparative",
+    "notes": "Should retrieve environment chunks from LS14 and LS16 specifically"
+  },
+  {
+    "id": "C005",
+    "query": "How did forest rights policy change between governments?",
+    "query_type": "comparative",
+    "notes": "Should retrieve environment/tribal affairs chunks across Lok Sabhas"
+  },
+  {
+    "id": "E001",
+    "query": "What has Parliament discussed about floods?",
+    "query_type": "exploratory",
+    "notes": "Should retrieve water resources, agriculture, disaster management chunks"
+  },
+  {
+    "id": "E002",
+    "query": "What questions have MPs raised about pesticides?",
+    "query_type": "exploratory",
+    "notes": "Should retrieve agriculture ministry chunks on pesticide use"
+  },
+  {
+    "id": "E003",
+    "query": "What has Parliament said about electric vehicles?",
+    "query_type": "exploratory",
+    "notes": "Should retrieve transport, heavy industries chunks on EVs"
+  },
+  {
+    "id": "E004",
+    "query": "What have MPs asked about groundwater depletion?",
+    "query_type": "exploratory",
+    "notes": "Should retrieve water resources chunks on groundwater"
+  },
+  {
+    "id": "E005",
+    "query": "What has Parliament discussed about tiger conservation?",
+    "query_type": "exploratory",
+    "notes": "Should retrieve environment ministry chunks on Project Tiger"
+  },
+  {
+    "id": "FI001",
+    "query": "What did BJP MPs ask about privatisation?",
+    "query_type": "filtered",
+    "notes": "Should filter by party=BJP, retrieve finance/disinvestment chunks"
+  },
+  {
+    "id": "FI002",
+    "query": "What did MPs from Kerala ask about fishermen?",
+    "query_type": "filtered",
+    "notes": "Should filter by state=Kerala, retrieve agriculture/fisheries chunks"
+  },
+  {
+    "id": "FI003",
+    "query": "What questions did Tamil Nadu MPs ask about Cauvery water?",
+    "query_type": "filtered",
+    "notes": "Should filter by state=Tamil Nadu, retrieve water resources chunks"
+  },
+  {
+    "id": "FI004",
+    "query": "What did the Environment Ministry say about forest cover?",
+    "query_type": "filtered",
+    "notes": "Should filter by ministry=ENVIRONMENT AND FORESTS"
+  },
+  {
+    "id": "FI005",
+    "query": "What did Congress MPs ask about drought relief?",
+    "query_type": "filtered",
+    "notes": "Should filter by party=INC, retrieve agriculture chunks on drought"
+  }
+]

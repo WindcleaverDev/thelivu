@@ -1,0 +1,2537 @@
+{
+  "metadata": {
+    "judge_model": "llama-3.3-70b-versatile",
+    "embeddings": "all-MiniLM-L6-v2",
+    "top_k": 10,
+    "elapsed_s": 923.3
+  },
+  "aggregate": {
+    "mean_recall_at_10": 0.924,
+    "mean_mrr": 0.948,
+    "total_queries": 25,
+    "by_type": {
+      "temporal": {
+        "recall_at_10": 0.94,
+        "mrr": 1.0
+      },
+      "factual": {
+        "recall_at_10": 0.84,
+        "mrr": 1.0
+      },
+      "comparative": {
+        "recall_at_10": 0.88,
+        "mrr": 0.84
+      },
+      "exploratory": {
+        "recall_at_10": 1.0,
+        "mrr": 1.0
+      },
+      "filtered": {
+        "recall_at_10": 0.96,
+        "mrr": 0.9
+      }
+    }
+  },
+  "queries": [
+    {
+      "id": "T001",
+      "query": "How has Parliament's discussion of coal changed since 1999?",
+      "query_type": "temporal",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": null,
+        "lok_sabha_number": null,
+        "date_from": "1999-01-01",
+        "date_to": null,
+        "state": null,
+        "party": null
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": true,
+          "title": "REVISION OF COAL PRICES",
+          "ministry": "COAL",
+          "date": "2009-07-08",
+          "ls": "15"
+        },
+        {
+          "rank": 2,
+          "relevant": true,
+          "title": "CORRUPTION IN ALLOCATION OF COAL BLOCKS",
+          "ministry": "COAL",
+          "date": "2012-03-28",
+          "ls": "15"
+        },
+        {
+          "rank": 3,
+          "relevant": true,
+          "title": "CONSUMPTION OF COAL",
+          "ministry": "MINES",
+          "date": "2000-03-03",
+          "ls": "13"
+        },
+        {
+          "rank": 4,
+          "relevant": true,
+          "title": "ALLOCATION OF COAL TO PRIVATE PLAYERS",
+          "ministry": "COAL",
+          "date": "2004-08-20",
+          "ls": "14"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "Royalty Rates for Coal",
+          "ministry": "COAL",
+          "date": "2017-02-02",
+          "ls": "16"
+        },
+        {
+          "rank": 6,
+          "relevant": true,
+          "title": "REFORMS IN COAL SECTOR",
+          "ministry": "COAL",
+          "date": "2005-07-27",
+          "ls": "14"
+        },
+        {
+          "rank": 7,
+          "relevant": true,
+          "title": "SANKAR COMMITTEE REPORT ON COAL SECTOR REFORMS",
+          "ministry": "COAL",
+          "date": "2008-03-05",
+          "ls": "14"
+        },
+        {
+          "rank": 8,
+          "relevant": true,
+          "title": "DEMAND AND SUPPLY OF COAL",
+          "ministry": "COAL",
+          "date": "2001-04-17",
+          "ls": "13"
+        },
+        {
+          "rank": 9,
+          "relevant": true,
+          "title": "PROBLEMS OF COAL USE",
+          "ministry": "COAL",
+          "date": "2000-08-08",
+          "ls": "13"
+        },
+        {
+          "rank": 10,
+          "relevant": true,
+          "title": "REFORMS IN COAL SECTOR",
+          "ministry": "COAL",
+          "date": "2008-12-17",
+          "ls": "14"
+        }
+      ],
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "relevant_count": 10,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "T002",
+      "query": "Has the government's position on farmer suicides changed over 20 years?",
+      "query_type": "temporal",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": null,
+        "lok_sabha_number": null,
+        "date_from": null,
+        "date_to": null,
+        "state": null,
+        "party": null
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": true,
+          "title": "Agriculture and Farmers Welfare",
+          "ministry": "AGRICULTURE",
+          "date": "2018-12-11",
+          "ls": "16"
+        },
+        {
+          "rank": 2,
+          "relevant": true,
+          "title": "Farmers Suicides",
+          "ministry": "AGRICULTURE",
+          "date": "2019-02-05",
+          "ls": "16"
+        },
+        {
+          "rank": 3,
+          "relevant": true,
+          "title": "SUICIDE BY FARMERS",
+          "ministry": "AGRICULTURE",
+          "date": "2013-08-06",
+          "ls": "15"
+        },
+        {
+          "rank": 4,
+          "relevant": true,
+          "title": "SUICIDE BY FARMERS",
+          "ministry": "AGRICULTURE",
+          "date": "2008-10-20",
+          "ls": "14"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "Suicide by Farmers",
+          "ministry": "AGRICULTURE",
+          "date": "2017-07-18",
+          "ls": "16"
+        },
+        {
+          "rank": 6,
+          "relevant": true,
+          "title": "SUICIDE BY FARMERS",
+          "ministry": "AGRICULTURE",
+          "date": "2010-11-16",
+          "ls": "15"
+        },
+        {
+          "rank": 7,
+          "relevant": true,
+          "title": "FARMERS SUICIDE",
+          "ministry": "AGRICULTURE",
+          "date": "2011-08-02",
+          "ls": "15"
+        },
+        {
+          "rank": 8,
+          "relevant": true,
+          "title": "SUICIDE BY FARMERS",
+          "ministry": "AGRICULTURE",
+          "date": "2005-08-01",
+          "ls": "14"
+        },
+        {
+          "rank": 9,
+          "relevant": true,
+          "title": "SUICIDES BY FARMERS",
+          "ministry": "AGRICULTURE",
+          "date": "2000-11-27",
+          "ls": "13"
+        },
+        {
+          "rank": 10,
+          "relevant": true,
+          "title": "SUICIDE BY FARMERS",
+          "ministry": "AGRICULTURE",
+          "date": "2007-08-13",
+          "ls": "14"
+        }
+      ],
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "relevant_count": 10,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "T003",
+      "query": "How has nuclear energy policy evolved across Lok Sabhas?",
+      "query_type": "temporal",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": null,
+        "lok_sabha_number": null,
+        "date_from": null,
+        "date_to": null,
+        "state": null,
+        "party": null
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": true,
+          "title": "NUCLEAR POWER PROGRAMME",
+          "ministry": "ATOMIC ENERGY",
+          "date": "2005-04-20",
+          "ls": "14"
+        },
+        {
+          "rank": 2,
+          "relevant": true,
+          "title": "Nuclear Power Policy",
+          "ministry": "ATOMIC ENERGY",
+          "date": "2016-11-16",
+          "ls": "16"
+        },
+        {
+          "rank": 3,
+          "relevant": true,
+          "title": "SIGNING OF NON-PROLIFERATION TREATY",
+          "ministry": "ATOMIC ENERGY",
+          "date": "2009-07-08",
+          "ls": "15"
+        },
+        {
+          "rank": 4,
+          "relevant": true,
+          "title": "INTEGRATED ENERGY POLICY",
+          "ministry": "PLANNING",
+          "date": "2008-12-10",
+          "ls": "14"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "NUCLEAR POWER PROGRAMME",
+          "ministry": "ATOMIC ENERGY",
+          "date": "2001-12-12",
+          "ls": "13"
+        },
+        {
+          "rank": 6,
+          "relevant": true,
+          "title": "Cost Effectiveness of Nuclear Power Plants",
+          "ministry": "ATOMIC ENERGY",
+          "date": "2016-11-23",
+          "ls": "16"
+        },
+        {
+          "rank": 7,
+          "relevant": true,
+          "title": "PROGRESS OF NUCLEAR PROGRAMME",
+          "ministry": "ATOMIC ENERGY",
+          "date": "2002-12-04",
+          "ls": "13"
+        },
+        {
+          "rank": 8,
+          "relevant": true,
+          "title": "POLICY FOR URANIUM EXPLORATION",
+          "ministry": "ATOMIC ENERGY",
+          "date": "2006-07-26",
+          "ls": "14"
+        },
+        {
+          "rank": 9,
+          "relevant": true,
+          "title": "ATOMIC ENERGY PROGRAMME",
+          "ministry": "ATOMIC ENERGY",
+          "date": "2012-03-28",
+          "ls": "15"
+        },
+        {
+          "rank": 10,
+          "relevant": true,
+          "title": "Awareness Campaign on Nuclear Energy",
+          "ministry": "ATOMIC ENERGY",
+          "date": "2016-03-09",
+          "ls": "16"
+        }
+      ],
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "relevant_count": 10,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "T004",
+      "query": "Has Parliament's attention to climate change grown over time?",
+      "query_type": "temporal",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": null,
+        "lok_sabha_number": null,
+        "date_from": null,
+        "date_to": null,
+        "state": null,
+        "party": null
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": true,
+          "title": "CHANGE IN CLIMATE",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2001-03-19",
+          "ls": "13"
+        },
+        {
+          "rank": 2,
+          "relevant": true,
+          "title": "REPORT ON CLIMATE CHANGE",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2007-02-26",
+          "ls": "14"
+        },
+        {
+          "rank": 3,
+          "relevant": true,
+          "title": "Rise in Temperature",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2018-12-14",
+          "ls": "16"
+        },
+        {
+          "rank": 4,
+          "relevant": true,
+          "title": "INTERNATIONAL CIVIL SOCIETY COALITION ON CLIMATE CHANGE",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2008-04-30",
+          "ls": "14"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "CHANGE IN CLIMATE",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2001-03-19",
+          "ls": "13"
+        },
+        {
+          "rank": 6,
+          "relevant": true,
+          "title": "WORLD BANK REPORT ON CLIMATE CHANGE",
+          "ministry": "EARTH SCIENCES",
+          "date": "2010-12-08",
+          "ls": "15"
+        },
+        {
+          "rank": 7,
+          "relevant": true,
+          "title": "NATIONAL STRATEGY ON CLIMATE CHANGE",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2007-08-29",
+          "ls": "14"
+        },
+        {
+          "rank": 8,
+          "relevant": true,
+          "title": "GLOBAL CLIMATIC CHANGES",
+          "ministry": "SCIENCE AND TECHNOLOGY",
+          "date": "2001-04-24",
+          "ls": "13"
+        },
+        {
+          "rank": 9,
+          "relevant": true,
+          "title": "CLIMATE CHANGE",
+          "ministry": "EARTH SCIENCES",
+          "date": "2010-08-11",
+          "ls": "15"
+        },
+        {
+          "rank": 10,
+          "relevant": true,
+          "title": "IMPACT OF CLIMATE CHANGE ON ECONOMIC GROWTH",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2010-04-28",
+          "ls": "15"
+        }
+      ],
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "relevant_count": 10,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "T005",
+      "query": "How did water scarcity discussions change between UPA and BJP terms?",
+      "query_type": "temporal",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": null,
+        "lok_sabha_number": null,
+        "date_from": null,
+        "date_to": null,
+        "state": null,
+        "party": null
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": true,
+          "title": "SCARCITY OF WATER",
+          "ministry": "WATER RESOURCES",
+          "date": "2002-05-13",
+          "ls": "13"
+        },
+        {
+          "rank": 2,
+          "relevant": true,
+          "title": "WATER SCARCITY",
+          "ministry": "WATER RESOURCES",
+          "date": "2012-05-17",
+          "ls": "15"
+        },
+        {
+          "rank": 3,
+          "relevant": true,
+          "title": "SCARCITY OF DRINKING WATER IN DELHI",
+          "ministry": "HOUSING AND URBAN AFFAIRS",
+          "date": "2002-05-14",
+          "ls": "13"
+        },
+        {
+          "rank": 4,
+          "relevant": true,
+          "title": "WATER SCARCITY",
+          "ministry": "WATER RESOURCES",
+          "date": "2013-12-05",
+          "ls": "15"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "SCARCITY OF WATER",
+          "ministry": "WATER RESOURCES",
+          "date": "2002-07-15",
+          "ls": "13"
+        },
+        {
+          "rank": 6,
+          "relevant": false,
+          "title": "WATER SCARCITY IN BIHAR",
+          "ministry": "WATER RESOURCES",
+          "date": "2013-03-07",
+          "ls": "15"
+        },
+        {
+          "rank": 7,
+          "relevant": true,
+          "title": "WATER SCARCITY",
+          "ministry": "WATER RESOURCES",
+          "date": "2006-05-15",
+          "ls": "14"
+        },
+        {
+          "rank": 8,
+          "relevant": true,
+          "title": "Water Scarcity",
+          "ministry": "WATER RESOURCES, RIVER DEVELOPMENT AND GANAGA REJUVENATION",
+          "date": "2018-07-19",
+          "ls": "16"
+        },
+        {
+          "rank": 9,
+          "relevant": false,
+          "title": "WATER SCARCITY IN RAJASTHAN",
+          "ministry": "WATER RESOURCES, RIVER DEVELOPMENT AND GANAGA REJUVENATION",
+          "date": "2014-08-14",
+          "ls": "16"
+        },
+        {
+          "rank": 10,
+          "relevant": false,
+          "title": "WATER CRISIS IN ANDHRA PRADESH",
+          "ministry": "WATER RESOURCES",
+          "date": "2002-04-22",
+          "ls": "13"
+        }
+      ],
+      "recall_at_10": 0.7,
+      "mrr": 1.0,
+      "relevant_count": 7,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "F001",
+      "query": "What did the government say about AIIMS expansion?",
+      "query_type": "factual",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": "HEALTH AND FAMILY WELFARE",
+        "lok_sabha_number": null,
+        "date_from": null,
+        "date_to": null,
+        "state": null,
+        "party": null
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": true,
+          "title": "EXPANSION OF HEALTH SERVICES IN AIIMS",
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "date": "2007-11-28",
+          "ls": "14"
+        },
+        {
+          "rank": 2,
+          "relevant": true,
+          "title": "EXPANSION OF HEALTH SERVICES OF AIIMS",
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "date": "2006-05-17",
+          "ls": "14"
+        },
+        {
+          "rank": 3,
+          "relevant": false,
+          "title": "AIIMS Institutions",
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "date": "2018-12-21",
+          "ls": "16"
+        },
+        {
+          "rank": 4,
+          "relevant": true,
+          "title": "Status of AIIMS Like Institutions",
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "date": "2018-07-20",
+          "ls": "16"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "Setting up of AIIMS",
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "date": "2017-07-21",
+          "ls": "16"
+        },
+        {
+          "rank": 6,
+          "relevant": true,
+          "title": "Cost and Time overruns in Construction of New AIIMS",
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "date": "2018-12-28",
+          "ls": "16"
+        },
+        {
+          "rank": 7,
+          "relevant": true,
+          "title": "SETTING UP OF AIIMS LIKE HOSPITALS",
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "date": "2006-05-17",
+          "ls": "14"
+        },
+        {
+          "rank": 8,
+          "relevant": true,
+          "title": "Setting up of AIIMS like Institutions",
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "date": "2017-03-31",
+          "ls": "16"
+        },
+        {
+          "rank": 9,
+          "relevant": false,
+          "title": "AIIMS",
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "date": "2015-02-27",
+          "ls": "16"
+        },
+        {
+          "rank": 10,
+          "relevant": false,
+          "title": "Amendments in AIIMS",
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "date": "2018-07-20",
+          "ls": "16"
+        }
+      ],
+      "recall_at_10": 0.7,
+      "mrr": 1.0,
+      "relevant_count": 7,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "F002",
+      "query": "How many jobs were created under MGNREGA?",
+      "query_type": "factual",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": "RURAL DEVELOPMENT",
+        "lok_sabha_number": null,
+        "date_from": null,
+        "date_to": null,
+        "state": null,
+        "party": null
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": true,
+          "title": "Job Card Holders",
+          "ministry": "RURAL DEVELOPMENT",
+          "date": "2015-07-23",
+          "ls": "16"
+        },
+        {
+          "rank": 2,
+          "relevant": false,
+          "title": "Assessment of MGNREGS",
+          "ministry": "RURAL DEVELOPMENT",
+          "date": "2016-05-05",
+          "ls": "16"
+        },
+        {
+          "rank": 3,
+          "relevant": false,
+          "title": "Households Covered under MGNREGS",
+          "ministry": "RURAL DEVELOPMENT",
+          "date": "2017-08-03",
+          "ls": "16"
+        },
+        {
+          "rank": 4,
+          "relevant": true,
+          "title": "Targets Fixed for Works under MGNREGS",
+          "ministry": "RURAL DEVELOPMENT",
+          "date": "2018-07-26",
+          "ls": "16"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "Assessment of MGNREGS",
+          "ministry": "RURAL DEVELOPMENT",
+          "date": "2016-05-05",
+          "ls": "16"
+        },
+        {
+          "rank": 6,
+          "relevant": true,
+          "title": "Decline of Employment Opportunities under MGNREGS",
+          "ministry": "RURAL DEVELOPMENT",
+          "date": "2017-02-02",
+          "ls": "16"
+        },
+        {
+          "rank": 7,
+          "relevant": false,
+          "title": "MANDAYS UNDER MGNREGS",
+          "ministry": "RURAL DEVELOPMENT",
+          "date": "2012-03-29",
+          "ls": "15"
+        },
+        {
+          "rank": 8,
+          "relevant": true,
+          "title": "DEMAND OF EMPLOYMENT UNDER MGNREGS",
+          "ministry": "RURAL DEVELOPMENT",
+          "date": "2015-03-12",
+          "ls": "16"
+        },
+        {
+          "rank": 9,
+          "relevant": false,
+          "title": "PROJECTS UNDER MGNREGS",
+          "ministry": "RURAL DEVELOPMENT",
+          "date": "2013-05-02",
+          "ls": "15"
+        },
+        {
+          "rank": 10,
+          "relevant": false,
+          "title": "MGNREGS after Demonetisation",
+          "ministry": "RURAL DEVELOPMENT",
+          "date": "2017-02-02",
+          "ls": "16"
+        }
+      ],
+      "recall_at_10": 0.5,
+      "mrr": 1.0,
+      "relevant_count": 5,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "F003",
+      "query": "What is the government's position on GM crops?",
+      "query_type": "factual",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": null,
+        "lok_sabha_number": null,
+        "date_from": null,
+        "date_to": null,
+        "state": null,
+        "party": null
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": true,
+          "title": "Genetically Modified Crops",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2018-01-05",
+          "ls": "16"
+        },
+        {
+          "rank": 2,
+          "relevant": true,
+          "title": "DECLARATION OF GM FREE STATE",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2010-03-10",
+          "ls": "15"
+        },
+        {
+          "rank": 3,
+          "relevant": true,
+          "title": "GM Crops",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2017-02-07",
+          "ls": "16"
+        },
+        {
+          "rank": 4,
+          "relevant": true,
+          "title": "R D ON GM CROPS",
+          "ministry": "AGRICULTURE",
+          "date": "2015-02-24",
+          "ls": "16"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "GM FOODS",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2010-11-24",
+          "ls": "15"
+        },
+        {
+          "rank": 6,
+          "relevant": true,
+          "title": "LOCAL SEEDS",
+          "ministry": "AGRICULTURE",
+          "date": "2007-11-26",
+          "ls": "14"
+        },
+        {
+          "rank": 7,
+          "relevant": true,
+          "title": "R D ON GM CROPS",
+          "ministry": "AGRICULTURE",
+          "date": "2015-02-24",
+          "ls": "16"
+        },
+        {
+          "rank": 8,
+          "relevant": true,
+          "title": "GM CROPS",
+          "ministry": "AGRICULTURE",
+          "date": "2010-02-23",
+          "ls": "15"
+        },
+        {
+          "rank": 9,
+          "relevant": true,
+          "title": "POLICY ON GM CROP AND FOOD",
+          "ministry": "AGRICULTURE",
+          "date": "2003-04-07",
+          "ls": "13"
+        },
+        {
+          "rank": 10,
+          "relevant": true,
+          "title": "GM CROPS",
+          "ministry": "AGRICULTURE",
+          "date": "2014-02-11",
+          "ls": "15"
+        }
+      ],
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "relevant_count": 10,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "F004",
+      "query": "What has Parliament said about air quality monitoring?",
+      "query_type": "factual",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": null,
+        "lok_sabha_number": null,
+        "date_from": null,
+        "date_to": null,
+        "state": null,
+        "party": null
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": true,
+          "title": "Monitoring of Air Pollution",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2016-03-08",
+          "ls": "16"
+        },
+        {
+          "rank": 2,
+          "relevant": true,
+          "title": "Air Quality Index",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2016-08-02",
+          "ls": "16"
+        },
+        {
+          "rank": 3,
+          "relevant": true,
+          "title": "Air Quality",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2015-07-21",
+          "ls": "16"
+        },
+        {
+          "rank": 4,
+          "relevant": true,
+          "title": "Degraded Air/Water Quality",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2016-03-01",
+          "ls": "16"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "National Air Quality Index",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2016-03-01",
+          "ls": "16"
+        },
+        {
+          "rank": 6,
+          "relevant": true,
+          "title": "AIR POLLUTION",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2014-12-16",
+          "ls": "16"
+        },
+        {
+          "rank": 7,
+          "relevant": true,
+          "title": "Air Quality Index",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2016-03-08",
+          "ls": "16"
+        },
+        {
+          "rank": 8,
+          "relevant": true,
+          "title": "Air Quality",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2017-02-07",
+          "ls": "16"
+        },
+        {
+          "rank": 9,
+          "relevant": true,
+          "title": "AIR POLLUTION",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2009-02-18",
+          "ls": "14"
+        },
+        {
+          "rank": 10,
+          "relevant": true,
+          "title": "REPORTS ON AIR POLLUTION",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2014-11-26",
+          "ls": "16"
+        }
+      ],
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "relevant_count": 10,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "F005",
+      "query": "What did ministers say about the Swachh Bharat Mission?",
+      "query_type": "factual",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": null,
+        "lok_sabha_number": null,
+        "date_from": null,
+        "date_to": null,
+        "state": null,
+        "party": null
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": true,
+          "title": "Swachh Bharat Mission",
+          "ministry": "DRINKING WATER AND SANITATION",
+          "date": "2015-07-30",
+          "ls": "16"
+        },
+        {
+          "rank": 2,
+          "relevant": true,
+          "title": "Swachh Bharat Mission",
+          "ministry": "DRINKING WATER AND SANITATION",
+          "date": "2015-07-30",
+          "ls": "16"
+        },
+        {
+          "rank": 3,
+          "relevant": true,
+          "title": "Swachh Bharat Mission",
+          "ministry": "FINANCE",
+          "date": "2015-12-11",
+          "ls": "16"
+        },
+        {
+          "rank": 4,
+          "relevant": true,
+          "title": "Report on Swachh Bharat Mission",
+          "ministry": "HOUSING AND URBAN AFFAIRS",
+          "date": "2017-03-15",
+          "ls": "16"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "Drive for Swachh Bharat Funds",
+          "ministry": "HOUSING AND URBAN AFFAIRS",
+          "date": "2016-07-20",
+          "ls": "16"
+        },
+        {
+          "rank": 6,
+          "relevant": true,
+          "title": "Swachh Bharat Cess",
+          "ministry": "FINANCE",
+          "date": "2018-12-21",
+          "ls": "16"
+        },
+        {
+          "rank": 7,
+          "relevant": true,
+          "title": "SWACHH BHARAT MISSION",
+          "ministry": "HOUSING AND URBAN AFFAIRS",
+          "date": "2015-04-22",
+          "ls": "16"
+        },
+        {
+          "rank": 8,
+          "relevant": true,
+          "title": "SWACHH BHARAT MISSION",
+          "ministry": "HOUSING AND URBAN AFFAIRS",
+          "date": "2015-03-04",
+          "ls": "16"
+        },
+        {
+          "rank": 9,
+          "relevant": true,
+          "title": "SWACHH BHARAT MISSION",
+          "ministry": "HOUSING AND URBAN AFFAIRS",
+          "date": "2015-03-04",
+          "ls": "16"
+        },
+        {
+          "rank": 10,
+          "relevant": true,
+          "title": "Swachh Bharat Mission",
+          "ministry": "HOUSING AND URBAN AFFAIRS",
+          "date": "2016-04-27",
+          "ls": "16"
+        }
+      ],
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "relevant_count": 10,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "C001",
+      "query": "How did UPA and BJP approach renewable energy differently?",
+      "query_type": "comparative",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": null,
+        "lok_sabha_number": null,
+        "date_from": null,
+        "date_to": null,
+        "state": null,
+        "party": null
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": true,
+          "title": "RENEWABLE ENERGY POLICY",
+          "ministry": "NEW AND RENEWABLE ENERGY",
+          "date": "2010-11-19",
+          "ls": "15"
+        },
+        {
+          "rank": 2,
+          "relevant": true,
+          "title": "DEVELOPMENT OF RENEWABLE ENERGY",
+          "ministry": "NEW AND RENEWABLE ENERGY",
+          "date": "2002-03-14",
+          "ls": "13"
+        },
+        {
+          "rank": 3,
+          "relevant": true,
+          "title": "RENEWABLE ENERGY SOURCES",
+          "ministry": "NEW AND RENEWABLE ENERGY",
+          "date": "2005-08-05",
+          "ls": "14"
+        },
+        {
+          "rank": 4,
+          "relevant": true,
+          "title": "DEVELOPMENT OF RENEWABLE ENERGY SOURCES",
+          "ministry": "NEW AND RENEWABLE ENERGY",
+          "date": "2015-02-26",
+          "ls": "16"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "Production of Renewable Energy",
+          "ministry": "NEW AND RENEWABLE ENERGY",
+          "date": "2017-07-27",
+          "ls": "16"
+        },
+        {
+          "rank": 6,
+          "relevant": true,
+          "title": "Renewable Energy Sources",
+          "ministry": "NEW AND RENEWABLE ENERGY",
+          "date": "2017-03-23",
+          "ls": "16"
+        },
+        {
+          "rank": 7,
+          "relevant": true,
+          "title": "DEVELOPMENT OF NCES",
+          "ministry": "NEW AND RENEWABLE ENERGY",
+          "date": "2005-12-16",
+          "ls": "14"
+        },
+        {
+          "rank": 8,
+          "relevant": true,
+          "title": "PROMOTION OF RENEWABLE ENERGY",
+          "ministry": "NEW AND RENEWABLE ENERGY",
+          "date": "2014-02-21",
+          "ls": "15"
+        },
+        {
+          "rank": 9,
+          "relevant": true,
+          "title": "ASSESSMENT OF RENEWABLE ENERGY",
+          "ministry": "NEW AND RENEWABLE ENERGY",
+          "date": "2000-12-18",
+          "ls": "13"
+        },
+        {
+          "rank": 10,
+          "relevant": true,
+          "title": "RENEWABLE ENERGY SOURCES",
+          "ministry": "NEW AND RENEWABLE ENERGY",
+          "date": "2012-05-18",
+          "ls": "15"
+        }
+      ],
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "relevant_count": 10,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "C002",
+      "query": "How did UPA and BJP handle coal block allocation differently?",
+      "query_type": "comparative",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": null,
+        "lok_sabha_number": null,
+        "date_from": null,
+        "date_to": null,
+        "state": null,
+        "party": null
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": true,
+          "title": "COAL BLOCKS OF COAL INDIA LIMITED",
+          "ministry": "COAL",
+          "date": "2006-02-22",
+          "ls": "14"
+        },
+        {
+          "rank": 2,
+          "relevant": true,
+          "title": "ALLOCATION OF COAL BLOCKS",
+          "ministry": "COAL",
+          "date": "2012-12-04",
+          "ls": "15"
+        },
+        {
+          "rank": 3,
+          "relevant": true,
+          "title": "ALLOCATION OF COAL BLOCK FOR STATE OWNED COMPANIES",
+          "ministry": "COAL",
+          "date": "2008-03-12",
+          "ls": "14"
+        },
+        {
+          "rank": 4,
+          "relevant": true,
+          "title": "ALLOCATION OF COAL BLOCKS",
+          "ministry": "COAL",
+          "date": "2012-05-16",
+          "ls": "15"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "ALLOCATION OF COAL BLOCKS",
+          "ministry": "COAL",
+          "date": "2014-08-14",
+          "ls": "16"
+        },
+        {
+          "rank": 6,
+          "relevant": true,
+          "title": "ALLOCATION OF COAL BLOCKS IN MADHYA PRADESH",
+          "ministry": "COAL",
+          "date": "2013-08-27",
+          "ls": "15"
+        },
+        {
+          "rank": 7,
+          "relevant": true,
+          "title": "ALLOCATION OF COAL BLOCKS",
+          "ministry": "COAL",
+          "date": "2011-03-09",
+          "ls": "15"
+        },
+        {
+          "rank": 8,
+          "relevant": true,
+          "title": "ALLOCATION OF COAL BLOCKS",
+          "ministry": "COAL",
+          "date": "2015-03-12",
+          "ls": "16"
+        },
+        {
+          "rank": 9,
+          "relevant": true,
+          "title": "COAL ALLOCATION POLICY",
+          "ministry": "COAL",
+          "date": "2008-12-10",
+          "ls": "14"
+        },
+        {
+          "rank": 10,
+          "relevant": true,
+          "title": "DE ALLOCATION OF COAL BLOCKS",
+          "ministry": "COAL",
+          "date": "2013-02-26",
+          "ls": "15"
+        }
+      ],
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "relevant_count": 10,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "C003",
+      "query": "Compare UPA and BJP approaches to farmer loan waivers",
+      "query_type": "comparative",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": null,
+        "lok_sabha_number": null,
+        "date_from": null,
+        "date_to": null,
+        "state": null,
+        "party": null
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": true,
+          "title": "BENEFITS OF LOAN WAIVERS TO FARMERS",
+          "ministry": "FINANCE",
+          "date": "2003-08-22",
+          "ls": "13"
+        },
+        {
+          "rank": 2,
+          "relevant": true,
+          "title": "Farm Loan Waiver Scheme",
+          "ministry": "FINANCE",
+          "date": "2018-07-27",
+          "ls": "16"
+        },
+        {
+          "rank": 3,
+          "relevant": true,
+          "title": "LOAN WAIVER SCHEME",
+          "ministry": "FINANCE",
+          "date": "2012-12-07",
+          "ls": "15"
+        },
+        {
+          "rank": 4,
+          "relevant": true,
+          "title": "QUESTION WAIVING OF FARMERS LOAN",
+          "ministry": "FINANCE",
+          "date": "2012-03-23",
+          "ls": "15"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "CRITERIA FOR LOAN WAIVER",
+          "ministry": "AGRICULTURE",
+          "date": "2009-07-21",
+          "ls": "15"
+        },
+        {
+          "rank": 6,
+          "relevant": true,
+          "title": "Farm Loan Waivers",
+          "ministry": "FINANCE",
+          "date": "2017-12-15",
+          "ls": "16"
+        },
+        {
+          "rank": 7,
+          "relevant": true,
+          "title": "LOANS TO FARMERS",
+          "ministry": "AGRICULTURE",
+          "date": "2000-11-27",
+          "ls": "13"
+        },
+        {
+          "rank": 8,
+          "relevant": true,
+          "title": "LOAN TO FARMERS",
+          "ministry": "FINANCE",
+          "date": "2005-07-29",
+          "ls": "14"
+        },
+        {
+          "rank": 9,
+          "relevant": true,
+          "title": "Farm Loan Waiver Scheme",
+          "ministry": "FINANCE",
+          "date": "2018-02-02",
+          "ls": "16"
+        },
+        {
+          "rank": 10,
+          "relevant": true,
+          "title": "LOAN WAIVER FOR BIHAR AND ORISSA",
+          "ministry": "FINANCE",
+          "date": "2008-10-17",
+          "ls": "14"
+        }
+      ],
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "relevant_count": 10,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "C004",
+      "query": "How did environment policy differ between LS14 and LS16?",
+      "query_type": "comparative",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": "ENVIRONMENT AND FORESTS",
+        "lok_sabha_number": "14, 16",
+        "date_from": null,
+        "date_to": null,
+        "state": null,
+        "party": null
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": false,
+          "title": "NATIONAL ENVIRONMENT POLICY",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2008-03-19",
+          "ls": "14"
+        },
+        {
+          "rank": 2,
+          "relevant": false,
+          "title": "NEW ENVIRONMENT POLICY",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2006-07-24",
+          "ls": "14"
+        },
+        {
+          "rank": 3,
+          "relevant": false,
+          "title": "ENVIRONMENT POLICY ON POLLUTION",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2000-04-17",
+          "ls": "13"
+        },
+        {
+          "rank": 4,
+          "relevant": false,
+          "title": "ENVIRONMENTAL CHALLENGES",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2013-04-22",
+          "ls": "15"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "ENVIRIONMENTAL IMPACT ASSESSMENT POLICY",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2011-11-28",
+          "ls": "15"
+        },
+        {
+          "rank": 6,
+          "relevant": true,
+          "title": "VIOLATION OF ENVIRONMENTAL NORMS",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2011-03-07",
+          "ls": "15"
+        },
+        {
+          "rank": 7,
+          "relevant": true,
+          "title": "Environment Protection Act, 1986",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2015-12-15",
+          "ls": "16"
+        },
+        {
+          "rank": 8,
+          "relevant": false,
+          "title": "ENVIRONMENT PROTECTION PROJECTS",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2001-03-19",
+          "ls": "13"
+        },
+        {
+          "rank": 9,
+          "relevant": false,
+          "title": "IMPROVEMENT IN ENVIRONMENT BY PRIVATE SECTOR",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2000-08-07",
+          "ls": "13"
+        },
+        {
+          "rank": 10,
+          "relevant": true,
+          "title": "Relaxation in Environmental Laws",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2015-12-08",
+          "ls": "16"
+        }
+      ],
+      "recall_at_10": 0.4,
+      "mrr": 0.2,
+      "relevant_count": 4,
+      "first_relevant_rank": 5
+    },
+    {
+      "id": "C005",
+      "query": "How did forest rights policy change between governments?",
+      "query_type": "comparative",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": "TRIBAL AFFAIRS",
+        "lok_sabha_number": null,
+        "date_from": null,
+        "date_to": null,
+        "state": null,
+        "party": null
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": true,
+          "title": "FOREST RIGHTS ACT",
+          "ministry": "TRIBAL AFFAIRS",
+          "date": "2011-02-25",
+          "ls": "15"
+        },
+        {
+          "rank": 2,
+          "relevant": true,
+          "title": "Dilution of Forest Right Act",
+          "ministry": "TRIBAL AFFAIRS",
+          "date": "2016-07-25",
+          "ls": "16"
+        },
+        {
+          "rank": 3,
+          "relevant": true,
+          "title": "Joint Committee on Forest Rights Act",
+          "ministry": "TRIBAL AFFAIRS",
+          "date": "2015-12-21",
+          "ls": "16"
+        },
+        {
+          "rank": 4,
+          "relevant": true,
+          "title": "FOREST RIGHT ACT",
+          "ministry": "TRIBAL AFFAIRS",
+          "date": "2008-04-25",
+          "ls": "14"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "Amendment to Forest Rights Act",
+          "ministry": "TRIBAL AFFAIRS",
+          "date": "2016-07-18",
+          "ls": "16"
+        },
+        {
+          "rank": 6,
+          "relevant": true,
+          "title": "IMPLEMENTATION OF FOREST RIGHT ACT",
+          "ministry": "TRIBAL AFFAIRS",
+          "date": "2014-11-28",
+          "ls": "16"
+        },
+        {
+          "rank": 7,
+          "relevant": true,
+          "title": "IMPLEMENTATION OF FOREST RIGHTS ACT",
+          "ministry": "TRIBAL AFFAIRS",
+          "date": "2012-09-07",
+          "ls": "15"
+        },
+        {
+          "rank": 8,
+          "relevant": true,
+          "title": "FOREST RIGHTS ACT",
+          "ministry": "TRIBAL AFFAIRS",
+          "date": "2009-07-31",
+          "ls": "15"
+        },
+        {
+          "rank": 9,
+          "relevant": true,
+          "title": "Protection of Tribal Rights",
+          "ministry": "TRIBAL AFFAIRS",
+          "date": "2017-12-18",
+          "ls": "16"
+        },
+        {
+          "rank": 10,
+          "relevant": true,
+          "title": "FOREST RIGHTS ACT, 2006",
+          "ministry": "TRIBAL AFFAIRS",
+          "date": "2011-12-09",
+          "ls": "15"
+        }
+      ],
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "relevant_count": 10,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "E001",
+      "query": "What has Parliament discussed about floods?",
+      "query_type": "exploratory",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": null,
+        "lok_sabha_number": null,
+        "date_from": null,
+        "date_to": null,
+        "state": null,
+        "party": null
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": true,
+          "title": "STUDY ON FLOODS",
+          "ministry": "WATER RESOURCES",
+          "date": "2012-08-16",
+          "ls": "15"
+        },
+        {
+          "rank": 2,
+          "relevant": true,
+          "title": "HAVOC BY FLOODS",
+          "ministry": "AGRICULTURE",
+          "date": "2000-12-11",
+          "ls": "13"
+        },
+        {
+          "rank": 3,
+          "relevant": true,
+          "title": "PLAN FOR FLOOD CONTROL",
+          "ministry": "WATER RESOURCES",
+          "date": "2005-05-02",
+          "ls": "14"
+        },
+        {
+          "rank": 4,
+          "relevant": true,
+          "title": "FLOOD AFFECTED AREAS",
+          "ministry": "WATER RESOURCES",
+          "date": "2010-08-04",
+          "ls": "15"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "COMMITTEE ON FLOODS",
+          "ministry": "WATER RESOURCES",
+          "date": "2013-08-08",
+          "ls": "15"
+        },
+        {
+          "rank": 6,
+          "relevant": true,
+          "title": "FLOOD MANAGEMENT AND CONTROL",
+          "ministry": "WATER RESOURCES, RIVER DEVELOPMENT AND GANAGA REJUVENATION",
+          "date": "2015-03-05",
+          "ls": "16"
+        },
+        {
+          "rank": 7,
+          "relevant": true,
+          "title": "FLOOD CONTROL",
+          "ministry": "WATER RESOURCES",
+          "date": "2000-11-29",
+          "ls": "13"
+        },
+        {
+          "rank": 8,
+          "relevant": true,
+          "title": "FLOOD CONTROL",
+          "ministry": "WATER RESOURCES",
+          "date": "2000-08-16",
+          "ls": "13"
+        },
+        {
+          "rank": 9,
+          "relevant": true,
+          "title": "NATIONAL POLICY ON FLOOD CONTROL",
+          "ministry": "WATER RESOURCES",
+          "date": "2009-11-25",
+          "ls": "15"
+        },
+        {
+          "rank": 10,
+          "relevant": true,
+          "title": "FLOODS DUE TO CHOKING OF RESERVOIRS",
+          "ministry": "WATER RESOURCES",
+          "date": "2007-08-13",
+          "ls": "14"
+        }
+      ],
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "relevant_count": 10,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "E002",
+      "query": "What questions have MPs raised about pesticides?",
+      "query_type": "exploratory",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": null,
+        "lok_sabha_number": null,
+        "date_from": null,
+        "date_to": null,
+        "state": null,
+        "party": null
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": true,
+          "title": "Use of Pesticides",
+          "ministry": "AGRICULTURE",
+          "date": "2019-01-08",
+          "ls": "16"
+        },
+        {
+          "rank": 2,
+          "relevant": true,
+          "title": "Use of Pesticides",
+          "ministry": "AGRICULTURE",
+          "date": "2016-05-03",
+          "ls": "16"
+        },
+        {
+          "rank": 3,
+          "relevant": true,
+          "title": "PROBLEMS FACED BY PESTICIDE INDUSTRY",
+          "ministry": "CHEMICALS AND FERTILIZERS",
+          "date": "2003-03-04",
+          "ls": "13"
+        },
+        {
+          "rank": 4,
+          "relevant": true,
+          "title": "USE OF BANNED PESTICIDES",
+          "ministry": "AGRICULTURE",
+          "date": "2014-11-25",
+          "ls": "16"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "Excessive use of Pesticides",
+          "ministry": "AGRICULTURE",
+          "date": "2018-03-13",
+          "ls": "16"
+        },
+        {
+          "rank": 6,
+          "relevant": true,
+          "title": "EFFECTS OF PESTICIDES ON ENVIRONMENT",
+          "ministry": "CHEMICALS AND FERTILIZERS",
+          "date": "2002-08-06",
+          "ls": "13"
+        },
+        {
+          "rank": 7,
+          "relevant": true,
+          "title": "EFFECT OF PESTICIDES",
+          "ministry": "AGRICULTURE",
+          "date": "2014-08-12",
+          "ls": "16"
+        },
+        {
+          "rank": 8,
+          "relevant": true,
+          "title": "JUDICIOUS USE OF PESTICIDES",
+          "ministry": "AGRICULTURE",
+          "date": "2012-08-28",
+          "ls": "15"
+        },
+        {
+          "rank": 9,
+          "relevant": true,
+          "title": "JUDICIOUS USE OF PESTICIDES",
+          "ministry": "AGRICULTURE",
+          "date": "2010-08-03",
+          "ls": "15"
+        },
+        {
+          "rank": 10,
+          "relevant": true,
+          "title": "USE OF BANNED PESTICIDES",
+          "ministry": "AGRICULTURE",
+          "date": "2015-03-03",
+          "ls": "16"
+        }
+      ],
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "relevant_count": 10,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "E003",
+      "query": "What has Parliament said about electric vehicles?",
+      "query_type": "exploratory",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": null,
+        "lok_sabha_number": null,
+        "date_from": null,
+        "date_to": null,
+        "state": null,
+        "party": null
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": true,
+          "title": "Electric Vehicle Policy",
+          "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+          "date": "2018-03-15",
+          "ls": "16"
+        },
+        {
+          "rank": 2,
+          "relevant": true,
+          "title": "Electric Vehicles",
+          "ministry": "HEAVY INDUSTRIES AND PUBLIC ENTERPRISES",
+          "date": "2016-05-10",
+          "ls": "16"
+        },
+        {
+          "rank": 3,
+          "relevant": true,
+          "title": "ELECTRICITY DRIVEN VEHICLES",
+          "ministry": "HEAVY INDUSTRIES AND PUBLIC ENTERPRISES",
+          "date": "2012-05-03",
+          "ls": "15"
+        },
+        {
+          "rank": 4,
+          "relevant": true,
+          "title": "ELECTRIC OPERATED VEHICLES",
+          "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+          "date": "2002-04-17",
+          "ls": "13"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "Promotion of Electric Vehicles",
+          "ministry": "HEAVY INDUSTRIES AND PUBLIC ENTERPRISES",
+          "date": "2018-03-27",
+          "ls": "16"
+        },
+        {
+          "rank": 6,
+          "relevant": true,
+          "title": "Electric Vehicles",
+          "ministry": "HEAVY INDUSTRIES AND PUBLIC ENTERPRISES",
+          "date": "2018-12-11",
+          "ls": "16"
+        },
+        {
+          "rank": 7,
+          "relevant": true,
+          "title": "Promotion of Electric Vehicles",
+          "ministry": "HEAVY INDUSTRIES AND PUBLIC ENTERPRISES",
+          "date": "2018-01-02",
+          "ls": "16"
+        },
+        {
+          "rank": 8,
+          "relevant": true,
+          "title": "Formulation of Electric Vehicle Policy",
+          "ministry": "HEAVY INDUSTRIES AND PUBLIC ENTERPRISES",
+          "date": "2017-04-11",
+          "ls": "16"
+        },
+        {
+          "rank": 9,
+          "relevant": true,
+          "title": "Electric Vehicles Policy",
+          "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+          "date": "2018-02-08",
+          "ls": "16"
+        },
+        {
+          "rank": 10,
+          "relevant": true,
+          "title": "Electric Vehicles",
+          "ministry": "HEAVY INDUSTRIES AND PUBLIC ENTERPRISES",
+          "date": "2018-01-02",
+          "ls": "16"
+        }
+      ],
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "relevant_count": 10,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "E004",
+      "query": "What have MPs asked about groundwater depletion?",
+      "query_type": "exploratory",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": null,
+        "lok_sabha_number": null,
+        "date_from": null,
+        "date_to": null,
+        "state": null,
+        "party": null
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": true,
+          "title": "DEPLETION OF GROUNDWATER RESOURCES",
+          "ministry": "WATER RESOURCES",
+          "date": "2013-12-12",
+          "ls": "15"
+        },
+        {
+          "rank": 2,
+          "relevant": true,
+          "title": "Depleting Ground Water",
+          "ministry": "DRINKING WATER AND SANITATION",
+          "date": "2019-01-03",
+          "ls": "16"
+        },
+        {
+          "rank": 3,
+          "relevant": true,
+          "title": "DEPLETION OF WATER RESOURCES",
+          "ministry": "WATER RESOURCES",
+          "date": "2012-08-23",
+          "ls": "15"
+        },
+        {
+          "rank": 4,
+          "relevant": true,
+          "title": "Depletion in Groundwater Level",
+          "ministry": "WATER RESOURCES, RIVER DEVELOPMENT AND GANAGA REJUVENATION",
+          "date": "2016-02-25",
+          "ls": "16"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "DECLINE IN GROUNDWATER",
+          "ministry": "WATER RESOURCES",
+          "date": "2012-12-20",
+          "ls": "15"
+        },
+        {
+          "rank": 6,
+          "relevant": true,
+          "title": "DEPLETION IN GROUNDWATER LEVEL",
+          "ministry": "WATER RESOURCES",
+          "date": "2011-08-04",
+          "ls": "15"
+        },
+        {
+          "rank": 7,
+          "relevant": true,
+          "title": "DEPLETION OF DRINKING WATER",
+          "ministry": "RURAL DEVELOPMENT",
+          "date": "2002-04-23",
+          "ls": "13"
+        },
+        {
+          "rank": 8,
+          "relevant": true,
+          "title": "DEPLETION OF GROUND WATER LEVEL",
+          "ministry": "WATER RESOURCES",
+          "date": "2005-08-08",
+          "ls": "14"
+        },
+        {
+          "rank": 9,
+          "relevant": true,
+          "title": "GROUNDWATER FRAMEWORK LAWS",
+          "ministry": "WATER RESOURCES",
+          "date": "2012-08-16",
+          "ls": "15"
+        },
+        {
+          "rank": 10,
+          "relevant": true,
+          "title": "DEPLETION OF GROUND WATER LEVEL",
+          "ministry": "WATER RESOURCES",
+          "date": "2011-08-25",
+          "ls": "15"
+        }
+      ],
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "relevant_count": 10,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "E005",
+      "query": "What has Parliament discussed about tiger conservation?",
+      "query_type": "exploratory",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": null,
+        "lok_sabha_number": null,
+        "date_from": null,
+        "date_to": null,
+        "state": null,
+        "party": null
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": true,
+          "title": "CONSERVATION OF TIGERS",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2000-03-06",
+          "ls": "13"
+        },
+        {
+          "rank": 2,
+          "relevant": true,
+          "title": "CONSERVATION OF TIGERS",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2000-03-06",
+          "ls": "13"
+        },
+        {
+          "rank": 3,
+          "relevant": true,
+          "title": "REVIEW OF PROJECT TIGER",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2007-03-05",
+          "ls": "14"
+        },
+        {
+          "rank": 4,
+          "relevant": true,
+          "title": "POACHING OF TIGERS",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2015-02-24",
+          "ls": "16"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "Conservation of Tigers",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2018-12-21",
+          "ls": "16"
+        },
+        {
+          "rank": 6,
+          "relevant": true,
+          "title": "CONSERVATION OF NATURAL RESOURCES",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2006-05-22",
+          "ls": "14"
+        },
+        {
+          "rank": 7,
+          "relevant": true,
+          "title": "Conservation of Tigers",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2016-07-26",
+          "ls": "16"
+        },
+        {
+          "rank": 8,
+          "relevant": true,
+          "title": "TIGER CONSERVATION AUTHORITY",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2006-12-11",
+          "ls": "14"
+        },
+        {
+          "rank": 9,
+          "relevant": true,
+          "title": "NEW ECO-TOURISM POLICY",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2009-02-25",
+          "ls": "14"
+        },
+        {
+          "rank": 10,
+          "relevant": true,
+          "title": "Conference on Tiger Conservation",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2016-05-03",
+          "ls": "16"
+        }
+      ],
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "relevant_count": 10,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "FI001",
+      "query": "What did BJP MPs ask about privatisation?",
+      "query_type": "filtered",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": null,
+        "lok_sabha_number": null,
+        "date_from": null,
+        "date_to": null,
+        "state": null,
+        "party": "BJP"
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": true,
+          "title": "PRIVATISATION OF POWER PLANTS",
+          "ministry": "POWER",
+          "date": "2009-07-24",
+          "ls": "15"
+        },
+        {
+          "rank": 2,
+          "relevant": true,
+          "title": "Privatisation of Airports",
+          "ministry": "CIVIL AVIATION",
+          "date": "2016-02-25",
+          "ls": "16"
+        },
+        {
+          "rank": 3,
+          "relevant": true,
+          "title": "PRIVATISATION OF ACTIVITIES OF BSNL",
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "date": "2004-08-18",
+          "ls": "14"
+        },
+        {
+          "rank": 4,
+          "relevant": true,
+          "title": "PRIVATISATION OF AAI",
+          "ministry": "CIVIL AVIATION",
+          "date": "2003-08-04",
+          "ls": "13"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "PRIVATISATION OF FCI",
+          "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+          "date": "2015-02-24",
+          "ls": "16"
+        },
+        {
+          "rank": 6,
+          "relevant": true,
+          "title": "PRIVATISATION OF HYDEL POWER PROJECTS",
+          "ministry": "POWER",
+          "date": "2003-03-13",
+          "ls": "13"
+        },
+        {
+          "rank": 7,
+          "relevant": true,
+          "title": "PRIVATISATION OF HEALTH SERVICES",
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "date": "2000-12-20",
+          "ls": "13"
+        },
+        {
+          "rank": 8,
+          "relevant": true,
+          "title": "PRIVATISATION OF DEFENCE PROJECTS",
+          "ministry": "DEFENCE",
+          "date": "2005-03-17",
+          "ls": "14"
+        },
+        {
+          "rank": 9,
+          "relevant": true,
+          "title": "PRIVATISATION OF INTERNATIONAL AIRPORTS",
+          "ministry": "CIVIL AVIATION",
+          "date": "2011-08-10",
+          "ls": "15"
+        },
+        {
+          "rank": 10,
+          "relevant": true,
+          "title": "PRIVATISATION OF ORDNANCE DEPOTS",
+          "ministry": "DEFENCE",
+          "date": "2005-07-28",
+          "ls": "14"
+        }
+      ],
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "relevant_count": 10,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "FI002",
+      "query": "What did MPs from Kerala ask about fishermen?",
+      "query_type": "filtered",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": null,
+        "lok_sabha_number": null,
+        "date_from": null,
+        "date_to": null,
+        "state": "Kerala",
+        "party": null
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": true,
+          "title": "FINANCIAL ASSISTANCE FOR WELFARE OF FISHERMEN",
+          "ministry": "AGRICULTURE",
+          "date": "2000-05-03",
+          "ls": "13"
+        },
+        {
+          "rank": 2,
+          "relevant": true,
+          "title": "IMPORT OF FISH",
+          "ministry": "AGRICULTURE",
+          "date": "2007-12-03",
+          "ls": "14"
+        },
+        {
+          "rank": 3,
+          "relevant": true,
+          "title": "Assistance to Fishermen",
+          "ministry": "AGRICULTURE",
+          "date": "2018-03-13",
+          "ls": "16"
+        },
+        {
+          "rank": 4,
+          "relevant": true,
+          "title": "ASSISTANCE TO FISHERMEN",
+          "ministry": "AGRICULTURE",
+          "date": "2003-02-24",
+          "ls": "13"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "RIGHTS OF FISHERMEN LIVING IN COASTAL AREA",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2008-03-05",
+          "ls": "14"
+        },
+        {
+          "rank": 6,
+          "relevant": true,
+          "title": "FISHERMEN FACING PROBLEMS",
+          "ministry": "AGRICULTURE",
+          "date": "2004-12-20",
+          "ls": "14"
+        },
+        {
+          "rank": 7,
+          "relevant": true,
+          "title": "ADDITIONAL FACILITIES AT FISHING HARBOURS IN KERALA",
+          "ministry": "AGRICULTURE",
+          "date": "2003-08-18",
+          "ls": "13"
+        },
+        {
+          "rank": 8,
+          "relevant": true,
+          "title": "DEEP SEA FISHING POLICY",
+          "ministry": "AGRICULTURE",
+          "date": "2014-11-25",
+          "ls": "16"
+        },
+        {
+          "rank": 9,
+          "relevant": true,
+          "title": "FISHERY HARBOURS IN KERALA",
+          "ministry": "AGRICULTURE",
+          "date": "2009-12-01",
+          "ls": "15"
+        },
+        {
+          "rank": 10,
+          "relevant": true,
+          "title": "Traditional Fishing",
+          "ministry": "AGRICULTURE",
+          "date": "2016-11-29",
+          "ls": "16"
+        }
+      ],
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "relevant_count": 10,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "FI003",
+      "query": "What questions did Tamil Nadu MPs ask about Cauvery water?",
+      "query_type": "filtered",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": null,
+        "lok_sabha_number": null,
+        "date_from": null,
+        "date_to": null,
+        "state": "Tamil Nadu",
+        "party": null
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": true,
+          "title": "CAUVERY RIVER AUTHORITY",
+          "ministry": "WATER RESOURCES",
+          "date": "2012-08-09",
+          "ls": "15"
+        },
+        {
+          "rank": 2,
+          "relevant": true,
+          "title": "Sharing of Cauvery Water",
+          "ministry": "WATER RESOURCES, RIVER DEVELOPMENT AND GANAGA REJUVENATION",
+          "date": "2018-03-22",
+          "ls": "16"
+        },
+        {
+          "rank": 3,
+          "relevant": true,
+          "title": "CAUVERY ISSUE",
+          "ministry": "WATER RESOURCES",
+          "date": "2012-12-20",
+          "ls": "15"
+        },
+        {
+          "rank": 4,
+          "relevant": true,
+          "title": "RELEASE OF WATER FROM CAUVERY RIVER",
+          "ministry": "WATER RESOURCES",
+          "date": "2010-11-10",
+          "ls": "15"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "CAUVERY WATER DISPUTE",
+          "ministry": "WATER RESOURCES",
+          "date": "2012-03-29",
+          "ls": "15"
+        },
+        {
+          "rank": 6,
+          "relevant": true,
+          "title": "IMPACT OF NON RELEASE OF WATER IN CAUVERY",
+          "ministry": "AGRICULTURE",
+          "date": "2005-08-08",
+          "ls": "14"
+        },
+        {
+          "rank": 7,
+          "relevant": true,
+          "title": "CAUVERY WATER DISPUTES TRIBUNAL",
+          "ministry": "WATER RESOURCES",
+          "date": "2011-12-08",
+          "ls": "15"
+        },
+        {
+          "rank": 8,
+          "relevant": true,
+          "title": "CAUVERY WATER TO SOUTHERN STATES",
+          "ministry": "WATER RESOURCES",
+          "date": "2002-05-13",
+          "ls": "13"
+        },
+        {
+          "rank": 9,
+          "relevant": true,
+          "title": "INTER-STATE WATER DISPUTE",
+          "ministry": "WATER RESOURCES",
+          "date": "2000-05-10",
+          "ls": "13"
+        },
+        {
+          "rank": 10,
+          "relevant": true,
+          "title": "CHECK DAMS ACROSS CAUVERY",
+          "ministry": "WATER RESOURCES",
+          "date": "2012-05-17",
+          "ls": "15"
+        }
+      ],
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "relevant_count": 10,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "FI004",
+      "query": "What did the Environment Ministry say about forest cover?",
+      "query_type": "filtered",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": "ENVIRONMENT AND FORESTS",
+        "lok_sabha_number": null,
+        "date_from": null,
+        "date_to": null,
+        "state": null,
+        "party": null
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": false,
+          "title": "PROTECTION OF ENVIRONMENT",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2011-08-08",
+          "ls": "15"
+        },
+        {
+          "rank": 2,
+          "relevant": true,
+          "title": "Forest Cover",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2018-03-23",
+          "ls": "16"
+        },
+        {
+          "rank": 3,
+          "relevant": true,
+          "title": "INCREASE IN FOREST COVER",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2010-04-21",
+          "ls": "15"
+        },
+        {
+          "rank": 4,
+          "relevant": true,
+          "title": "FOREST COVER",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2011-08-01",
+          "ls": "15"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "INCREASE IN FOREST COVER",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2010-04-21",
+          "ls": "15"
+        },
+        {
+          "rank": 6,
+          "relevant": false,
+          "title": "EFFECTS OF MINING ON FOREST COVER",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2004-07-19",
+          "ls": "14"
+        },
+        {
+          "rank": 7,
+          "relevant": true,
+          "title": "INCREASE IN FOREST COVER",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2011-09-05",
+          "ls": "15"
+        },
+        {
+          "rank": 8,
+          "relevant": true,
+          "title": "AREA UNDER FOREST COVER",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2012-12-03",
+          "ls": "15"
+        },
+        {
+          "rank": 9,
+          "relevant": true,
+          "title": "Depleting Forest Coverage",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2018-01-05",
+          "ls": "16"
+        },
+        {
+          "rank": 10,
+          "relevant": true,
+          "title": "NORMS FOR FOREST COVER",
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "date": "2012-03-19",
+          "ls": "15"
+        }
+      ],
+      "recall_at_10": 0.8,
+      "mrr": 0.5,
+      "relevant_count": 8,
+      "first_relevant_rank": 2
+    },
+    {
+      "id": "FI005",
+      "query": "What did Congress MPs ask about drought relief?",
+      "query_type": "filtered",
+      "n_chunks": 10,
+      "filters_used": {
+        "ministry": null,
+        "lok_sabha_number": null,
+        "date_from": null,
+        "date_to": null,
+        "state": null,
+        "party": "INC"
+      },
+      "judgements": [
+        {
+          "rank": 1,
+          "relevant": true,
+          "title": "DISTRICT LEVEL MONITORING COMMITTEE FOR DROUGHT RELIEF",
+          "ministry": "AGRICULTURE",
+          "date": "2002-11-25",
+          "ls": "13"
+        },
+        {
+          "rank": 2,
+          "relevant": true,
+          "title": "ASSISTANCE FOR DROUGHT RELIEF",
+          "ministry": "AGRICULTURE",
+          "date": "2014-02-18",
+          "ls": "15"
+        },
+        {
+          "rank": 3,
+          "relevant": true,
+          "title": "ASSISTANCE FOR RELIEF OPERATION",
+          "ministry": "AGRICULTURE",
+          "date": "2001-08-09",
+          "ls": "13"
+        },
+        {
+          "rank": 4,
+          "relevant": true,
+          "title": "DROUGHT RELIEF MANAGEMENT",
+          "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+          "date": "2003-05-09",
+          "ls": "13"
+        },
+        {
+          "rank": 5,
+          "relevant": true,
+          "title": "ASSISTANCE TO FLOOD AFFECTED STATES",
+          "ministry": "HOME AFFAIRS",
+          "date": "2003-12-23",
+          "ls": "13"
+        },
+        {
+          "rank": 6,
+          "relevant": true,
+          "title": "ASSISTANCE TO KARNATAKA FOR DROUGHT RELIEF WORK",
+          "ministry": "AGRICULTURE",
+          "date": "2002-07-22",
+          "ls": "13"
+        },
+        {
+          "rank": 7,
+          "relevant": true,
+          "title": "ASSISTANCE FOR CROP LOSS",
+          "ministry": "AGRICULTURE",
+          "date": "2014-07-08",
+          "ls": "16"
+        },
+        {
+          "rank": 8,
+          "relevant": true,
+          "title": "DISCRIMINATION IN PROVIDING ASSISTANCE FOR DROUGHT",
+          "ministry": "AGRICULTURE",
+          "date": "2002-12-09",
+          "ls": "13"
+        },
+        {
+          "rank": 9,
+          "relevant": true,
+          "title": "NATIONAL DROUGHT POLICY",
+          "ministry": "AGRICULTURE",
+          "date": "2004-12-20",
+          "ls": "14"
+        },
+        {
+          "rank": 10,
+          "relevant": true,
+          "title": "DROUGHT SITUATION IN KARNATAKA",
+          "ministry": "AGRICULTURE",
+          "date": "2001-08-23",
+          "ls": "13"
+        }
+      ],
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "relevant_count": 10,
+      "first_relevant_rank": 1
+    }
+  ]
+}
