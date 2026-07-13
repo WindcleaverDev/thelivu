@@ -51,3 +51,10 @@ interview_prep.md
 .idea/
 *.swp
 *.swo
+
+# ---- Design test
+design_test/
+
+# ---- Frontend
+web/node_modules/
+web/dist/

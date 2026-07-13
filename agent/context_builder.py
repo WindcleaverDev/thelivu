@@ -2,14 +2,17 @@ from __future__ import annotations
 
 import logging
 
+from ingestion.source_links import load_matched_source_links
 from agent.state import GraphState
 
 logger = logging.getLogger(__name__)
 
 Q_TRUNCATE = 150   # max chars for the question line in context
 A_TRUNCATE = 600   # max chars for the answer block in context
+SOURCE_EXCERPT_LIMIT = 900
 
 SORT_CHRONOLOGICALLY = {"temporal", "comparative"}
+_MATCHED_SOURCE_LINKS = load_matched_source_links()
 
 
 def _truncate(text: str, limit: int) -> str:
@@ -53,6 +56,8 @@ def _format_chunk(index: int, chunk: dict) -> str:
 def _build_citation(index: int, chunk: dict) -> dict:
     """Build a structured citation dict from one chunk's metadata."""
     meta = chunk["metadata"]
+    display_text = meta.get("display_text", chunk.get("document", ""))
+    current_source_url = _MATCHED_SOURCE_LINKS.get(str(chunk.get("id") or ""), "")
     return {
         "index":            index,
         "title":            meta.get("title", ""),
@@ -63,8 +68,11 @@ def _build_citation(index: int, chunk: dict) -> dict:
         "party":            meta.get("party", ""),
         "state":            meta.get("state", ""),
         "question_type":    meta.get("question_type", ""),
-        "source_url":       meta.get("source_url", ""),
+        "source_url":       current_source_url,
+        "legacy_source_url": meta.get("legacy_source_url", ""),
+        "source_link_status": "matched" if current_source_url else "unresolved",
         "answer_length":    meta.get("answer_length", 0),
+        "excerpt":          _truncate(display_text, SOURCE_EXCERPT_LIMIT),
     }
 
 

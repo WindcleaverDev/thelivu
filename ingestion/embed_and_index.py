@@ -51,6 +51,8 @@ def sanitise_metadata(meta: dict, display_text: str, answer_length: int) -> dict
         "question_type":    str(meta.get("question_type") or ""),
         "lok_sabha_number": str(meta.get("lok_sabha_number") or ""),
         "source_url":       str(meta.get("source_url") or ""),
+        "legacy_source_url": str(meta.get("legacy_source_url") or ""),
+        "source_link_status": str(meta.get("source_link_status") or ""),
         "is_sub_chunk":     int(bool(meta.get("is_sub_chunk", False))),
         "sub_part":         str(meta.get("sub_part") or ""),
         "parent_id":        str(meta.get("parent_id") or ""),

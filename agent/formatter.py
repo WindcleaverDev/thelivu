@@ -8,9 +8,14 @@ from agent.state import GraphState
 logger = logging.getLogger(__name__)
 
 VERIFY_FOOTER = (
-    "─────────────────────────────────────────\n"
-    "To verify: search sansad.in/ls/questions with the MP name and date"
+    "-----------------------------------------\n"
+    "To verify: open the source URL where present, or search sansad.in/ls/questions with the MP name and date."
 )
+
+TRUST_NOTES = {
+    "low_confidence": "Note: The retrieved parliamentary records are limited, so treat this answer as a partial reading of the corpus.",
+    "no_data": "Note: No relevant parliamentary records were retrieved for this query.",
+}
 
 
 def _fmt_date(iso: str) -> str:
@@ -22,7 +27,7 @@ def _fmt_date(iso: str) -> str:
 
 
 def _format_citations_block(citations: list[dict]) -> str:
-    """Build a human-readable Sources block from chunk_citations; no URLs."""
+    """Build a human-readable Sources block from chunk_citations."""
     if not citations:
         return ""
 
@@ -36,10 +41,16 @@ def _format_citations_block(citations: list[dict]) -> str:
         mp_name  = c.get("mp_name", "?")
         party    = c.get("party", "?")
         state    = c.get("state", "?")
+        source   = c.get("source_url") or ""
+        excerpt  = c.get("excerpt") or ""
 
         lines.append(f"[{c['index']}] {title}")
         lines.append(f"    Ministry of {ministry.title()} | {date} | Lok Sabha {ls_num} | {q_type}")
         lines.append(f"    Asked by: {mp_name} ({party}, {state})")
+        if source:
+            lines.append(f"    Source: {source}")
+        if excerpt:
+            lines.append(f"    Excerpt: {excerpt}")
         lines.append("")
 
     lines.append(VERIFY_FOOTER)
@@ -49,15 +60,19 @@ def _format_citations_block(citations: list[dict]) -> str:
 async def format_response(state: GraphState) -> GraphState:
     """Build final_answer and citations_block from synthesiser output."""
     citations_block = _format_citations_block(state.get("chunk_citations", []))
+    final_answer = state.get("answer", "")
+    trust_note = TRUST_NOTES.get(state.get("guardrail_status", ""))
+    if trust_note and final_answer and trust_note not in final_answer:
+        final_answer = f"{trust_note}\n\n{final_answer}"
 
     logger.debug(
         "format_response: %d citations, final_answer %d chars",
         len(state.get("chunk_citations", [])),
-        len(state.get("answer", "")),
+        len(final_answer),
     )
 
     return {
         **state,
-        "final_answer":    state.get("answer", ""),
+        "final_answer":    final_answer,
         "citations_block": citations_block,
     }

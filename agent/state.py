@@ -6,6 +6,13 @@ from typing import Optional, TypedDict
 class GraphState(TypedDict):
     # Input
     query: str
+    original_query: str
+
+    # After validate_query / assess_retrieval
+    guardrail_status: str          # ok | blocked | no_data | low_confidence
+    guardrail_reason: str
+    guardrail_flags: list[str]
+    retrieval_confidence: str      # unknown | none | low | normal
 
     # After classify_query
     query_type: str                # temporal | factual | comparative | exploratory
@@ -17,6 +24,7 @@ class GraphState(TypedDict):
     chunks: list[dict]             # raw ChromaDB results
     retrieval_mode: str            # "dense+rerank"
     reranking_applied: bool        # always True in production
+    retrieval_fallbacks: list[str] # notes about relaxed retrieval filters
 
     # After build_context
     context: str                   # formatted context string for LLM
@@ -25,7 +33,7 @@ class GraphState(TypedDict):
     # After synthesise
     answer: str
     llm_used: str                  # "gemini-2.5-flash" or "groq-llama-3.3-70b"
-    fallback_reason: Optional[str] # set if Gemini failed
+    fallback_reason: Optional[str] # set if Groq failed and Gemini fallback was used
 
     # After format_response
     final_answer: str

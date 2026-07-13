@@ -28,9 +28,14 @@ def _build_log_record(result: GraphState, latency_ms: float) -> dict:
     return {
         "ts":                 datetime.now(timezone.utc).isoformat(),
         "query":              result.get("query", ""),
+        "original_query":     result.get("original_query", result.get("query", "")),
         "query_type":         result.get("query_type", ""),
         "filters":            filters,
         "classification_llm": result.get("classification_llm", ""),
+        "guardrail_status":   result.get("guardrail_status", ""),
+        "guardrail_reason":   result.get("guardrail_reason", ""),
+        "guardrail_flags":    result.get("guardrail_flags", []),
+        "retrieval_confidence": result.get("retrieval_confidence", ""),
         "n_chunks":           len(result.get("chunks", [])),
         "ls_sessions":        ls_sessions,
         "llm_used":           result.get("llm_used", ""),
@@ -57,9 +62,11 @@ async def run(query: str) -> GraphState:
     _append_log(record)
 
     logger.info(
-        "query=%r type=%s chunks=%d llm=%s fallback=%s latency=%.0fms",
+        "query=%r type=%s guardrail=%s confidence=%s chunks=%d llm=%s fallback=%s latency=%.0fms",
         record["query"][:60],
         record["query_type"],
+        record["guardrail_status"],
+        record["retrieval_confidence"],
         record["n_chunks"],
         record["llm_used"],
         record["fallback_reason"] or "none",

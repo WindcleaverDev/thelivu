@@ -49,6 +49,9 @@ async def on_message(message: cl.Message) -> None:
     finally:
         stream_token_cb.reset(token_ctx)
 
+    if result.get("llm_used") == "none":
+        await msg.stream_token(result.get("final_answer") or result.get("answer", ""))
+
     # Append LLM attribution footer and attach citations side panel.
     llm_info = f"*Answered by {result['llm_used']}*"
     if result.get("fallback_reason"):

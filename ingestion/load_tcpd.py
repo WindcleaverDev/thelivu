@@ -9,6 +9,8 @@ import re
 import sys
 from pathlib import Path
 
+from ingestion.source_links import resolve_current_source_url
+
 DATA_DIR    = Path(__file__).parent.parent / "data"
 TSV_PATH    = DATA_DIR / "raw" / "tcpd_ipd.tsv"
 CHUNKS_DIR  = DATA_DIR / "chunks"
@@ -194,6 +196,8 @@ def build_chunk(row: dict) -> dict:
     subject = row["subject"].strip()
     q = clean_question(row["question_text"])
     a = clean_answer(row["answer_text"])
+    legacy_source_url = row["link"].strip()
+    current_source_url, source_link_status = resolve_current_source_url(row["id"])
     return {
         "text": f"Q: {subject}\n{q}\nA: {a}",
         "metadata": {
@@ -206,7 +210,9 @@ def build_chunk(row: dict) -> dict:
             "constituency":     row["constituency"].strip(),
             "question_type":    row["question_type"].strip(),
             "lok_sabha_number": row["ls_number"].strip(),
-            "source_url":       row["link"].strip(),
+            "source_url":       current_source_url,
+            "legacy_source_url": legacy_source_url,
+            "source_link_status": source_link_status,
         },
     }
 

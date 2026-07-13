@@ -205,7 +205,7 @@ def print_report(results: list[dict], agg: dict) -> None:
     SEP = "─" * 60
     print()
     print("=" * 60)
-    print("THELIVU RAG EVALUATION — BASELINE (MiniLM + no reranking)")
+    print("THELIVU RAG EVALUATION — CURRENT RETRIEVER")
     print("=" * 60)
     print()
     print("Per-query results:")
