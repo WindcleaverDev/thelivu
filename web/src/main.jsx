@@ -1,9 +1,9 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { createRoot } from 'react-dom/client';
+import indiaMap from '@svg-maps/india';
 import {
   ArrowUpRight,
   BookOpen,
-  ChevronDown,
   Clock,
   ExternalLink,
   Landmark,
@@ -16,6 +16,7 @@ import './styles.css';
 
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'https://krishww-thelivu-api.hf.space';
 const COVERAGE = 'Lok Sabha 13-16 · 1999-2019';
+const EXPLORE_METRIC = { key: 'total_questions', label: 'Questions' };
 
 function Brand() {
   return (
@@ -34,22 +35,16 @@ function Brand() {
   );
 }
 
-function Navigation({ onHome, onAbout }) {
+function Navigation({ onHome, onExplore, onAbout }) {
   return (
     <nav className="nav">
       <button className="brand-button" onClick={onHome} aria-label="Go to search">
         <Brand />
       </button>
       <div className="nav-right">
-        <div className="nav-explore">
-          <button className="nav-link" type="button" aria-describedby="explore-status">
-            Explore <ChevronDown size={12} aria-hidden="true" />
-          </button>
-          <div className="explore-menu" id="explore-status">
-            <strong>Coming soon</strong>
-            <span>Ministry, member, topic, state, and session browsing will be added after the Q&A surface is stable.</span>
-          </div>
-        </div>
+        <button className="nav-link" type="button" onClick={onExplore}>
+          Explore
+        </button>
         <span className="nav-sep" aria-hidden="true" />
         <button className="nav-link" type="button" onClick={onAbout}>About</button>
       </div>
@@ -202,6 +197,391 @@ function AboutPage({ onHome }) {
             <p>Expanded corpus coverage, Explore pages, all-matching-record views, better filters, and possible conversational workflows.</p>
           </div>
         </aside>
+      </div>
+    </main>
+  );
+}
+
+function normaliseMapState(name) {
+  const aliases = {
+    'Andaman and Nicobar Islands': 'Andaman & Nicobar Islands',
+    'Dadra and Nagar Haveli': 'Dadra & Nagar Haveli',
+    'Daman and Diu': 'Daman & Diu',
+    'Jammu and Kashmir': 'Jammu & Kashmir',
+  };
+  return aliases[name] || name;
+}
+
+function formatNumber(value) {
+  return new Intl.NumberFormat('en-IN').format(value || 0);
+}
+
+function InfoTip({ text }) {
+  return (
+    <span className="info-tip" tabIndex="0" aria-label={text}>
+      i
+      <span role="tooltip">{text}</span>
+    </span>
+  );
+}
+
+function metricValue(state, metric) {
+  return state?.[metric] || 0;
+}
+
+function stateColor(value, max) {
+  if (!value || !max) return 'rgba(32, 74, 103, 0.92)';
+  const intensity = Math.max(0.22, Math.min(1, value / max));
+  const light = 34 + Math.round(intensity * 36);
+  const saturation = 62 + Math.round(intensity * 20);
+  return `hsl(204 ${saturation}% ${light}%)`;
+}
+
+function BarList({ items, labelKey = 'name', valueKey = 'count', maxItems = 3, compact = false }) {
+  const visible = items.slice(0, maxItems);
+  const max = Math.max(...visible.map((item) => item[valueKey] || 0), 1);
+  return (
+    <div className={compact ? 'explore-bars compact' : 'explore-bars'}>
+      {visible.map((item) => {
+        const label = item[labelKey] || item.ministry || item.mp_name;
+        const sub = item.party ? ` · ${item.party}` : item.lift ? ` · ${item.lift}x` : '';
+        return (
+          <div className="explore-bar-row" key={`${label}-${item[valueKey]}-${sub}`}>
+            <div className="explore-bar-label">
+              <span>{label}</span>
+              <small>{formatNumber(item[valueKey])}{sub}</small>
+            </div>
+            <div className="explore-bar-track">
+              <div
+                className="explore-bar-fill"
+                style={{ width: `${((item[valueKey] || 0) / max) * 100}%` }}
+              />
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+function LokSabhaBars({ values = {} }) {
+  const sessions = ['13', '14', '15', '16'];
+  const max = Math.max(...sessions.map((ls) => values[ls] || 0), 1);
+  return (
+    <div className="ls-bars">
+      {sessions.map((ls) => (
+        <div className="ls-bar" key={ls}>
+          <div className="ls-bar-track">
+            <div
+              className="ls-bar-fill"
+              style={{ height: `${((values[ls] || 0) / max) * 100}%` }}
+            />
+          </div>
+          <span>LS{ls}</span>
+          <strong>{formatNumber(values[ls] || 0)}</strong>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function YearSparkline({ values = {}, maxYears = 12 }) {
+  const years = Object.keys(values).filter((year) => year !== 'unknown').sort();
+  const visibleYears = years.slice(-maxYears);
+  const max = Math.max(...visibleYears.map((year) => values[year] || 0), 1);
+  const peakYear = visibleYears.reduce((peak, year) => (
+    (values[year] || 0) > (values[peak] || 0) ? year : peak
+  ), visibleYears[0] || '');
+  return (
+    <div className="year-pulse">
+      <div className="year-pulse-meta">
+        <span>{visibleYears[0]}</span>
+        <strong>{peakYear ? `${peakYear} peak · ${formatNumber(values[peakYear])}` : 'No yearly data'}</strong>
+        <span>{visibleYears[visibleYears.length - 1]}</span>
+      </div>
+      <div className="year-sparkline" aria-label="Questions by year">
+        {visibleYears.map((year) => (
+          <span
+            key={year}
+            title={`${year}: ${formatNumber(values[year])}`}
+            style={{ height: `${Math.max(8, ((values[year] || 0) / max) * 100)}%` }}
+          />
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function ActiveMps({ items = [], totalQuestions = 0 }) {
+  return (
+    <div className="active-mps">
+      {items.slice(0, 3).map((item, index) => {
+        const share = totalQuestions ? Math.round((item.count / totalQuestions) * 1000) / 10 : 0;
+        return (
+          <div className="active-mp-card" key={`${item.mp_name}-${item.party}-${item.count}`}>
+            <span className="mp-rank">{index + 1}</span>
+            <div>
+              <strong>{item.mp_name}</strong>
+              <span>{item.party || 'Party unavailable'}</span>
+            </div>
+            <em>{formatNumber(item.count)} q · {share}%</em>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+function mergeCountLists(states, key, labelKey) {
+  const counts = new Map();
+  states.forEach((state) => {
+    (state[key] || []).forEach((item) => {
+      const label = item[labelKey] || item.name;
+      if (!label) return;
+      const current = counts.get(label) || { ...item, [labelKey]: label, count: 0 };
+      current.count += item.count || 0;
+      counts.set(label, current);
+    });
+  });
+  return Array.from(counts.values()).sort((a, b) => b.count - a.count);
+}
+
+function buildOverallStats(states = []) {
+  if (!states.length) return null;
+  const byLokSabha = {};
+  const byYear = {};
+  const sourceCoverage = {};
+  states.forEach((state) => {
+    Object.entries(state.by_lok_sabha || {}).forEach(([key, value]) => {
+      byLokSabha[key] = (byLokSabha[key] || 0) + value;
+    });
+    Object.entries(state.by_year || {}).forEach(([key, value]) => {
+      byYear[key] = (byYear[key] || 0) + value;
+    });
+    Object.entries(state.source_coverage || {}).forEach(([key, value]) => {
+      sourceCoverage[key] = (sourceCoverage[key] || 0) + value;
+    });
+  });
+
+  const totalQuestions = states.reduce((sum, state) => sum + (state.total_questions || 0), 0);
+  return {
+    state: 'All India',
+    isOverall: true,
+    total_questions: totalQuestions,
+    starred_count: states.reduce((sum, state) => sum + (state.starred_count || 0), 0),
+    unstarred_count: states.reduce((sum, state) => sum + (state.unstarred_count || 0), 0),
+    unique_mps: states.reduce((sum, state) => sum + (state.unique_mps || 0), 0),
+    unique_ministries: Math.max(...states.map((state) => state.unique_ministries || 0), 0),
+    by_lok_sabha: byLokSabha,
+    by_year: byYear,
+    top_ministries: mergeCountLists(states, 'top_ministries', 'ministry'),
+    top_mps: [],
+    top_parties: mergeCountLists(states, 'top_parties', 'name'),
+    source_coverage: sourceCoverage,
+    over_indexed_ministries: mergeCountLists(states, 'over_indexed_ministries', 'ministry'),
+  };
+}
+
+function StatePanel({ state }) {
+  if (!state) {
+    return (
+      <aside className="state-panel empty">
+        <span className="section-kicker">Select a state</span>
+        <h2>Click the map to focus parliamentary attention by state.</h2>
+        <p>The selected state will stay sharp while the rest of India fades back.</p>
+      </aside>
+    );
+  }
+
+  const official = state.source_coverage?.matched || 0;
+  const sourceCoverage = state.total_questions ? Math.round((official / state.total_questions) * 1000) / 10 : 0;
+  const starredShare = state.total_questions ? Math.round((state.starred_count / state.total_questions) * 100) : 0;
+
+  return (
+    <aside
+      className="state-panel"
+      key={state.state}
+    >
+      <span className="section-kicker">{state.isOverall ? 'Overall view' : 'State focus'}</span>
+      <h2>{state.state}</h2>
+      <div className="stat-grid">
+        <div>
+          <strong>{formatNumber(state.total_questions)}</strong>
+          <span>questions</span>
+        </div>
+        <div>
+          <strong>{formatNumber(state.isOverall ? 37 : state.unique_mps)}</strong>
+          <span>{state.isOverall ? 'state buckets' : 'MPs'}</span>
+        </div>
+        <div>
+          <strong>{formatNumber(state.unique_ministries)}</strong>
+          <span>ministries</span>
+        </div>
+        <div>
+          <strong>{sourceCoverage}%</strong>
+          <span>
+            official links
+            <InfoTip text="Share of this state's records with a matched live Sansad eLibrary source URL." />
+          </span>
+        </div>
+      </div>
+
+      <div className="compact-insights">
+        <section className="panel-section split-card">
+          <h3>
+            Type
+            <InfoTip text="Starred questions are selected for oral answer in the House and can have supplementaries. Unstarred questions receive written answers." />
+          </h3>
+          <div className="split-meter">
+            <span style={{ width: `${starredShare}%` }} />
+          </div>
+          <div className="split-labels">
+            <span>{starredShare}% starred</span>
+            <span>{formatNumber(state.unstarred_count)} written</span>
+          </div>
+        </section>
+
+        <section className="panel-section pulse-card">
+          <h3>
+            Recent pulse
+            <InfoTip text="Compact year-by-year view for recent years in the current corpus." />
+          </h3>
+          <YearSparkline values={state.by_year} />
+        </section>
+      </div>
+
+      <section className="panel-section ls-compact-section">
+        <h3>
+          Lok Sabha terms
+          <InfoTip text="Question counts grouped by Lok Sabha term: LS13 through LS16 in the current corpus." />
+        </h3>
+        <LokSabhaBars values={state.by_lok_sabha} />
+      </section>
+
+      <div className="rank-grid">
+        <section className="panel-section">
+          <h3>
+            Top ministries
+            <InfoTip text={state.isOverall ? 'Ministries most frequently questioned across the state-attributed corpus.' : 'Ministries most frequently questioned by MPs from this state.'} />
+          </h3>
+          <BarList items={state.top_ministries} labelKey="ministry" compact />
+        </section>
+
+        <section className="panel-section">
+          <h3>
+            Distinctive
+            <InfoTip text={state.isOverall ? 'Ministries that stand out in aggregated state rows. Treat this as a broad signal, not a state comparison.' : 'Ministries that appear more often for this state than their national share of the corpus. Example: 1.5x means 50% higher than national average.'} />
+          </h3>
+          <BarList items={state.over_indexed_ministries} labelKey="ministry" compact />
+        </section>
+
+        <section className="panel-section wide">
+          <h3>
+            {state.isOverall ? 'Top parties' : 'Active MPs'}
+            <InfoTip text={state.isOverall ? 'Parties with the highest number of question records across the state-attributed corpus.' : "MPs from this state with the highest number of question records in the current corpus. The percent is their share of this state's question count."} />
+          </h3>
+          {state.isOverall ? (
+            <BarList items={state.top_parties} labelKey="name" maxItems={3} compact />
+          ) : (
+            <ActiveMps items={state.top_mps} totalQuestions={state.total_questions} />
+          )}
+        </section>
+      </div>
+    </aside>
+  );
+}
+
+function MapLegend({ maxMetric }) {
+  const label = EXPLORE_METRIC.label;
+  return (
+    <div className="map-legend" aria-label={`${label} color legend`}>
+      <div>
+        <span>Low</span>
+        <span>Questions</span>
+        <span>{formatNumber(maxMetric)}</span>
+      </div>
+      <div className="legend-ramp" />
+    </div>
+  );
+}
+
+function ExplorePage() {
+  const [stats, setStats] = useState(null);
+  const [selectedState, setSelectedState] = useState('Tamil Nadu');
+  const [hoveredState, setHoveredState] = useState('');
+  const metric = EXPLORE_METRIC.key;
+
+  useEffect(() => {
+    let active = true;
+    fetch('/explore/state_stats.json')
+      .then((response) => response.json())
+      .then((payload) => {
+        if (active) setStats(payload);
+      })
+      .catch(() => {
+        if (active) setStats({ states: [] });
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const statsByState = useMemo(() => {
+    const pairs = (stats?.states || []).map((state) => [state.state, state]);
+    return new Map(pairs);
+  }, [stats]);
+
+  const maxMetric = useMemo(
+    () => Math.max(...(stats?.states || []).map((state) => metricValue(state, metric)), 1),
+    [stats, metric],
+  );
+  const overallStats = useMemo(() => buildOverallStats(stats?.states || []), [stats]);
+  const selected = statsByState.get(selectedState);
+  const hovered = statsByState.get(hoveredState);
+  const panelState = selected || overallStats;
+
+  return (
+    <main className="explore-page">
+      <header className="explore-hero">
+        <div>
+          <span className="section-kicker">Explore · Where</span>
+          <h1>Where did parliamentary questions come from?</h1>
+          <p>State-level parliamentary attention across Lok Sabha 13-16. Click a state to focus it.</p>
+        </div>
+      </header>
+
+      <div className="explore-layout">
+        <section className={selectedState ? 'map-stage has-selection' : 'map-stage'}>
+          <div className="map-tooltip">
+            <strong>{hovered?.state || selected?.state || 'India'}</strong>
+            <span>{formatNumber(metricValue(hovered || selected || overallStats, metric))} questions</span>
+          </div>
+          <MapLegend maxMetric={maxMetric} />
+          <svg className="india-map" viewBox={indiaMap.viewBox} role="img" aria-label="India state question map">
+            {indiaMap.locations.map((location) => {
+              const stateName = normaliseMapState(location.name);
+              const state = statsByState.get(stateName);
+              const isSelected = selectedState === stateName;
+              return (
+                <path
+                  key={location.id}
+                  d={location.path}
+                  className={isSelected ? 'state-path selected' : 'state-path'}
+                  fill={stateColor(metricValue(state, metric), maxMetric)}
+                  onMouseEnter={() => setHoveredState(stateName)}
+                  onMouseLeave={() => setHoveredState('')}
+                  onClick={() => setSelectedState(isSelected ? '' : stateName)}
+                >
+                  <title>{stateName}</title>
+                </path>
+              );
+            })}
+          </svg>
+          <div className="map-note">
+            Multi-state questions count once for each represented state.
+          </div>
+        </section>
+        <StatePanel state={panelState} />
       </div>
     </main>
   );
@@ -394,12 +774,20 @@ function App() {
     setError('');
   }
 
+  function goExplore() {
+    setPage('explore');
+    setResult(null);
+    setError('');
+  }
+
   return (
     <div className={hasResult ? 'app has-result' : 'app'}>
       <div className="bg-glow" />
-      <Navigation onHome={goHome} onAbout={goAbout} />
+      <Navigation onHome={goHome} onExplore={goExplore} onAbout={goAbout} />
       {page === 'about' ? (
         <AboutPage onHome={goHome} />
+      ) : page === 'explore' ? (
+        <ExplorePage />
       ) : hasResult ? (
         <Workspace query={query} result={result} loading={loading} error={error} onSubmit={submitQuery} onHome={goHome} />
       ) : (

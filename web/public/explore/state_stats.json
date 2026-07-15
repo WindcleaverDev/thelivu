@@ -1,0 +1,6457 @@
+{
+  "version": 1,
+  "generated_from": "data/chunks/chunks.jsonl",
+  "total_records": 298173,
+  "state_count": 37,
+  "metrics": {
+    "total_questions": "Questions involving at least one MP from the state. Multi-state questions count once for each represented state.",
+    "over_indexed_ministries": "Ministries with at least 25 state records, ranked by state share divided by national share."
+  },
+  "states": [
+    {
+      "state": "Andaman & Nicobar Islands",
+      "total_questions": 856,
+      "starred_count": 38,
+      "unstarred_count": 818,
+      "unique_mps": 2,
+      "unique_ministries": 53,
+      "by_lok_sabha": {
+        "13": 109,
+        "14": 425,
+        "15": 221,
+        "16": 101
+      },
+      "by_year": {
+        "2000": 4,
+        "2001": 28,
+        "2002": 33,
+        "2003": 43,
+        "2004": 47,
+        "2005": 89,
+        "2006": 76,
+        "2007": 131,
+        "2008": 83,
+        "2009": 31,
+        "2010": 51,
+        "2011": 51,
+        "2012": 56,
+        "2013": 28,
+        "2014": 37,
+        "2015": 16,
+        "2016": 19,
+        "2017": 15,
+        "2018": 18
+      },
+      "top_ministries": [
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 119
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 61
+        },
+        {
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "count": 50
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 50
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 47
+        },
+        {
+          "ministry": "RURAL DEVELOPMENT",
+          "count": 36
+        },
+        {
+          "ministry": "CIVIL AVIATION",
+          "count": 28
+        },
+        {
+          "ministry": "HOUSING AND URBAN AFFAIRS",
+          "count": 26
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "BISHNU PADA RAY",
+          "party": "BJP",
+          "count": 431
+        },
+        {
+          "mp_name": "MANORANJAN BHAKTA",
+          "party": "INC",
+          "count": 425
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "BJP",
+          "count": 431
+        },
+        {
+          "name": "INC",
+          "count": 425
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 7,
+        "matched": 848,
+        "no_match": 1
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 119,
+          "share": 0.13902,
+          "national_share": 0.04623,
+          "lift": 3.01
+        },
+        {
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "count": 50,
+          "share": 0.05841,
+          "national_share": 0.03389,
+          "lift": 1.72
+        },
+        {
+          "ministry": "RURAL DEVELOPMENT",
+          "count": 36,
+          "share": 0.04206,
+          "national_share": 0.02548,
+          "lift": 1.65
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 61,
+          "share": 0.07126,
+          "national_share": 0.05107,
+          "lift": 1.4
+        },
+        {
+          "ministry": "POWER",
+          "count": 25,
+          "share": 0.02921,
+          "national_share": 0.02381,
+          "lift": 1.23
+        },
+        {
+          "ministry": "HOUSING AND URBAN AFFAIRS",
+          "count": 26,
+          "share": 0.03037,
+          "national_share": 0.02644,
+          "lift": 1.15
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 50,
+          "share": 0.05841,
+          "national_share": 0.05381,
+          "lift": 1.09
+        },
+        {
+          "ministry": "DEFENCE",
+          "count": 25,
+          "share": 0.02921,
+          "national_share": 0.02735,
+          "lift": 1.07
+        }
+      ]
+    },
+    {
+      "state": "Andhra Pradesh",
+      "total_questions": 40648,
+      "starred_count": 3608,
+      "unstarred_count": 37040,
+      "unique_mps": 134,
+      "unique_ministries": 59,
+      "by_lok_sabha": {
+        "13": 11865,
+        "14": 9259,
+        "15": 10271,
+        "16": 9253
+      },
+      "by_year": {
+        "1999": 16,
+        "2000": 2705,
+        "2001": 3210,
+        "2002": 3309,
+        "2003": 2573,
+        "2004": 1182,
+        "2005": 2447,
+        "2006": 1937,
+        "2007": 2036,
+        "2008": 1522,
+        "2009": 1901,
+        "2010": 2799,
+        "2011": 1854,
+        "2012": 2176,
+        "2013": 1494,
+        "2014": 1631,
+        "2015": 2337,
+        "2016": 2036,
+        "2017": 1611,
+        "2018": 1605,
+        "2019": 267
+      },
+      "top_ministries": [
+        {
+          "ministry": "FINANCE",
+          "count": 3540
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 2269
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 2261
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 2167
+        },
+        {
+          "ministry": "COMMERCE AND INDUSTRY",
+          "count": 1915
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 1840
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 1691
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 1665
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "ASADUDDIN OWAISI",
+          "party": "AIMIM",
+          "count": 2875
+        },
+        {
+          "mp_name": "UMMAREDDY VENKATESWARLU",
+          "party": "TDP",
+          "count": 1304
+        },
+        {
+          "mp_name": "YERRANNAIDU KINJARAPU",
+          "party": "TDP",
+          "count": 1194
+        },
+        {
+          "mp_name": "DR.MANDA JAGANNATH",
+          "party": "TDP",
+          "count": 1153
+        },
+        {
+          "mp_name": "SULTAN SALAHUDDIN OWAISI",
+          "party": "AIMIM",
+          "count": 1150
+        },
+        {
+          "mp_name": "AMBATI BRAHMANAIAH",
+          "party": "TDP",
+          "count": 1036
+        },
+        {
+          "mp_name": "M.V.V.S.MURTHY",
+          "party": "TDP",
+          "count": 1032
+        },
+        {
+          "mp_name": "RAYAPATI  SAMBASIVA RAO",
+          "party": "INC",
+          "count": 997
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "INC",
+          "count": 18421
+        },
+        {
+          "name": "TDP",
+          "count": 16003
+        },
+        {
+          "name": "AIMIM",
+          "count": 4025
+        },
+        {
+          "name": "TRS",
+          "count": 2678
+        },
+        {
+          "name": "YSRCP",
+          "count": 2264
+        },
+        {
+          "name": "BJP",
+          "count": 2023
+        },
+        {
+          "name": "CPI",
+          "count": 239
+        },
+        {
+          "name": "CPM",
+          "count": 99
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 307,
+        "matched": 40299,
+        "no_match": 42
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "COMMERCE AND INDUSTRY",
+          "count": 1915,
+          "share": 0.04711,
+          "national_share": 0.03414,
+          "lift": 1.38
+        },
+        {
+          "ministry": "DISINVESTMENT",
+          "count": 102,
+          "share": 0.00251,
+          "national_share": 0.00182,
+          "lift": 1.38
+        },
+        {
+          "ministry": "EXTERNAL AFFAIRS",
+          "count": 1136,
+          "share": 0.02795,
+          "national_share": 0.02044,
+          "lift": 1.37
+        },
+        {
+          "ministry": "OVERSEAS INDIAN AFFAIRS",
+          "count": 125,
+          "share": 0.00308,
+          "national_share": 0.00245,
+          "lift": 1.25
+        },
+        {
+          "ministry": "SPACE",
+          "count": 148,
+          "share": 0.00364,
+          "national_share": 0.00294,
+          "lift": 1.24
+        },
+        {
+          "ministry": "LAW AND JUSTICE",
+          "count": 628,
+          "share": 0.01545,
+          "national_share": 0.01258,
+          "lift": 1.23
+        },
+        {
+          "ministry": "SCIENCE AND TECHNOLOGY",
+          "count": 392,
+          "share": 0.00964,
+          "national_share": 0.00791,
+          "lift": 1.22
+        },
+        {
+          "ministry": "FINANCE",
+          "count": 3540,
+          "share": 0.08709,
+          "national_share": 0.07192,
+          "lift": 1.21
+        }
+      ]
+    },
+    {
+      "state": "Arunachal Pradesh",
+      "total_questions": 825,
+      "starred_count": 81,
+      "unstarred_count": 744,
+      "unique_mps": 6,
+      "unique_ministries": 55,
+      "by_lok_sabha": {
+        "13": 23,
+        "14": 385,
+        "15": 100,
+        "16": 317
+      },
+      "by_year": {
+        "2000": 14,
+        "2001": 3,
+        "2002": 6,
+        "2004": 45,
+        "2005": 72,
+        "2006": 58,
+        "2007": 117,
+        "2008": 79,
+        "2009": 29,
+        "2010": 31,
+        "2011": 15,
+        "2012": 27,
+        "2013": 12,
+        "2014": 47,
+        "2015": 79,
+        "2016": 58,
+        "2017": 72,
+        "2018": 54,
+        "2019": 7
+      },
+      "top_ministries": [
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 84
+        },
+        {
+          "ministry": "FINANCE",
+          "count": 52
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 39
+        },
+        {
+          "ministry": "CIVIL AVIATION",
+          "count": 37
+        },
+        {
+          "ministry": "POWER",
+          "count": 34
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 34
+        },
+        {
+          "ministry": "RURAL DEVELOPMENT",
+          "count": 34
+        },
+        {
+          "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+          "count": 34
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "NINONG ERING",
+          "party": "INC",
+          "count": 343
+        },
+        {
+          "mp_name": "KHIREN RIJIJU",
+          "party": "BJP",
+          "count": 281
+        },
+        {
+          "mp_name": "TAPIR GAO",
+          "party": "BJP",
+          "count": 105
+        },
+        {
+          "mp_name": "TAKAM SANJOY",
+          "party": "INC",
+          "count": 74
+        },
+        {
+          "mp_name": "JARBOM GAMLIN",
+          "party": "INC",
+          "count": 12
+        },
+        {
+          "mp_name": "WANGCHA RAJKUMAR",
+          "party": "INC",
+          "count": 11
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "INC",
+          "count": 440
+        },
+        {
+          "name": "BJP",
+          "count": 386
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 1,
+        "matched": 823,
+        "no_match": 1
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 84,
+          "share": 0.10182,
+          "national_share": 0.04623,
+          "lift": 2.2
+        },
+        {
+          "ministry": "POWER",
+          "count": 34,
+          "share": 0.04121,
+          "national_share": 0.02381,
+          "lift": 1.73
+        },
+        {
+          "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+          "count": 34,
+          "share": 0.04121,
+          "national_share": 0.02511,
+          "lift": 1.64
+        },
+        {
+          "ministry": "RURAL DEVELOPMENT",
+          "count": 34,
+          "share": 0.04121,
+          "national_share": 0.02548,
+          "lift": 1.62
+        },
+        {
+          "ministry": "EXTERNAL AFFAIRS",
+          "count": 26,
+          "share": 0.03152,
+          "national_share": 0.02044,
+          "lift": 1.54
+        },
+        {
+          "ministry": "CIVIL AVIATION",
+          "count": 37,
+          "share": 0.04485,
+          "national_share": 0.03128,
+          "lift": 1.43
+        },
+        {
+          "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+          "count": 29,
+          "share": 0.03515,
+          "national_share": 0.02827,
+          "lift": 1.24
+        },
+        {
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "count": 32,
+          "share": 0.03879,
+          "national_share": 0.03389,
+          "lift": 1.14
+        }
+      ]
+    },
+    {
+      "state": "Assam",
+      "total_questions": 5945,
+      "starred_count": 336,
+      "unstarred_count": 5609,
+      "unique_mps": 36,
+      "unique_ministries": 56,
+      "by_lok_sabha": {
+        "13": 1005,
+        "14": 1697,
+        "15": 1229,
+        "16": 2014
+      },
+      "by_year": {
+        "1999": 1,
+        "2000": 310,
+        "2001": 181,
+        "2002": 287,
+        "2003": 219,
+        "2004": 265,
+        "2005": 482,
+        "2006": 285,
+        "2007": 349,
+        "2008": 285,
+        "2009": 112,
+        "2010": 264,
+        "2011": 291,
+        "2012": 340,
+        "2013": 260,
+        "2014": 230,
+        "2015": 462,
+        "2016": 454,
+        "2017": 369,
+        "2018": 416,
+        "2019": 83
+      },
+      "top_ministries": [
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 499
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 336
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 279
+        },
+        {
+          "ministry": "COMMERCE AND INDUSTRY",
+          "count": 265
+        },
+        {
+          "ministry": "FINANCE",
+          "count": 261
+        },
+        {
+          "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+          "count": 259
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 257
+        },
+        {
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "count": 240
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "MONI KUMAR SUBBA",
+          "party": "INC",
+          "count": 909
+        },
+        {
+          "mp_name": "BADRUDDIN AJMAL",
+          "party": "AUDF",
+          "count": 508
+        },
+        {
+          "mp_name": "DR. ARUN KUMAR SARMAH",
+          "party": "AGP",
+          "count": 417
+        },
+        {
+          "mp_name": "BADRUDDIN AJMAL",
+          "party": "AIUDF",
+          "count": 407
+        },
+        {
+          "mp_name": "SUSHMITA DEV",
+          "party": "INC",
+          "count": 312
+        },
+        {
+          "mp_name": "GOURAV GOGOI",
+          "party": "INC",
+          "count": 300
+        },
+        {
+          "mp_name": "SIRAJ UDDIN AJMAL",
+          "party": "AIUDF",
+          "count": 275
+        },
+        {
+          "mp_name": "RAMEN DEKA",
+          "party": "BJP",
+          "count": 274
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "INC",
+          "count": 2383
+        },
+        {
+          "name": "BJP",
+          "count": 1258
+        },
+        {
+          "name": "AIUDF",
+          "count": 917
+        },
+        {
+          "name": "AGP",
+          "count": 687
+        },
+        {
+          "name": "AUDF",
+          "count": 508
+        },
+        {
+          "name": "IND",
+          "count": 193
+        },
+        {
+          "name": "BOPF",
+          "count": 100
+        },
+        {
+          "name": "CPI(ML)(L)",
+          "count": 58
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 33,
+        "matched": 5904,
+        "no_match": 8
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "DEVELOPMENT OF NORTH EASTERN REGION",
+          "count": 154,
+          "share": 0.0259,
+          "national_share": 0.00149,
+          "lift": 17.4
+        },
+        {
+          "ministry": "MINORITY AFFAIRS",
+          "count": 60,
+          "share": 0.01009,
+          "national_share": 0.00431,
+          "lift": 2.34
+        },
+        {
+          "ministry": "WATER RESOURCES, RIVER DEVELOPMENT AND GANAGA REJUVENATION",
+          "count": 75,
+          "share": 0.01262,
+          "national_share": 0.00562,
+          "lift": 2.24
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 499,
+          "share": 0.08394,
+          "national_share": 0.04623,
+          "lift": 1.82
+        },
+        {
+          "ministry": "WATER RESOURCES",
+          "count": 157,
+          "share": 0.02641,
+          "national_share": 0.01559,
+          "lift": 1.69
+        },
+        {
+          "ministry": "TRIBAL AFFAIRS",
+          "count": 82,
+          "share": 0.01379,
+          "national_share": 0.0087,
+          "lift": 1.58
+        },
+        {
+          "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+          "count": 259,
+          "share": 0.04357,
+          "national_share": 0.02827,
+          "lift": 1.54
+        },
+        {
+          "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+          "count": 28,
+          "share": 0.00471,
+          "national_share": 0.00307,
+          "lift": 1.53
+        }
+      ]
+    },
+    {
+      "state": "Bihar",
+      "total_questions": 34739,
+      "starred_count": 3380,
+      "unstarred_count": 31359,
+      "unique_mps": 136,
+      "unique_ministries": 59,
+      "by_lok_sabha": {
+        "13": 11101,
+        "14": 5676,
+        "15": 10730,
+        "16": 7232
+      },
+      "by_year": {
+        "1999": 22,
+        "2000": 3221,
+        "2001": 2880,
+        "2002": 2780,
+        "2003": 2157,
+        "2004": 1255,
+        "2005": 1581,
+        "2006": 1033,
+        "2007": 941,
+        "2008": 835,
+        "2009": 1081,
+        "2010": 2664,
+        "2011": 2098,
+        "2012": 2697,
+        "2013": 1999,
+        "2014": 1385,
+        "2015": 1583,
+        "2016": 1712,
+        "2017": 1177,
+        "2018": 1417,
+        "2019": 221
+      },
+      "top_ministries": [
+        {
+          "ministry": "FINANCE",
+          "count": 2913
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 2222
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 1939
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 1930
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 1929
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 1666
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 1400
+        },
+        {
+          "ministry": "PETROLEUM AND NATURAL GAS",
+          "count": 1301
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "PRABHUNATH SINGH",
+          "party": "JD(U)",
+          "count": 1430
+        },
+        {
+          "mp_name": "RAMA DEVI",
+          "party": "BJP",
+          "count": 1202
+        },
+        {
+          "mp_name": "RAGHUVANSH PRASAD SINGH",
+          "party": "RJD",
+          "count": 1139
+        },
+        {
+          "mp_name": "SHYAMA SINGH",
+          "party": "INC",
+          "count": 962
+        },
+        {
+          "mp_name": "RAJO SINGH",
+          "party": "INC",
+          "count": 960
+        },
+        {
+          "mp_name": "RADHA MOHAN SINGH",
+          "party": "BJP",
+          "count": 893
+        },
+        {
+          "mp_name": "BHOLA SINGH",
+          "party": "BJP",
+          "count": 844
+        },
+        {
+          "mp_name": "RAVINDRA KUMAR PANDEY",
+          "party": "BJP",
+          "count": 799
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "BJP",
+          "count": 13951
+        },
+        {
+          "name": "JD(U)",
+          "count": 12564
+        },
+        {
+          "name": "RJD",
+          "count": 6276
+        },
+        {
+          "name": "INC",
+          "count": 2839
+        },
+        {
+          "name": "IND",
+          "count": 1905
+        },
+        {
+          "name": "LJP",
+          "count": 499
+        },
+        {
+          "name": "JP",
+          "count": 474
+        },
+        {
+          "name": "CPM",
+          "count": 286
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 210,
+        "matched": 34503,
+        "no_match": 26
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
+          "count": 717,
+          "share": 0.02064,
+          "national_share": 0.01175,
+          "lift": 1.76
+        },
+        {
+          "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+          "count": 1226,
+          "share": 0.03529,
+          "national_share": 0.02511,
+          "lift": 1.41
+        },
+        {
+          "ministry": "PLANNING",
+          "count": 432,
+          "share": 0.01244,
+          "national_share": 0.00978,
+          "lift": 1.27
+        },
+        {
+          "ministry": "STATISTICS AND PROGRAMME IMPLEMENTATION",
+          "count": 132,
+          "share": 0.0038,
+          "national_share": 0.00302,
+          "lift": 1.26
+        },
+        {
+          "ministry": "HOUSING AND URBAN AFFAIRS",
+          "count": 1146,
+          "share": 0.03299,
+          "national_share": 0.02644,
+          "lift": 1.25
+        },
+        {
+          "ministry": "COAL",
+          "count": 594,
+          "share": 0.0171,
+          "national_share": 0.01404,
+          "lift": 1.22
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 1939,
+          "share": 0.05582,
+          "national_share": 0.04623,
+          "lift": 1.21
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 2222,
+          "share": 0.06396,
+          "national_share": 0.05381,
+          "lift": 1.19
+        }
+      ]
+    },
+    {
+      "state": "Chandigarh",
+      "total_questions": 1123,
+      "starred_count": 90,
+      "unstarred_count": 1033,
+      "unique_mps": 3,
+      "unique_ministries": 56,
+      "by_lok_sabha": {
+        "13": 423,
+        "14": 107,
+        "15": 26,
+        "16": 567
+      },
+      "by_year": {
+        "2000": 108,
+        "2001": 101,
+        "2002": 117,
+        "2003": 95,
+        "2004": 43,
+        "2005": 66,
+        "2013": 17,
+        "2014": 41,
+        "2015": 130,
+        "2016": 104,
+        "2017": 111,
+        "2018": 148,
+        "2019": 42
+      },
+      "top_ministries": [
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 106
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 84
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 79
+        },
+        {
+          "ministry": "FINANCE",
+          "count": 68
+        },
+        {
+          "ministry": "HOUSING AND URBAN AFFAIRS",
+          "count": 66
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 58
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 55
+        },
+        {
+          "ministry": "INFORMATION AND BROADCASTING",
+          "count": 41
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "PAWAN KUMAR BANSAL",
+          "party": "INC",
+          "count": 556
+        },
+        {
+          "mp_name": "KIRRON KHER",
+          "party": "BJP",
+          "count": 335
+        },
+        {
+          "mp_name": "RAMESH CHANDER",
+          "party": "IND",
+          "count": 235
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "INC",
+          "count": 556
+        },
+        {
+          "name": "BJP",
+          "count": 335
+        },
+        {
+          "name": "IND",
+          "count": 235
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 6,
+        "matched": 1115,
+        "no_match": 2
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+          "count": 39,
+          "share": 0.03473,
+          "national_share": 0.01559,
+          "lift": 2.23
+        },
+        {
+          "ministry": "HOUSING AND URBAN AFFAIRS",
+          "count": 66,
+          "share": 0.05877,
+          "national_share": 0.02644,
+          "lift": 2.22
+        },
+        {
+          "ministry": "INFORMATION AND BROADCASTING",
+          "count": 41,
+          "share": 0.03651,
+          "national_share": 0.01643,
+          "lift": 2.22
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 106,
+          "share": 0.09439,
+          "national_share": 0.04623,
+          "lift": 2.04
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 84,
+          "share": 0.0748,
+          "national_share": 0.05381,
+          "lift": 1.39
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 79,
+          "share": 0.07035,
+          "national_share": 0.05107,
+          "lift": 1.38
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 58,
+          "share": 0.05165,
+          "national_share": 0.03888,
+          "lift": 1.33
+        },
+        {
+          "ministry": "RURAL DEVELOPMENT",
+          "count": 30,
+          "share": 0.02671,
+          "national_share": 0.02548,
+          "lift": 1.05
+        }
+      ]
+    },
+    {
+      "state": "Chhattisgarh",
+      "total_questions": 5201,
+      "starred_count": 334,
+      "unstarred_count": 4867,
+      "unique_mps": 30,
+      "unique_ministries": 56,
+      "by_lok_sabha": {
+        "14": 1258,
+        "15": 1815,
+        "16": 2128
+      },
+      "by_year": {
+        "2004": 189,
+        "2005": 340,
+        "2006": 116,
+        "2007": 174,
+        "2008": 405,
+        "2009": 132,
+        "2010": 358,
+        "2011": 425,
+        "2012": 504,
+        "2013": 381,
+        "2014": 266,
+        "2015": 432,
+        "2016": 483,
+        "2017": 426,
+        "2018": 504,
+        "2019": 66
+      },
+      "top_ministries": [
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 312
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 312
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 260
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 250
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 240
+        },
+        {
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "count": 220
+        },
+        {
+          "ministry": "FINANCE",
+          "count": 219
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 188
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "KAMLA PATLE",
+          "party": "BJP",
+          "count": 626
+        },
+        {
+          "mp_name": "DR. BANSHILAL MAHTO",
+          "party": "BJP",
+          "count": 440
+        },
+        {
+          "mp_name": "SAROJ PANDEY",
+          "party": "BJP",
+          "count": 437
+        },
+        {
+          "mp_name": "MATI KAMLA DEVI PATLE",
+          "party": "BJP",
+          "count": 412
+        },
+        {
+          "mp_name": "AJIT  JOGI",
+          "party": "INC",
+          "count": 396
+        },
+        {
+          "mp_name": "ABHISHEK SINGH",
+          "party": "BJP",
+          "count": 389
+        },
+        {
+          "mp_name": "RAMESH BAIS",
+          "party": "BJP",
+          "count": 300
+        },
+        {
+          "mp_name": "DILIP SINGH JUDEV",
+          "party": "BJP",
+          "count": 262
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "BJP",
+          "count": 4555
+        },
+        {
+          "name": "INC",
+          "count": 697
+        },
+        {
+          "name": "BSP",
+          "count": 107
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 12,
+        "matched": 5184,
+        "no_match": 5
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "AYUSH",
+          "count": 35,
+          "share": 0.00673,
+          "national_share": 0.00247,
+          "lift": 2.73
+        },
+        {
+          "ministry": "STEEL",
+          "count": 99,
+          "share": 0.01903,
+          "national_share": 0.00752,
+          "lift": 2.53
+        },
+        {
+          "ministry": "MINES",
+          "count": 79,
+          "share": 0.01519,
+          "national_share": 0.00611,
+          "lift": 2.49
+        },
+        {
+          "ministry": "TRIBAL AFFAIRS",
+          "count": 111,
+          "share": 0.02134,
+          "national_share": 0.0087,
+          "lift": 2.45
+        },
+        {
+          "ministry": "WOMEN AND CHILD DEVELOPMENT",
+          "count": 100,
+          "share": 0.01923,
+          "national_share": 0.00986,
+          "lift": 1.95
+        },
+        {
+          "ministry": "COAL",
+          "count": 138,
+          "share": 0.02653,
+          "national_share": 0.01404,
+          "lift": 1.89
+        },
+        {
+          "ministry": "PANCHAYATI RAJ",
+          "count": 35,
+          "share": 0.00673,
+          "national_share": 0.00356,
+          "lift": 1.89
+        },
+        {
+          "ministry": "DRINKING WATER AND SANITATION",
+          "count": 46,
+          "share": 0.00884,
+          "national_share": 0.00484,
+          "lift": 1.83
+        }
+      ]
+    },
+    {
+      "state": "Dadra & Nagar Haveli",
+      "total_questions": 134,
+      "starred_count": 1,
+      "unstarred_count": 133,
+      "unique_mps": 2,
+      "unique_ministries": 31,
+      "by_lok_sabha": {
+        "13": 10,
+        "14": 6,
+        "15": 32,
+        "16": 86
+      },
+      "by_year": {
+        "2001": 7,
+        "2003": 3,
+        "2004": 6,
+        "2009": 3,
+        "2010": 15,
+        "2011": 14,
+        "2015": 20,
+        "2016": 16,
+        "2017": 30,
+        "2018": 20
+      },
+      "top_ministries": [
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 12
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 11
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 10
+        },
+        {
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "count": 10
+        },
+        {
+          "ministry": "FINANCE",
+          "count": 9
+        },
+        {
+          "ministry": "HOUSING AND URBAN AFFAIRS",
+          "count": 8
+        },
+        {
+          "ministry": "WATER RESOURCES, RIVER DEVELOPMENT AND GANAGA REJUVENATION",
+          "count": 8
+        },
+        {
+          "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+          "count": 8
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "PATEL NATUBHAI GOMANBHAI",
+          "party": "BJP",
+          "count": 118
+        },
+        {
+          "mp_name": "DELKAR MOHANBHAI SANJIBHAI",
+          "party": "IND",
+          "count": 10
+        },
+        {
+          "mp_name": "DELKAR MOHANBHAI SANJIBHAI",
+          "party": "BNP",
+          "count": 6
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "BJP",
+          "count": 118
+        },
+        {
+          "name": "IND",
+          "count": 10
+        },
+        {
+          "name": "BNP",
+          "count": 6
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 1,
+        "matched": 133
+      },
+      "over_indexed_ministries": []
+    },
+    {
+      "state": "Daman & Diu",
+      "total_questions": 289,
+      "starred_count": 11,
+      "unstarred_count": 278,
+      "unique_mps": 3,
+      "unique_ministries": 45,
+      "by_lok_sabha": {
+        "13": 137,
+        "14": 57,
+        "15": 75,
+        "16": 20
+      },
+      "by_year": {
+        "2000": 50,
+        "2001": 55,
+        "2002": 23,
+        "2003": 9,
+        "2004": 5,
+        "2005": 15,
+        "2006": 31,
+        "2007": 4,
+        "2008": 2,
+        "2010": 11,
+        "2011": 26,
+        "2012": 23,
+        "2013": 15,
+        "2015": 17,
+        "2016": 3
+      },
+      "top_ministries": [
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 35
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 18
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 18
+        },
+        {
+          "ministry": "RURAL DEVELOPMENT",
+          "count": 18
+        },
+        {
+          "ministry": "FINANCE",
+          "count": 16
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 15
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 13
+        },
+        {
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "count": 12
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "PATEL DAHYABHAI VALLABHBHAI",
+          "party": "INC",
+          "count": 194
+        },
+        {
+          "mp_name": "LALUBHAI PATEL",
+          "party": "BJP",
+          "count": 75
+        },
+        {
+          "mp_name": "PATEL LALUBHAI BABUBHAI",
+          "party": "BJP",
+          "count": 20
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "INC",
+          "count": 194
+        },
+        {
+          "name": "BJP",
+          "count": 95
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 2,
+        "matched": 287
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 35,
+          "share": 0.12111,
+          "national_share": 0.04623,
+          "lift": 2.62
+        }
+      ]
+    },
+    {
+      "state": "Delhi",
+      "total_questions": 4218,
+      "starred_count": 384,
+      "unstarred_count": 3834,
+      "unique_mps": 18,
+      "unique_ministries": 58,
+      "by_lok_sabha": {
+        "13": 467,
+        "14": 495,
+        "15": 1388,
+        "16": 1868
+      },
+      "by_year": {
+        "1999": 1,
+        "2000": 229,
+        "2001": 190,
+        "2002": 41,
+        "2003": 6,
+        "2004": 53,
+        "2005": 103,
+        "2006": 128,
+        "2007": 150,
+        "2008": 61,
+        "2009": 197,
+        "2010": 312,
+        "2011": 217,
+        "2012": 337,
+        "2013": 268,
+        "2014": 217,
+        "2015": 398,
+        "2016": 450,
+        "2017": 372,
+        "2018": 399,
+        "2019": 89
+      },
+      "top_ministries": [
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 278
+        },
+        {
+          "ministry": "FINANCE",
+          "count": 260
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 251
+        },
+        {
+          "ministry": "HOUSING AND URBAN AFFAIRS",
+          "count": 251
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 212
+        },
+        {
+          "ministry": "DEFENCE",
+          "count": 169
+        },
+        {
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "count": 151
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 148
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "JAI PRAKASH AGARWAL",
+          "party": "INC",
+          "count": 887
+        },
+        {
+          "mp_name": "MAHEISH GIRRI",
+          "party": "BJP",
+          "count": 445
+        },
+        {
+          "mp_name": "MEENAKASHI LEKHI",
+          "party": "BJP",
+          "count": 435
+        },
+        {
+          "mp_name": "VIJAY KUMAR MALHOTRA",
+          "party": "BJP",
+          "count": 365
+        },
+        {
+          "mp_name": "UDIT RAJ",
+          "party": "BJP",
+          "count": 349
+        },
+        {
+          "mp_name": "MAHABAL MISHRA",
+          "party": "INC",
+          "count": 317
+        },
+        {
+          "mp_name": "MANOJ TIWARI",
+          "party": "BJP",
+          "count": 258
+        },
+        {
+          "mp_name": "PARVESH SAHIB SINGH VERMA",
+          "party": "BJP",
+          "count": 207
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "BJP",
+          "count": 2638
+        },
+        {
+          "name": "INC",
+          "count": 1608
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 23,
+        "matched": 4188,
+        "no_match": 7
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "AYUSH",
+          "count": 31,
+          "share": 0.00735,
+          "national_share": 0.00247,
+          "lift": 2.98
+        },
+        {
+          "ministry": "HOUSING AND URBAN AFFAIRS",
+          "count": 251,
+          "share": 0.05951,
+          "national_share": 0.02644,
+          "lift": 2.25
+        },
+        {
+          "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+          "count": 29,
+          "share": 0.00688,
+          "national_share": 0.00307,
+          "lift": 2.24
+        },
+        {
+          "ministry": "LAW AND JUSTICE",
+          "count": 99,
+          "share": 0.02347,
+          "national_share": 0.01258,
+          "lift": 1.87
+        },
+        {
+          "ministry": "WATER RESOURCES, RIVER DEVELOPMENT AND GANAGA REJUVENATION",
+          "count": 44,
+          "share": 0.01043,
+          "national_share": 0.00562,
+          "lift": 1.85
+        },
+        {
+          "ministry": "YOUTH AFFAIRS AND SPORTS",
+          "count": 75,
+          "share": 0.01778,
+          "national_share": 0.01118,
+          "lift": 1.59
+        },
+        {
+          "ministry": "CORPORATE AFFAIRS",
+          "count": 28,
+          "share": 0.00664,
+          "national_share": 0.00417,
+          "lift": 1.59
+        },
+        {
+          "ministry": "DRINKING WATER AND SANITATION",
+          "count": 31,
+          "share": 0.00735,
+          "national_share": 0.00484,
+          "lift": 1.52
+        }
+      ]
+    },
+    {
+      "state": "Goa",
+      "total_questions": 1082,
+      "starred_count": 80,
+      "unstarred_count": 1002,
+      "unique_mps": 8,
+      "unique_ministries": 54,
+      "by_lok_sabha": {
+        "13": 35,
+        "14": 189,
+        "15": 425,
+        "16": 433
+      },
+      "by_year": {
+        "2000": 35,
+        "2004": 22,
+        "2005": 16,
+        "2006": 27,
+        "2007": 57,
+        "2008": 66,
+        "2009": 41,
+        "2010": 100,
+        "2011": 90,
+        "2012": 91,
+        "2013": 89,
+        "2014": 40,
+        "2015": 82,
+        "2016": 113,
+        "2017": 88,
+        "2018": 109,
+        "2019": 16
+      },
+      "top_ministries": [
+        {
+          "ministry": "FINANCE",
+          "count": 87
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 58
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 57
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 57
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 56
+        },
+        {
+          "ministry": "CIVIL AVIATION",
+          "count": 55
+        },
+        {
+          "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+          "count": 46
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 42
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "ADV. NARENDRA KESHAV SAWAIKAR",
+          "party": "BJP",
+          "count": 433
+        },
+        {
+          "mp_name": "COSME FRANCISCO CAITANO SARDINHA",
+          "party": "INC",
+          "count": 286
+        },
+        {
+          "mp_name": "PAD YESSO NAIK",
+          "party": "BJP",
+          "count": 140
+        },
+        {
+          "mp_name": "FRANCIS FANTHOME",
+          "party": "INC",
+          "count": 139
+        },
+        {
+          "mp_name": "ALEMAO CHURCHIL BRAZ",
+          "party": "INC",
+          "count": 36
+        },
+        {
+          "mp_name": "PAD YASSO NAIK",
+          "party": "BJP",
+          "count": 31
+        },
+        {
+          "mp_name": "FRANCISCO SARDINHA",
+          "party": "INC",
+          "count": 14
+        },
+        {
+          "mp_name": "ANGLE RAMAKANT SOIRU",
+          "party": "BJP",
+          "count": 7
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "BJP",
+          "count": 611
+        },
+        {
+          "name": "INC",
+          "count": 475
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 3,
+        "matched": 1078,
+        "no_match": 1
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "CIVIL AVIATION",
+          "count": 55,
+          "share": 0.05083,
+          "national_share": 0.03128,
+          "lift": 1.62
+        },
+        {
+          "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+          "count": 46,
+          "share": 0.04251,
+          "national_share": 0.02827,
+          "lift": 1.5
+        },
+        {
+          "ministry": "DEFENCE",
+          "count": 34,
+          "share": 0.03142,
+          "national_share": 0.02735,
+          "lift": 1.15
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 57,
+          "share": 0.05268,
+          "national_share": 0.04623,
+          "lift": 1.14
+        },
+        {
+          "ministry": "FINANCE",
+          "count": 87,
+          "share": 0.08041,
+          "national_share": 0.07192,
+          "lift": 1.12
+        },
+        {
+          "ministry": "LABOUR AND EMPLOYMENT",
+          "count": 26,
+          "share": 0.02403,
+          "national_share": 0.02154,
+          "lift": 1.12
+        },
+        {
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "count": 40,
+          "share": 0.03697,
+          "national_share": 0.03389,
+          "lift": 1.09
+        },
+        {
+          "ministry": "HOUSING AND URBAN AFFAIRS",
+          "count": 29,
+          "share": 0.0268,
+          "national_share": 0.02644,
+          "lift": 1.01
+        }
+      ]
+    },
+    {
+      "state": "Gujarat",
+      "total_questions": 23326,
+      "starred_count": 1965,
+      "unstarred_count": 21361,
+      "unique_mps": 79,
+      "unique_ministries": 59,
+      "by_lok_sabha": {
+        "13": 4121,
+        "14": 5829,
+        "15": 7437,
+        "16": 5939
+      },
+      "by_year": {
+        "1999": 10,
+        "2000": 1137,
+        "2001": 891,
+        "2002": 1160,
+        "2003": 910,
+        "2004": 621,
+        "2005": 1551,
+        "2006": 1286,
+        "2007": 1198,
+        "2008": 1074,
+        "2009": 1055,
+        "2010": 1707,
+        "2011": 1571,
+        "2012": 1623,
+        "2013": 1384,
+        "2014": 916,
+        "2015": 1211,
+        "2016": 1315,
+        "2017": 1065,
+        "2018": 1367,
+        "2019": 274
+      },
+      "top_ministries": [
+        {
+          "ministry": "FINANCE",
+          "count": 1608
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 1433
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 1322
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 1281
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 1188
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 1088
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 970
+        },
+        {
+          "ministry": "PETROLEUM AND NATURAL GAS",
+          "count": 885
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "KISHANBHAI VESTABHAI PATEL",
+          "party": "INC",
+          "count": 1854
+        },
+        {
+          "mp_name": "BARAD JASUBHAI DHANABHAI",
+          "party": "INC",
+          "count": 992
+        },
+        {
+          "mp_name": "AHIR VIKRAMBHAI ARJANBHAI MADAM",
+          "party": "INC",
+          "count": 925
+        },
+        {
+          "mp_name": "PATEL JAYSHREEBEN KANUBHAI",
+          "party": "BJP",
+          "count": 902
+        },
+        {
+          "mp_name": "JAYABEN THAKKAR",
+          "party": "BJP",
+          "count": 834
+        },
+        {
+          "mp_name": "MANSUKHBHAI DHANJIBHAI VASAVA",
+          "party": "BJP",
+          "count": 794
+        },
+        {
+          "mp_name": "CHAUHAN MAHENDRASINH",
+          "party": "BJP",
+          "count": 779
+        },
+        {
+          "mp_name": "KACHHADIYA NARANBHAI BHIKHABHAI",
+          "party": "BJP",
+          "count": 758
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "BJP",
+          "count": 18874
+        },
+        {
+          "name": "INC",
+          "count": 7961
+        },
+        {
+          "name": "BSP",
+          "count": 20
+        },
+        {
+          "name": "Inc",
+          "count": 19
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 148,
+        "matched": 23145,
+        "no_match": 33
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "FOOD PROCESSING INDUSTRIES",
+          "count": 162,
+          "share": 0.00695,
+          "national_share": 0.00477,
+          "lift": 1.46
+        },
+        {
+          "ministry": "SHIPPING",
+          "count": 243,
+          "share": 0.01042,
+          "national_share": 0.00722,
+          "lift": 1.44
+        },
+        {
+          "ministry": "TRIBAL AFFAIRS",
+          "count": 259,
+          "share": 0.0111,
+          "national_share": 0.0087,
+          "lift": 1.28
+        },
+        {
+          "ministry": "MINES",
+          "count": 176,
+          "share": 0.00755,
+          "national_share": 0.00611,
+          "lift": 1.24
+        },
+        {
+          "ministry": "DRINKING WATER AND SANITATION",
+          "count": 139,
+          "share": 0.00596,
+          "national_share": 0.00484,
+          "lift": 1.23
+        },
+        {
+          "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+          "count": 715,
+          "share": 0.03065,
+          "national_share": 0.02511,
+          "lift": 1.22
+        },
+        {
+          "ministry": "TEXTILES",
+          "count": 414,
+          "share": 0.01775,
+          "national_share": 0.01482,
+          "lift": 1.2
+        },
+        {
+          "ministry": "WOMEN AND CHILD DEVELOPMENT",
+          "count": 273,
+          "share": 0.0117,
+          "national_share": 0.00986,
+          "lift": 1.19
+        }
+      ]
+    },
+    {
+      "state": "Haryana",
+      "total_questions": 6504,
+      "starred_count": 514,
+      "unstarred_count": 5990,
+      "unique_mps": 27,
+      "unique_ministries": 59,
+      "by_lok_sabha": {
+        "13": 1592,
+        "14": 1117,
+        "15": 2096,
+        "16": 1699
+      },
+      "by_year": {
+        "1999": 6,
+        "2000": 594,
+        "2001": 425,
+        "2002": 300,
+        "2003": 265,
+        "2004": 87,
+        "2005": 226,
+        "2006": 298,
+        "2007": 353,
+        "2008": 138,
+        "2009": 199,
+        "2010": 307,
+        "2011": 383,
+        "2012": 628,
+        "2013": 507,
+        "2014": 419,
+        "2015": 406,
+        "2016": 376,
+        "2017": 266,
+        "2018": 284,
+        "2019": 37
+      },
+      "top_ministries": [
+        {
+          "ministry": "FINANCE",
+          "count": 446
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 401
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 397
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 362
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 343
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 339
+        },
+        {
+          "ministry": "DEFENCE",
+          "count": 236
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 234
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "NAVEEN JINDAL",
+          "party": "INC",
+          "count": 932
+        },
+        {
+          "mp_name": "DUSHYANT CHAUTALA",
+          "party": "INLD",
+          "count": 684
+        },
+        {
+          "mp_name": "SHRUTI CHOUDHRY",
+          "party": "INC",
+          "count": 650
+        },
+        {
+          "mp_name": "RATTAN LAL KATARIA",
+          "party": "BJP",
+          "count": 623
+        },
+        {
+          "mp_name": "DR. SUSHIL KUMAR INDORA",
+          "party": "INLD",
+          "count": 606
+        },
+        {
+          "mp_name": "AVTAR SINGH BHADANA",
+          "party": "INC",
+          "count": 542
+        },
+        {
+          "mp_name": "AJAY SINGH CHAUTALA",
+          "party": "INLD",
+          "count": 404
+        },
+        {
+          "mp_name": "KULDEEP BISHNOI",
+          "party": "INC",
+          "count": 387
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "INC",
+          "count": 3147
+        },
+        {
+          "name": "INLD",
+          "count": 1847
+        },
+        {
+          "name": "BJP",
+          "count": 1413
+        },
+        {
+          "name": "HJC",
+          "count": 178
+        },
+        {
+          "name": "IND",
+          "count": 5
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 38,
+        "matched": 6458,
+        "no_match": 8
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "AYUSH",
+          "count": 29,
+          "share": 0.00446,
+          "national_share": 0.00247,
+          "lift": 1.81
+        },
+        {
+          "ministry": "OVERSEAS INDIAN AFFAIRS",
+          "count": 28,
+          "share": 0.00431,
+          "national_share": 0.00245,
+          "lift": 1.76
+        },
+        {
+          "ministry": "YOUTH AFFAIRS AND SPORTS",
+          "count": 118,
+          "share": 0.01814,
+          "national_share": 0.01118,
+          "lift": 1.62
+        },
+        {
+          "ministry": "LAW AND JUSTICE",
+          "count": 120,
+          "share": 0.01845,
+          "national_share": 0.01258,
+          "lift": 1.47
+        },
+        {
+          "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+          "count": 219,
+          "share": 0.03367,
+          "national_share": 0.02511,
+          "lift": 1.34
+        },
+        {
+          "ministry": "ATOMIC ENERGY",
+          "count": 47,
+          "share": 0.00723,
+          "national_share": 0.0054,
+          "lift": 1.34
+        },
+        {
+          "ministry": "DEFENCE",
+          "count": 236,
+          "share": 0.03629,
+          "national_share": 0.02735,
+          "lift": 1.33
+        },
+        {
+          "ministry": "MINORITY AFFAIRS",
+          "count": 37,
+          "share": 0.00569,
+          "national_share": 0.00431,
+          "lift": 1.32
+        }
+      ]
+    },
+    {
+      "state": "Himachal Pradesh",
+      "total_questions": 2878,
+      "starred_count": 170,
+      "unstarred_count": 2708,
+      "unique_mps": 12,
+      "unique_ministries": 58,
+      "by_lok_sabha": {
+        "13": 691,
+        "14": 591,
+        "15": 860,
+        "16": 736
+      },
+      "by_year": {
+        "1999": 1,
+        "2000": 137,
+        "2001": 135,
+        "2002": 115,
+        "2003": 286,
+        "2004": 225,
+        "2005": 164,
+        "2006": 50,
+        "2007": 108,
+        "2008": 44,
+        "2009": 160,
+        "2010": 208,
+        "2011": 174,
+        "2012": 150,
+        "2013": 138,
+        "2014": 189,
+        "2015": 146,
+        "2016": 169,
+        "2017": 126,
+        "2018": 122,
+        "2019": 31
+      },
+      "top_ministries": [
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 205
+        },
+        {
+          "ministry": "FINANCE",
+          "count": 194
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 187
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 167
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 157
+        },
+        {
+          "ministry": "DEFENCE",
+          "count": 131
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 130
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 129
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "ANURAG SINGH THAKUR",
+          "party": "BJP",
+          "count": 1110
+        },
+        {
+          "mp_name": "VIRENDER KASHYAP",
+          "party": "BJP",
+          "count": 609
+        },
+        {
+          "mp_name": "SURESH CHANDEL",
+          "party": "BJP",
+          "count": 497
+        },
+        {
+          "mp_name": "MAHESHWAR SINGH",
+          "party": "BJP",
+          "count": 224
+        },
+        {
+          "mp_name": "LT. COL. DHANI RAM SHANDIL",
+          "party": "HVC",
+          "count": 218
+        },
+        {
+          "mp_name": "PRATIBHA SINGH",
+          "party": "INC",
+          "count": 123
+        },
+        {
+          "mp_name": "DHANI RAM SHANDIL",
+          "party": "INC",
+          "count": 122
+        },
+        {
+          "mp_name": "PROF. PREM KUMAR DHUMAL",
+          "party": "BJP",
+          "count": 76
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "BJP",
+          "count": 2643
+        },
+        {
+          "name": "INC",
+          "count": 317
+        },
+        {
+          "name": "HVC",
+          "count": 218
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 11,
+        "matched": 2866,
+        "no_match": 1
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "DEFENCE",
+          "count": 131,
+          "share": 0.04552,
+          "national_share": 0.02735,
+          "lift": 1.66
+        },
+        {
+          "ministry": "YOUTH AFFAIRS AND SPORTS",
+          "count": 53,
+          "share": 0.01842,
+          "national_share": 0.01118,
+          "lift": 1.65
+        },
+        {
+          "ministry": "TOURISM",
+          "count": 66,
+          "share": 0.02293,
+          "national_share": 0.01464,
+          "lift": 1.57
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 205,
+          "share": 0.07123,
+          "national_share": 0.05381,
+          "lift": 1.32
+        },
+        {
+          "ministry": "TRIBAL AFFAIRS",
+          "count": 33,
+          "share": 0.01147,
+          "national_share": 0.0087,
+          "lift": 1.32
+        },
+        {
+          "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+          "count": 58,
+          "share": 0.02015,
+          "national_share": 0.01559,
+          "lift": 1.29
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 187,
+          "share": 0.06498,
+          "national_share": 0.05107,
+          "lift": 1.27
+        },
+        {
+          "ministry": "RURAL DEVELOPMENT",
+          "count": 90,
+          "share": 0.03127,
+          "national_share": 0.02548,
+          "lift": 1.23
+        }
+      ]
+    },
+    {
+      "state": "Jammu & Kashmir",
+      "total_questions": 2116,
+      "starred_count": 201,
+      "unstarred_count": 1915,
+      "unique_mps": 16,
+      "unique_ministries": 56,
+      "by_lok_sabha": {
+        "13": 640,
+        "14": 610,
+        "15": 471,
+        "16": 395
+      },
+      "by_year": {
+        "1999": 1,
+        "2000": 177,
+        "2001": 142,
+        "2002": 157,
+        "2003": 163,
+        "2004": 122,
+        "2005": 168,
+        "2006": 91,
+        "2007": 161,
+        "2008": 65,
+        "2009": 81,
+        "2010": 171,
+        "2011": 108,
+        "2012": 65,
+        "2013": 43,
+        "2014": 47,
+        "2015": 98,
+        "2016": 60,
+        "2017": 77,
+        "2018": 93,
+        "2019": 26
+      },
+      "top_ministries": [
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 122
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 121
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 115
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 113
+        },
+        {
+          "ministry": "FINANCE",
+          "count": 112
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 107
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 87
+        },
+        {
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "count": 85
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "ABDUL RASHID SHAHEEN",
+          "party": "JKN",
+          "count": 831
+        },
+        {
+          "mp_name": "CH. LAL SINGH",
+          "party": "INC",
+          "count": 296
+        },
+        {
+          "mp_name": "JUGAL KISHORE",
+          "party": "BJP",
+          "count": 289
+        },
+        {
+          "mp_name": "MADAN LAL SHARMA",
+          "party": "INC",
+          "count": 264
+        },
+        {
+          "mp_name": "VISHNO DATT SHARMA",
+          "party": "BJP",
+          "count": 76
+        },
+        {
+          "mp_name": "SHARIEF UD DIN SHARIQ",
+          "party": "JKN",
+          "count": 57
+        },
+        {
+          "mp_name": "HASSAN KHAN",
+          "party": "IND",
+          "count": 54
+        },
+        {
+          "mp_name": "SHASHI KUMAR",
+          "party": "ABJS",
+          "count": 54
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "JKN",
+          "count": 949
+        },
+        {
+          "name": "INC",
+          "count": 560
+        },
+        {
+          "name": "BJP",
+          "count": 395
+        },
+        {
+          "name": "IND",
+          "count": 78
+        },
+        {
+          "name": "JKPDP",
+          "count": 73
+        },
+        {
+          "name": "ABJS",
+          "count": 54
+        },
+        {
+          "name": "NC",
+          "count": 13
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 12,
+        "matched": 2103,
+        "no_match": 1
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+          "count": 49,
+          "share": 0.02316,
+          "national_share": 0.01053,
+          "lift": 2.2
+        },
+        {
+          "ministry": "TRIBAL AFFAIRS",
+          "count": 30,
+          "share": 0.01418,
+          "national_share": 0.0087,
+          "lift": 1.63
+        },
+        {
+          "ministry": "TEXTILES",
+          "count": 44,
+          "share": 0.02079,
+          "national_share": 0.01482,
+          "lift": 1.4
+        },
+        {
+          "ministry": "TOURISM",
+          "count": 43,
+          "share": 0.02032,
+          "national_share": 0.01464,
+          "lift": 1.39
+        },
+        {
+          "ministry": "NEW AND RENEWABLE ENERGY",
+          "count": 29,
+          "share": 0.01371,
+          "national_share": 0.00995,
+          "lift": 1.38
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 113,
+          "share": 0.0534,
+          "national_share": 0.03888,
+          "lift": 1.37
+        },
+        {
+          "ministry": "RURAL DEVELOPMENT",
+          "count": 72,
+          "share": 0.03403,
+          "national_share": 0.02548,
+          "lift": 1.34
+        },
+        {
+          "ministry": "LABOUR AND EMPLOYMENT",
+          "count": 60,
+          "share": 0.02836,
+          "national_share": 0.02154,
+          "lift": 1.32
+        }
+      ]
+    },
+    {
+      "state": "Jharkhand",
+      "total_questions": 9216,
+      "starred_count": 780,
+      "unstarred_count": 8436,
+      "unique_mps": 29,
+      "unique_ministries": 58,
+      "by_lok_sabha": {
+        "13": 25,
+        "14": 2187,
+        "15": 2763,
+        "16": 4241
+      },
+      "by_year": {
+        "2002": 5,
+        "2003": 20,
+        "2004": 239,
+        "2005": 480,
+        "2006": 535,
+        "2007": 537,
+        "2008": 365,
+        "2009": 537,
+        "2010": 657,
+        "2011": 423,
+        "2012": 647,
+        "2013": 459,
+        "2014": 618,
+        "2015": 943,
+        "2016": 1002,
+        "2017": 720,
+        "2018": 862,
+        "2019": 167
+      },
+      "top_ministries": [
+        {
+          "ministry": "RAILWAYS",
+          "count": 623
+        },
+        {
+          "ministry": "FINANCE",
+          "count": 548
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 524
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 449
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 445
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 430
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 377
+        },
+        {
+          "ministry": "COAL",
+          "count": 351
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "NISHIKANT DUBEY",
+          "party": "BJP",
+          "count": 1484
+        },
+        {
+          "mp_name": "RAVINDRA KUMAR PANDEY",
+          "party": "BJP",
+          "count": 1092
+        },
+        {
+          "mp_name": "BIDYUT BARAN MAHATO",
+          "party": "BJP",
+          "count": 895
+        },
+        {
+          "mp_name": "HEMLAL MURMU",
+          "party": "JMM",
+          "count": 714
+        },
+        {
+          "mp_name": "RAM TAHAL CHOUDHARY",
+          "party": "BJP",
+          "count": 622
+        },
+        {
+          "mp_name": "LAXMAN GILUWA",
+          "party": "BJP",
+          "count": 511
+        },
+        {
+          "mp_name": "DHIRENDRA AGARWAL",
+          "party": "RJD",
+          "count": 507
+        },
+        {
+          "mp_name": "PASHUPATI NATH SINGH",
+          "party": "BJP",
+          "count": 483
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "BJP",
+          "count": 6546
+        },
+        {
+          "name": "JMM",
+          "count": 2015
+        },
+        {
+          "name": "RJD",
+          "count": 520
+        },
+        {
+          "name": "CPI",
+          "count": 319
+        },
+        {
+          "name": "IND",
+          "count": 252
+        },
+        {
+          "name": "INC",
+          "count": 167
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 10,
+        "matched": 9187,
+        "no_match": 19
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "COAL",
+          "count": 351,
+          "share": 0.03809,
+          "national_share": 0.01404,
+          "lift": 2.71
+        },
+        {
+          "ministry": "DRINKING WATER AND SANITATION",
+          "count": 97,
+          "share": 0.01053,
+          "national_share": 0.00484,
+          "lift": 2.17
+        },
+        {
+          "ministry": "MINES",
+          "count": 116,
+          "share": 0.01259,
+          "national_share": 0.00611,
+          "lift": 2.06
+        },
+        {
+          "ministry": "FOOD PROCESSING INDUSTRIES",
+          "count": 88,
+          "share": 0.00955,
+          "national_share": 0.00477,
+          "lift": 2.0
+        },
+        {
+          "ministry": "CORPORATE AFFAIRS",
+          "count": 73,
+          "share": 0.00792,
+          "national_share": 0.00417,
+          "lift": 1.9
+        },
+        {
+          "ministry": "TRIBAL AFFAIRS",
+          "count": 147,
+          "share": 0.01595,
+          "national_share": 0.0087,
+          "lift": 1.83
+        },
+        {
+          "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+          "count": 51,
+          "share": 0.00553,
+          "national_share": 0.00307,
+          "lift": 1.8
+        },
+        {
+          "ministry": "STEEL",
+          "count": 120,
+          "share": 0.01302,
+          "national_share": 0.00752,
+          "lift": 1.73
+        }
+      ]
+    },
+    {
+      "state": "Karnataka",
+      "total_questions": 26545,
+      "starred_count": 2020,
+      "unstarred_count": 24525,
+      "unique_mps": 89,
+      "unique_ministries": 59,
+      "by_lok_sabha": {
+        "13": 6587,
+        "14": 4342,
+        "15": 7898,
+        "16": 7718
+      },
+      "by_year": {
+        "1999": 9,
+        "2000": 1455,
+        "2001": 1803,
+        "2002": 1918,
+        "2003": 1390,
+        "2004": 421,
+        "2005": 1196,
+        "2006": 933,
+        "2007": 1130,
+        "2008": 610,
+        "2009": 951,
+        "2010": 1760,
+        "2011": 1556,
+        "2012": 1892,
+        "2013": 1567,
+        "2014": 1841,
+        "2015": 1869,
+        "2016": 1657,
+        "2017": 1136,
+        "2018": 1175,
+        "2019": 276
+      },
+      "top_ministries": [
+        {
+          "ministry": "FINANCE",
+          "count": 1869
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 1560
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 1453
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 1438
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 1310
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 1090
+        },
+        {
+          "ministry": "COMMERCE AND INDUSTRY",
+          "count": 1090
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 1068
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "G.M. SIDDESWARA",
+          "party": "BJP",
+          "count": 1575
+        },
+        {
+          "mp_name": "PRALHAD JOSHI",
+          "party": "BJP",
+          "count": 1384
+        },
+        {
+          "mp_name": "A. VENKATESH NAIK",
+          "party": "INC",
+          "count": 1110
+        },
+        {
+          "mp_name": "IQBAL AHEMED SARADGI",
+          "party": "INC",
+          "count": 1084
+        },
+        {
+          "mp_name": "G. KARUNAKARA REDDY",
+          "party": "BJP",
+          "count": 977
+        },
+        {
+          "mp_name": "G.PUTTA SWAMY GOWDA",
+          "party": "INC",
+          "count": 963
+        },
+        {
+          "mp_name": "NALIN KUMAR KATEEL",
+          "party": "BJP",
+          "count": 961
+        },
+        {
+          "mp_name": "IQBAL AHMED SARADGI",
+          "party": "INC",
+          "count": 961
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "BJP",
+          "count": 15686
+        },
+        {
+          "name": "INC",
+          "count": 12383
+        },
+        {
+          "name": "JD(S)",
+          "count": 1836
+        },
+        {
+          "name": "JD(U)",
+          "count": 43
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 171,
+        "matched": 26346,
+        "no_match": 28
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "DRINKING WATER AND SANITATION",
+          "count": 164,
+          "share": 0.00618,
+          "national_share": 0.00484,
+          "lift": 1.28
+        },
+        {
+          "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+          "count": 831,
+          "share": 0.03131,
+          "national_share": 0.02511,
+          "lift": 1.25
+        },
+        {
+          "ministry": "WOMEN AND CHILD DEVELOPMENT",
+          "count": 321,
+          "share": 0.01209,
+          "national_share": 0.00986,
+          "lift": 1.23
+        },
+        {
+          "ministry": "DISINVESTMENT",
+          "count": 59,
+          "share": 0.00222,
+          "national_share": 0.00182,
+          "lift": 1.22
+        },
+        {
+          "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+          "count": 99,
+          "share": 0.00373,
+          "national_share": 0.00307,
+          "lift": 1.21
+        },
+        {
+          "ministry": "COMMERCE AND INDUSTRY",
+          "count": 1090,
+          "share": 0.04106,
+          "national_share": 0.03414,
+          "lift": 1.2
+        },
+        {
+          "ministry": "WATER RESOURCES",
+          "count": 498,
+          "share": 0.01876,
+          "national_share": 0.01559,
+          "lift": 1.2
+        },
+        {
+          "ministry": "URBAN EMPLOYMENT AND POVERTY ALLEVIATION",
+          "count": 49,
+          "share": 0.00185,
+          "national_share": 0.00154,
+          "lift": 1.2
+        }
+      ]
+    },
+    {
+      "state": "Kerala",
+      "total_questions": 20052,
+      "starred_count": 1762,
+      "unstarred_count": 18290,
+      "unique_mps": 73,
+      "unique_ministries": 59,
+      "by_lok_sabha": {
+        "13": 3164,
+        "14": 3661,
+        "15": 5936,
+        "16": 7291
+      },
+      "by_year": {
+        "1999": 5,
+        "2000": 872,
+        "2001": 666,
+        "2002": 756,
+        "2003": 860,
+        "2004": 521,
+        "2005": 942,
+        "2006": 688,
+        "2007": 773,
+        "2008": 653,
+        "2009": 821,
+        "2010": 1554,
+        "2011": 1161,
+        "2012": 1284,
+        "2013": 966,
+        "2014": 1717,
+        "2015": 1738,
+        "2016": 1413,
+        "2017": 1137,
+        "2018": 1269,
+        "2019": 256
+      },
+      "top_ministries": [
+        {
+          "ministry": "FINANCE",
+          "count": 1325
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 1294
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 1216
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 1198
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 1100
+        },
+        {
+          "ministry": "COMMERCE AND INDUSTRY",
+          "count": 910
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 882
+        },
+        {
+          "ministry": "CIVIL AVIATION",
+          "count": 790
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "KODIKUNNIL SURESH",
+          "party": "INC",
+          "count": 917
+        },
+        {
+          "mp_name": "P KARUNAKARAN",
+          "party": "CPM",
+          "count": 897
+        },
+        {
+          "mp_name": "KODIKKUNNIL SURESH",
+          "party": "INC",
+          "count": 668
+        },
+        {
+          "mp_name": "ANTO ANTONY",
+          "party": "INC",
+          "count": 655
+        },
+        {
+          "mp_name": "MULLAPPALLY RAMACHANDRAN",
+          "party": "INC",
+          "count": 643
+        },
+        {
+          "mp_name": "ANTO ANTONY PUNNATHANIYIL",
+          "party": "INC",
+          "count": 614
+        },
+        {
+          "mp_name": "T. GOVINDAN",
+          "party": "CPM",
+          "count": 589
+        },
+        {
+          "mp_name": "P.K.BIJU",
+          "party": "CPM",
+          "count": 577
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "INC",
+          "count": 8624
+        },
+        {
+          "name": "CPM",
+          "count": 8182
+        },
+        {
+          "name": "CPI",
+          "count": 1328
+        },
+        {
+          "name": "KEC(M)",
+          "count": 1209
+        },
+        {
+          "name": "IND",
+          "count": 766
+        },
+        {
+          "name": "IFDP",
+          "count": 504
+        },
+        {
+          "name": "RSP",
+          "count": 465
+        },
+        {
+          "name": "IUML",
+          "count": 449
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 73,
+        "matched": 19949,
+        "no_match": 30
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "OVERSEAS INDIAN AFFAIRS",
+          "count": 166,
+          "share": 0.00828,
+          "national_share": 0.00245,
+          "lift": 3.38
+        },
+        {
+          "ministry": "AYUSH",
+          "count": 108,
+          "share": 0.00539,
+          "national_share": 0.00247,
+          "lift": 2.18
+        },
+        {
+          "ministry": "MINORITY AFFAIRS",
+          "count": 152,
+          "share": 0.00758,
+          "national_share": 0.00431,
+          "lift": 1.76
+        },
+        {
+          "ministry": "SHIPPING",
+          "count": 215,
+          "share": 0.01072,
+          "national_share": 0.00722,
+          "lift": 1.49
+        },
+        {
+          "ministry": "ATOMIC ENERGY",
+          "count": 158,
+          "share": 0.00788,
+          "national_share": 0.0054,
+          "lift": 1.46
+        },
+        {
+          "ministry": "WOMEN AND CHILD DEVELOPMENT",
+          "count": 280,
+          "share": 0.01396,
+          "national_share": 0.00986,
+          "lift": 1.42
+        },
+        {
+          "ministry": "DRINKING WATER AND SANITATION",
+          "count": 136,
+          "share": 0.00678,
+          "national_share": 0.00484,
+          "lift": 1.4
+        },
+        {
+          "ministry": "COMMERCE AND INDUSTRY",
+          "count": 910,
+          "share": 0.04538,
+          "national_share": 0.03414,
+          "lift": 1.33
+        }
+      ]
+    },
+    {
+      "state": "Lakshadweep",
+      "total_questions": 1090,
+      "starred_count": 49,
+      "unstarred_count": 1041,
+      "unique_mps": 3,
+      "unique_ministries": 53,
+      "by_lok_sabha": {
+        "14": 118,
+        "15": 621,
+        "16": 351
+      },
+      "by_year": {
+        "2004": 27,
+        "2005": 42,
+        "2006": 31,
+        "2007": 11,
+        "2008": 7,
+        "2010": 71,
+        "2011": 179,
+        "2012": 179,
+        "2013": 167,
+        "2014": 117,
+        "2015": 79,
+        "2016": 63,
+        "2017": 70,
+        "2018": 36,
+        "2019": 11
+      },
+      "top_ministries": [
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 102
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 99
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 79
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 64
+        },
+        {
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "count": 53
+        },
+        {
+          "ministry": "CIVIL AVIATION",
+          "count": 46
+        },
+        {
+          "ministry": "SHIPPING",
+          "count": 41
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 38
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "HAMDULLAH SAYEED",
+          "party": "INC",
+          "count": 621
+        },
+        {
+          "mp_name": "P.P. MOHAMMED FAIZAL",
+          "party": "NCP",
+          "count": 351
+        },
+        {
+          "mp_name": "DR. P. POOKUNHIKOYA",
+          "party": "JD(U)",
+          "count": 118
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "INC",
+          "count": 621
+        },
+        {
+          "name": "NCP",
+          "count": 351
+        },
+        {
+          "name": "JD(U)",
+          "count": 118
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 4,
+        "matched": 1085,
+        "no_match": 1
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "SHIPPING",
+          "count": 41,
+          "share": 0.03761,
+          "national_share": 0.00722,
+          "lift": 5.21
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 102,
+          "share": 0.09358,
+          "national_share": 0.04623,
+          "lift": 2.02
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 99,
+          "share": 0.09083,
+          "national_share": 0.05381,
+          "lift": 1.69
+        },
+        {
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "count": 53,
+          "share": 0.04862,
+          "national_share": 0.03389,
+          "lift": 1.43
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 79,
+          "share": 0.07248,
+          "national_share": 0.05107,
+          "lift": 1.42
+        },
+        {
+          "ministry": "CIVIL AVIATION",
+          "count": 46,
+          "share": 0.0422,
+          "national_share": 0.03128,
+          "lift": 1.35
+        },
+        {
+          "ministry": "LABOUR AND EMPLOYMENT",
+          "count": 31,
+          "share": 0.02844,
+          "national_share": 0.02154,
+          "lift": 1.32
+        },
+        {
+          "ministry": "DEFENCE",
+          "count": 37,
+          "share": 0.03394,
+          "national_share": 0.02735,
+          "lift": 1.24
+        }
+      ]
+    },
+    {
+      "state": "Madhya Pradesh",
+      "total_questions": 22304,
+      "starred_count": 2003,
+      "unstarred_count": 20301,
+      "unique_mps": 102,
+      "unique_ministries": 59,
+      "by_lok_sabha": {
+        "13": 5609,
+        "14": 4523,
+        "15": 5629,
+        "16": 6543
+      },
+      "by_year": {
+        "1999": 4,
+        "2000": 1732,
+        "2001": 1498,
+        "2002": 1303,
+        "2003": 1044,
+        "2004": 648,
+        "2005": 1247,
+        "2006": 971,
+        "2007": 1029,
+        "2008": 598,
+        "2009": 667,
+        "2010": 1240,
+        "2011": 1250,
+        "2012": 1457,
+        "2013": 965,
+        "2014": 813,
+        "2015": 1521,
+        "2016": 1555,
+        "2017": 1192,
+        "2018": 1334,
+        "2019": 236
+      },
+      "top_ministries": [
+        {
+          "ministry": "RAILWAYS",
+          "count": 1372
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 1335
+        },
+        {
+          "ministry": "FINANCE",
+          "count": 1319
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 1301
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 1217
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 1086
+        },
+        {
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "count": 885
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 827
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "GANESH SINGH",
+          "party": "BJP",
+          "count": 1472
+        },
+        {
+          "mp_name": "RAKESH SINGH",
+          "party": "BJP",
+          "count": 1016
+        },
+        {
+          "mp_name": "SUDHIR GUPTA",
+          "party": "BJP",
+          "count": 1015
+        },
+        {
+          "mp_name": "JYOTIRADITYA M SCINDIA",
+          "party": "INC",
+          "count": 854
+        },
+        {
+          "mp_name": "VIRENDRA KUMAR",
+          "party": "BJP",
+          "count": 807
+        },
+        {
+          "mp_name": "DALPAT SINGH PARASTE",
+          "party": "BJP",
+          "count": 742
+        },
+        {
+          "mp_name": "BHUPENDRA SINGH",
+          "party": "BJP",
+          "count": 615
+        },
+        {
+          "mp_name": "JYOTI DHURVE",
+          "party": "BJP",
+          "count": 598
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "BJP",
+          "count": 19328
+        },
+        {
+          "name": "INC",
+          "count": 5332
+        },
+        {
+          "name": "BSP",
+          "count": 110
+        },
+        {
+          "name": "SamSP",
+          "count": 24
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 141,
+        "matched": 22130,
+        "no_match": 33
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "YOUTH AFFAIRS AND SPORTS",
+          "count": 328,
+          "share": 0.01471,
+          "national_share": 0.01118,
+          "lift": 1.32
+        },
+        {
+          "ministry": "WATER RESOURCES, RIVER DEVELOPMENT AND GANAGA REJUVENATION",
+          "count": 165,
+          "share": 0.0074,
+          "national_share": 0.00562,
+          "lift": 1.32
+        },
+        {
+          "ministry": "AYUSH",
+          "count": 68,
+          "share": 0.00305,
+          "national_share": 0.00247,
+          "lift": 1.24
+        },
+        {
+          "ministry": "WOMEN AND CHILD DEVELOPMENT",
+          "count": 270,
+          "share": 0.01211,
+          "national_share": 0.00986,
+          "lift": 1.23
+        },
+        {
+          "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+          "count": 419,
+          "share": 0.01879,
+          "national_share": 0.01559,
+          "lift": 1.21
+        },
+        {
+          "ministry": "DEFENCE",
+          "count": 728,
+          "share": 0.03264,
+          "national_share": 0.02735,
+          "lift": 1.19
+        },
+        {
+          "ministry": "RURAL DEVELOPMENT",
+          "count": 674,
+          "share": 0.03022,
+          "national_share": 0.02548,
+          "lift": 1.19
+        },
+        {
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "count": 885,
+          "share": 0.03968,
+          "national_share": 0.03389,
+          "lift": 1.17
+        }
+      ]
+    },
+    {
+      "state": "Maharashtra",
+      "total_questions": 57993,
+      "starred_count": 5696,
+      "unstarred_count": 52297,
+      "unique_mps": 151,
+      "unique_ministries": 59,
+      "by_lok_sabha": {
+        "13": 15639,
+        "14": 12350,
+        "15": 14852,
+        "16": 15152
+      },
+      "by_year": {
+        "1999": 28,
+        "2000": 4651,
+        "2001": 3885,
+        "2002": 3922,
+        "2003": 3101,
+        "2004": 1622,
+        "2005": 3406,
+        "2006": 2702,
+        "2007": 2896,
+        "2008": 1570,
+        "2009": 2367,
+        "2010": 3564,
+        "2011": 2709,
+        "2012": 3282,
+        "2013": 2719,
+        "2014": 2752,
+        "2015": 3600,
+        "2016": 3327,
+        "2017": 2307,
+        "2018": 2932,
+        "2019": 651
+      },
+      "top_ministries": [
+        {
+          "ministry": "FINANCE",
+          "count": 4317
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 3477
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 3303
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 3044
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 2869
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 2779
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 2417
+        },
+        {
+          "ministry": "COMMERCE AND INDUSTRY",
+          "count": 2128
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "ADSUL ANANDRAO VITHOBA",
+          "party": "SHS",
+          "count": 4006
+        },
+        {
+          "mp_name": "CHANDRAKANT KHAIRE",
+          "party": "SHS",
+          "count": 2009
+        },
+        {
+          "mp_name": "SUPRIYA SULE",
+          "party": "NCP",
+          "count": 1921
+        },
+        {
+          "mp_name": "EKNATH M. GAIKWAD",
+          "party": "INC",
+          "count": 1812
+        },
+        {
+          "mp_name": "CHAVAN HARISHCHANDRA DEORAM",
+          "party": "BJP",
+          "count": 1424
+        },
+        {
+          "mp_name": "DHOTRE SANJAY SHAMRAO",
+          "party": "BJP",
+          "count": 1334
+        },
+        {
+          "mp_name": "ADHALARAO PATIL SHIVAJIRAO",
+          "party": "SHS",
+          "count": 1325
+        },
+        {
+          "mp_name": "RAMSHETH THAKUR",
+          "party": "PWPI",
+          "count": 1262
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "SHS",
+          "count": 29461
+        },
+        {
+          "name": "BJP",
+          "count": 20705
+        },
+        {
+          "name": "INC",
+          "count": 14435
+        },
+        {
+          "name": "NCP",
+          "count": 10351
+        },
+        {
+          "name": "PWPI",
+          "count": 1262
+        },
+        {
+          "name": "IND",
+          "count": 1123
+        },
+        {
+          "name": "RPI(A)",
+          "count": 1029
+        },
+        {
+          "name": "SWP",
+          "count": 777
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 420,
+        "matched": 57504,
+        "no_match": 69
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "URBAN EMPLOYMENT AND POVERTY ALLEVIATION",
+          "count": 120,
+          "share": 0.00207,
+          "national_share": 0.00154,
+          "lift": 1.35
+        },
+        {
+          "ministry": "DISINVESTMENT",
+          "count": 135,
+          "share": 0.00233,
+          "national_share": 0.00182,
+          "lift": 1.28
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 3477,
+          "share": 0.05996,
+          "national_share": 0.05381,
+          "lift": 1.11
+        },
+        {
+          "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+          "count": 1612,
+          "share": 0.0278,
+          "national_share": 0.02511,
+          "lift": 1.11
+        },
+        {
+          "ministry": "EXTERNAL AFFAIRS",
+          "count": 1310,
+          "share": 0.02259,
+          "national_share": 0.02044,
+          "lift": 1.1
+        },
+        {
+          "ministry": "SCIENCE AND TECHNOLOGY",
+          "count": 499,
+          "share": 0.0086,
+          "national_share": 0.00791,
+          "lift": 1.09
+        },
+        {
+          "ministry": "CIVIL AVIATION",
+          "count": 1957,
+          "share": 0.03375,
+          "national_share": 0.03128,
+          "lift": 1.08
+        },
+        {
+          "ministry": "DEFENCE",
+          "count": 1710,
+          "share": 0.02949,
+          "national_share": 0.02735,
+          "lift": 1.08
+        }
+      ]
+    },
+    {
+      "state": "Manipur",
+      "total_questions": 737,
+      "starred_count": 63,
+      "unstarred_count": 674,
+      "unique_mps": 5,
+      "unique_ministries": 48,
+      "by_lok_sabha": {
+        "13": 157,
+        "14": 180,
+        "15": 209,
+        "16": 191
+      },
+      "by_year": {
+        "2000": 102,
+        "2001": 7,
+        "2002": 16,
+        "2003": 32,
+        "2004": 23,
+        "2005": 32,
+        "2006": 37,
+        "2007": 49,
+        "2008": 31,
+        "2009": 49,
+        "2010": 62,
+        "2011": 37,
+        "2012": 25,
+        "2013": 41,
+        "2014": 46,
+        "2015": 33,
+        "2016": 35,
+        "2017": 30,
+        "2018": 46,
+        "2019": 4
+      },
+      "top_ministries": [
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 92
+        },
+        {
+          "ministry": "FINANCE",
+          "count": 65
+        },
+        {
+          "ministry": "EXTERNAL AFFAIRS",
+          "count": 44
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 38
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 35
+        },
+        {
+          "ministry": "CIVIL AVIATION",
+          "count": 34
+        },
+        {
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "count": 33
+        },
+        {
+          "ministry": "DEFENCE",
+          "count": 29
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "DR. THOKCHOM MEINYA",
+          "party": "INC",
+          "count": 493
+        },
+        {
+          "mp_name": "HOLKHOMANG",
+          "party": "NCP",
+          "count": 144
+        },
+        {
+          "mp_name": "MANI CHARENAMEI",
+          "party": "IND",
+          "count": 60
+        },
+        {
+          "mp_name": "THANGSO BAITE",
+          "party": "INC",
+          "count": 27
+        },
+        {
+          "mp_name": "TH. CHAOBA",
+          "party": "MSCP",
+          "count": 13
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "INC",
+          "count": 520
+        },
+        {
+          "name": "NCP",
+          "count": 144
+        },
+        {
+          "name": "IND",
+          "count": 60
+        },
+        {
+          "name": "MSCP",
+          "count": 13
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 4,
+        "matched": 733
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "EXTERNAL AFFAIRS",
+          "count": 44,
+          "share": 0.0597,
+          "national_share": 0.02044,
+          "lift": 2.92
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 92,
+          "share": 0.12483,
+          "national_share": 0.04623,
+          "lift": 2.7
+        },
+        {
+          "ministry": "CIVIL AVIATION",
+          "count": 34,
+          "share": 0.04613,
+          "national_share": 0.03128,
+          "lift": 1.47
+        },
+        {
+          "ministry": "DEFENCE",
+          "count": 29,
+          "share": 0.03935,
+          "national_share": 0.02735,
+          "lift": 1.44
+        },
+        {
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "count": 33,
+          "share": 0.04478,
+          "national_share": 0.03389,
+          "lift": 1.32
+        },
+        {
+          "ministry": "FINANCE",
+          "count": 65,
+          "share": 0.0882,
+          "national_share": 0.07192,
+          "lift": 1.23
+        },
+        {
+          "ministry": "COMMERCE AND INDUSTRY",
+          "count": 25,
+          "share": 0.03392,
+          "national_share": 0.03414,
+          "lift": 0.99
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 38,
+          "share": 0.05156,
+          "national_share": 0.05381,
+          "lift": 0.96
+        }
+      ]
+    },
+    {
+      "state": "Meghalaya",
+      "total_questions": 544,
+      "starred_count": 43,
+      "unstarred_count": 501,
+      "unique_mps": 5,
+      "unique_ministries": 54,
+      "by_lok_sabha": {
+        "13": 235,
+        "15": 27,
+        "16": 282
+      },
+      "by_year": {
+        "2000": 36,
+        "2001": 34,
+        "2002": 139,
+        "2003": 26,
+        "2012": 1,
+        "2013": 16,
+        "2014": 40,
+        "2015": 80,
+        "2016": 49,
+        "2017": 44,
+        "2018": 56,
+        "2019": 23
+      },
+      "top_ministries": [
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 46
+        },
+        {
+          "ministry": "FINANCE",
+          "count": 36
+        },
+        {
+          "ministry": "CIVIL AVIATION",
+          "count": 31
+        },
+        {
+          "ministry": "COMMERCE AND INDUSTRY",
+          "count": 30
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 29
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 26
+        },
+        {
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "count": 20
+        },
+        {
+          "ministry": "PETROLEUM AND NATURAL GAS",
+          "count": 19
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "VINCENT H. PALA",
+          "party": "INC",
+          "count": 263
+        },
+        {
+          "mp_name": "PATY RIPPLE KYNDIAH",
+          "party": "INC",
+          "count": 235
+        },
+        {
+          "mp_name": "VINCENT H PALA",
+          "party": "INC",
+          "count": 27
+        },
+        {
+          "mp_name": "CONRAD KONGKAL",
+          "party": "NPP",
+          "count": 16
+        },
+        {
+          "mp_name": "PURNO AGITOK SANGMA",
+          "party": "NPEP",
+          "count": 3
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "INC",
+          "count": 525
+        },
+        {
+          "name": "NPP",
+          "count": 16
+        },
+        {
+          "name": "NPEP",
+          "count": 3
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 8,
+        "matched": 535,
+        "no_match": 1
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 46,
+          "share": 0.08456,
+          "national_share": 0.04623,
+          "lift": 1.83
+        },
+        {
+          "ministry": "CIVIL AVIATION",
+          "count": 31,
+          "share": 0.05699,
+          "national_share": 0.03128,
+          "lift": 1.82
+        },
+        {
+          "ministry": "COMMERCE AND INDUSTRY",
+          "count": 30,
+          "share": 0.05515,
+          "national_share": 0.03414,
+          "lift": 1.62
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 26,
+          "share": 0.04779,
+          "national_share": 0.03888,
+          "lift": 1.23
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 29,
+          "share": 0.05331,
+          "national_share": 0.05381,
+          "lift": 0.99
+        },
+        {
+          "ministry": "FINANCE",
+          "count": 36,
+          "share": 0.06618,
+          "national_share": 0.07192,
+          "lift": 0.92
+        }
+      ]
+    },
+    {
+      "state": "Mizoram",
+      "total_questions": 31,
+      "starred_count": 2,
+      "unstarred_count": 29,
+      "unique_mps": 3,
+      "unique_ministries": 17,
+      "by_lok_sabha": {
+        "13": 6,
+        "14": 8,
+        "15": 12,
+        "16": 5
+      },
+      "by_year": {
+        "2000": 6,
+        "2004": 4,
+        "2006": 1,
+        "2008": 3,
+        "2009": 1,
+        "2010": 4,
+        "2011": 4,
+        "2012": 1,
+        "2014": 2,
+        "2015": 2,
+        "2016": 2,
+        "2018": 1
+      },
+      "top_ministries": [
+        {
+          "ministry": "PETROLEUM AND NATURAL GAS",
+          "count": 5
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 4
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 3
+        },
+        {
+          "ministry": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
+          "count": 3
+        },
+        {
+          "ministry": "CIVIL AVIATION",
+          "count": 2
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 2
+        },
+        {
+          "ministry": "INFORMATION AND BROADCASTING",
+          "count": 2
+        },
+        {
+          "ministry": "CHEMICALS AND FERTILIZERS",
+          "count": 1
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "C.L.RUALA",
+          "party": "INC",
+          "count": 12
+        },
+        {
+          "mp_name": "VANLALZAWMA",
+          "party": "MNF",
+          "count": 8
+        },
+        {
+          "mp_name": "VANLALZAWMA",
+          "party": "IND",
+          "count": 6
+        },
+        {
+          "mp_name": "C. L. RUALA",
+          "party": "INC",
+          "count": 5
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "INC",
+          "count": 17
+        },
+        {
+          "name": "MNF",
+          "count": 8
+        },
+        {
+          "name": "IND",
+          "count": 6
+        }
+      ],
+      "source_coverage": {
+        "matched": 31
+      },
+      "over_indexed_ministries": []
+    },
+    {
+      "state": "Nagaland",
+      "total_questions": 174,
+      "starred_count": 12,
+      "unstarred_count": 162,
+      "unique_mps": 5,
+      "unique_ministries": 40,
+      "by_lok_sabha": {
+        "13": 110,
+        "14": 7,
+        "15": 33,
+        "16": 24
+      },
+      "by_year": {
+        "2000": 21,
+        "2001": 33,
+        "2002": 25,
+        "2003": 31,
+        "2004": 2,
+        "2005": 4,
+        "2006": 1,
+        "2010": 2,
+        "2011": 10,
+        "2012": 20,
+        "2013": 1,
+        "2014": 4,
+        "2015": 9,
+        "2016": 4,
+        "2017": 3,
+        "2018": 4
+      },
+      "top_ministries": [
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 23
+        },
+        {
+          "ministry": "PETROLEUM AND NATURAL GAS",
+          "count": 16
+        },
+        {
+          "ministry": "CIVIL AVIATION",
+          "count": 15
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 13
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 12
+        },
+        {
+          "ministry": "DEFENCE",
+          "count": 7
+        },
+        {
+          "ministry": "FINANCE",
+          "count": 6
+        },
+        {
+          "ministry": "DEVELOPMENT OF NORTH EASTERN REGION",
+          "count": 6
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "K. ASUNGBA SANGTAM",
+          "party": "INC",
+          "count": 110
+        },
+        {
+          "mp_name": "C.M. CHANG",
+          "party": "NPF",
+          "count": 33
+        },
+        {
+          "mp_name": "NEIPHIU RIO",
+          "party": "NPF",
+          "count": 20
+        },
+        {
+          "mp_name": "W. WANGYUH",
+          "party": "NPF",
+          "count": 7
+        },
+        {
+          "mp_name": "TOKHEHO",
+          "party": "NDPP",
+          "count": 4
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "INC",
+          "count": 110
+        },
+        {
+          "name": "NPF",
+          "count": 60
+        },
+        {
+          "name": "NDPP",
+          "count": 4
+        }
+      ],
+      "source_coverage": {
+        "matched": 174
+      },
+      "over_indexed_ministries": []
+    },
+    {
+      "state": "Nominated",
+      "total_questions": 745,
+      "starred_count": 75,
+      "unstarred_count": 670,
+      "unique_mps": 5,
+      "unique_ministries": 51,
+      "by_lok_sabha": {
+        "13": 4,
+        "14": 110,
+        "15": 287,
+        "16": 344
+      },
+      "by_year": {
+        "2002": 2,
+        "2003": 2,
+        "2005": 36,
+        "2006": 41,
+        "2007": 11,
+        "2008": 22,
+        "2010": 40,
+        "2011": 69,
+        "2012": 90,
+        "2013": 68,
+        "2014": 20,
+        "2015": 1,
+        "2016": 90,
+        "2017": 92,
+        "2018": 138,
+        "2019": 23
+      },
+      "top_ministries": [
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 68
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 58
+        },
+        {
+          "ministry": "FINANCE",
+          "count": 37
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 34
+        },
+        {
+          "ministry": "CIVIL AVIATION",
+          "count": 31
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 31
+        },
+        {
+          "ministry": "HOUSING AND URBAN AFFAIRS",
+          "count": 27
+        },
+        {
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "count": 24
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "GEORGE BAKER",
+          "party": "Nominated",
+          "count": 254
+        },
+        {
+          "mp_name": "INGRID MCLEOD",
+          "party": "Nominated",
+          "count": 239
+        },
+        {
+          "mp_name": "PROF. RICHARD HAY",
+          "party": "Nominated",
+          "count": 173
+        },
+        {
+          "mp_name": "DR. CHARLES DIAS",
+          "party": "Nominated",
+          "count": 159
+        },
+        {
+          "mp_name": "BEATRIX DSOUZA",
+          "party": "Nominated",
+          "count": 4
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "Nominated",
+          "count": 829
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 3,
+        "matched": 741,
+        "no_match": 1
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 68,
+          "share": 0.09128,
+          "national_share": 0.05381,
+          "lift": 1.7
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 58,
+          "share": 0.07785,
+          "national_share": 0.05107,
+          "lift": 1.52
+        },
+        {
+          "ministry": "HOUSING AND URBAN AFFAIRS",
+          "count": 27,
+          "share": 0.03624,
+          "national_share": 0.02644,
+          "lift": 1.37
+        },
+        {
+          "ministry": "CIVIL AVIATION",
+          "count": 31,
+          "share": 0.04161,
+          "national_share": 0.03128,
+          "lift": 1.33
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 34,
+          "share": 0.04564,
+          "national_share": 0.04623,
+          "lift": 0.99
+        },
+        {
+          "ministry": "FINANCE",
+          "count": 37,
+          "share": 0.04966,
+          "national_share": 0.07192,
+          "lift": 0.69
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 31,
+          "share": 0.04161,
+          "national_share": 0.06026,
+          "lift": 0.69
+        }
+      ]
+    },
+    {
+      "state": "Odisha",
+      "total_questions": 20322,
+      "starred_count": 1859,
+      "unstarred_count": 18463,
+      "unique_mps": 61,
+      "unique_ministries": 59,
+      "by_lok_sabha": {
+        "13": 3869,
+        "14": 5725,
+        "15": 6729,
+        "16": 3999
+      },
+      "by_year": {
+        "1999": 1,
+        "2000": 985,
+        "2001": 1022,
+        "2002": 933,
+        "2003": 908,
+        "2004": 749,
+        "2005": 1550,
+        "2006": 1215,
+        "2007": 1254,
+        "2008": 900,
+        "2009": 1237,
+        "2010": 1501,
+        "2011": 1140,
+        "2012": 1518,
+        "2013": 1223,
+        "2014": 788,
+        "2015": 1087,
+        "2016": 987,
+        "2017": 541,
+        "2018": 626,
+        "2019": 157
+      },
+      "top_ministries": [
+        {
+          "ministry": "FINANCE",
+          "count": 1305
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 1106
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 1055
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 1035
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 929
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 925
+        },
+        {
+          "ministry": "COMMERCE AND INDUSTRY",
+          "count": 843
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 789
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "ANANTA NAYAK",
+          "party": "BJP",
+          "count": 1493
+        },
+        {
+          "mp_name": "BHARTRUHARI MAHTAB",
+          "party": "BJD",
+          "count": 1390
+        },
+        {
+          "mp_name": "BAIJAYANT PANDA",
+          "party": "BJD",
+          "count": 1315
+        },
+        {
+          "mp_name": "SUGRIB SINGH",
+          "party": "BJD",
+          "count": 1162
+        },
+        {
+          "mp_name": "BRAJA KISHORE TRIPATHY",
+          "party": "BJD",
+          "count": 1130
+        },
+        {
+          "mp_name": "PRADEEP KUMAR MAJHI",
+          "party": "INC",
+          "count": 1099
+        },
+        {
+          "mp_name": "RUDRAMADHAB RAY",
+          "party": "BJD",
+          "count": 827
+        },
+        {
+          "mp_name": "KALIKESH NARAYAN SINGH DEO",
+          "party": "BJD",
+          "count": 791
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "BJD",
+          "count": 14317
+        },
+        {
+          "name": "BJP",
+          "count": 3810
+        },
+        {
+          "name": "INC",
+          "count": 3207
+        },
+        {
+          "name": "CPI",
+          "count": 483
+        },
+        {
+          "name": "JMM",
+          "count": 16
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 78,
+        "matched": 20232,
+        "no_match": 12
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "MINES",
+          "count": 314,
+          "share": 0.01545,
+          "national_share": 0.00611,
+          "lift": 2.53
+        },
+        {
+          "ministry": "TRIBAL AFFAIRS",
+          "count": 361,
+          "share": 0.01776,
+          "national_share": 0.0087,
+          "lift": 2.04
+        },
+        {
+          "ministry": "STEEL",
+          "count": 276,
+          "share": 0.01358,
+          "national_share": 0.00752,
+          "lift": 1.81
+        },
+        {
+          "ministry": "SHIPPING",
+          "count": 207,
+          "share": 0.01019,
+          "national_share": 0.00722,
+          "lift": 1.41
+        },
+        {
+          "ministry": "COAL",
+          "count": 400,
+          "share": 0.01968,
+          "national_share": 0.01404,
+          "lift": 1.4
+        },
+        {
+          "ministry": "FOOD PROCESSING INDUSTRIES",
+          "count": 135,
+          "share": 0.00664,
+          "national_share": 0.00477,
+          "lift": 1.39
+        },
+        {
+          "ministry": "EARTH SCIENCES",
+          "count": 71,
+          "share": 0.00349,
+          "national_share": 0.00267,
+          "lift": 1.31
+        },
+        {
+          "ministry": "PLANNING",
+          "count": 255,
+          "share": 0.01255,
+          "national_share": 0.00978,
+          "lift": 1.28
+        }
+      ]
+    },
+    {
+      "state": "Puducherry",
+      "total_questions": 426,
+      "starred_count": 37,
+      "unstarred_count": 389,
+      "unique_mps": 4,
+      "unique_ministries": 49,
+      "by_lok_sabha": {
+        "13": 16,
+        "14": 397,
+        "15": 2,
+        "16": 11
+      },
+      "by_year": {
+        "2000": 6,
+        "2001": 1,
+        "2002": 8,
+        "2003": 1,
+        "2004": 52,
+        "2005": 116,
+        "2006": 73,
+        "2007": 86,
+        "2008": 67,
+        "2009": 4,
+        "2012": 1,
+        "2014": 10,
+        "2015": 1
+      },
+      "top_ministries": [
+        {
+          "ministry": "AGRICULTURE",
+          "count": 31
+        },
+        {
+          "ministry": "FINANCE",
+          "count": 23
+        },
+        {
+          "ministry": "CIVIL AVIATION",
+          "count": 22
+        },
+        {
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "count": 21
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 20
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 18
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 17
+        },
+        {
+          "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+          "count": 17
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "M. RAMADASS",
+          "party": "PMK",
+          "count": 397
+        },
+        {
+          "mp_name": "M O H FAROOK",
+          "party": "INC",
+          "count": 16
+        },
+        {
+          "mp_name": "R. RADHAKRISHNAN",
+          "party": "AINRC",
+          "count": 11
+        },
+        {
+          "mp_name": "NARAYANASAMY",
+          "party": "INC",
+          "count": 2
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "PMK",
+          "count": 397
+        },
+        {
+          "name": "INC",
+          "count": 18
+        },
+        {
+          "name": "AINRC",
+          "count": 11
+        }
+      ],
+      "source_coverage": {
+        "matched": 426
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "AGRICULTURE",
+          "count": 31,
+          "share": 0.07277,
+          "national_share": 0.05392,
+          "lift": 1.35
+        }
+      ]
+    },
+    {
+      "state": "Punjab",
+      "total_questions": 5312,
+      "starred_count": 449,
+      "unstarred_count": 4863,
+      "unique_mps": 40,
+      "unique_ministries": 59,
+      "by_lok_sabha": {
+        "13": 1102,
+        "14": 738,
+        "15": 1910,
+        "16": 1562
+      },
+      "by_year": {
+        "1999": 1,
+        "2000": 404,
+        "2001": 292,
+        "2002": 226,
+        "2003": 179,
+        "2004": 88,
+        "2005": 275,
+        "2006": 154,
+        "2007": 120,
+        "2008": 95,
+        "2009": 133,
+        "2010": 524,
+        "2011": 448,
+        "2012": 494,
+        "2013": 288,
+        "2014": 313,
+        "2015": 310,
+        "2016": 302,
+        "2017": 296,
+        "2018": 313,
+        "2019": 57
+      },
+      "top_ministries": [
+        {
+          "ministry": "FINANCE",
+          "count": 441
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 327
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 292
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 287
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 227
+        },
+        {
+          "ministry": "DEFENCE",
+          "count": 218
+        },
+        {
+          "ministry": "EXTERNAL AFFAIRS",
+          "count": 203
+        },
+        {
+          "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+          "count": 200
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "RAVNEET SINGH BITTU",
+          "party": "INC",
+          "count": 483
+        },
+        {
+          "mp_name": "RAVNEET SINGH",
+          "party": "INC",
+          "count": 447
+        },
+        {
+          "mp_name": "PREM SINGH CHANDUMAJRA",
+          "party": "SAD",
+          "count": 433
+        },
+        {
+          "mp_name": "JAGMEET SINGH  BRAR",
+          "party": "INC",
+          "count": 410
+        },
+        {
+          "mp_name": "PARTAP SINGH BAJWA",
+          "party": "INC",
+          "count": 356
+        },
+        {
+          "mp_name": "NAVJOT SINGH SIDHU",
+          "party": "BJP",
+          "count": 333
+        },
+        {
+          "mp_name": "MANISH TEWARI",
+          "party": "INC",
+          "count": 311
+        },
+        {
+          "mp_name": "AVINASH RAI KHANNA",
+          "party": "BJP",
+          "count": 290
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "INC",
+          "count": 2582
+        },
+        {
+          "name": "SAD",
+          "count": 1720
+        },
+        {
+          "name": "BJP",
+          "count": 647
+        },
+        {
+          "name": "AAAP",
+          "count": 307
+        },
+        {
+          "name": "CPI",
+          "count": 201
+        },
+        {
+          "name": "SAD(M)",
+          "count": 50
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 25,
+        "matched": 5281,
+        "no_match": 6
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "EXTERNAL AFFAIRS",
+          "count": 203,
+          "share": 0.03822,
+          "national_share": 0.02044,
+          "lift": 1.87
+        },
+        {
+          "ministry": "FOOD PROCESSING INDUSTRIES",
+          "count": 43,
+          "share": 0.00809,
+          "national_share": 0.00477,
+          "lift": 1.7
+        },
+        {
+          "ministry": "DEFENCE",
+          "count": 218,
+          "share": 0.04104,
+          "national_share": 0.02735,
+          "lift": 1.5
+        },
+        {
+          "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+          "count": 200,
+          "share": 0.03765,
+          "national_share": 0.02511,
+          "lift": 1.5
+        },
+        {
+          "ministry": "ATOMIC ENERGY",
+          "count": 43,
+          "share": 0.00809,
+          "national_share": 0.0054,
+          "lift": 1.5
+        },
+        {
+          "ministry": "LAW AND JUSTICE",
+          "count": 91,
+          "share": 0.01713,
+          "national_share": 0.01258,
+          "lift": 1.36
+        },
+        {
+          "ministry": "NEW AND RENEWABLE ENERGY",
+          "count": 72,
+          "share": 0.01355,
+          "national_share": 0.00995,
+          "lift": 1.36
+        },
+        {
+          "ministry": "CHEMICALS AND FERTILIZERS",
+          "count": 116,
+          "share": 0.02184,
+          "national_share": 0.01631,
+          "lift": 1.34
+        }
+      ]
+    },
+    {
+      "state": "Rajasthan",
+      "total_questions": 19807,
+      "starred_count": 1517,
+      "unstarred_count": 18290,
+      "unique_mps": 83,
+      "unique_ministries": 59,
+      "by_lok_sabha": {
+        "13": 3397,
+        "14": 4059,
+        "15": 5180,
+        "16": 7171
+      },
+      "by_year": {
+        "1999": 2,
+        "2000": 939,
+        "2001": 958,
+        "2002": 900,
+        "2003": 586,
+        "2004": 618,
+        "2005": 1123,
+        "2006": 671,
+        "2007": 914,
+        "2008": 669,
+        "2009": 485,
+        "2010": 1128,
+        "2011": 1061,
+        "2012": 1372,
+        "2013": 1043,
+        "2014": 1243,
+        "2015": 1879,
+        "2016": 1653,
+        "2017": 1101,
+        "2018": 1246,
+        "2019": 216
+      },
+      "top_ministries": [
+        {
+          "ministry": "FINANCE",
+          "count": 1297
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 1114
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 1104
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 1084
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 994
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 840
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 833
+        },
+        {
+          "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+          "count": 700
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "DUSHYANT SINGH",
+          "party": "BJP",
+          "count": 1205
+        },
+        {
+          "mp_name": "ARJUN RAM MEGHWAL",
+          "party": "BJP",
+          "count": 1081
+        },
+        {
+          "mp_name": "DEVJI PATEL",
+          "party": "BJP",
+          "count": 977
+        },
+        {
+          "mp_name": "KAILASH MEGHWAL",
+          "party": "BJP",
+          "count": 913
+        },
+        {
+          "mp_name": "DR. JASWANT SINGH YADAV",
+          "party": "BJP",
+          "count": 805
+        },
+        {
+          "mp_name": "RAGHUVEER SINGH KOSHAL",
+          "party": "BJP",
+          "count": 739
+        },
+        {
+          "mp_name": "CHANDRA PRAKASH JOSHI",
+          "party": "BJP",
+          "count": 669
+        },
+        {
+          "mp_name": "OM BIRLA",
+          "party": "BJP",
+          "count": 668
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "BJP",
+          "count": 16793
+        },
+        {
+          "name": "INC",
+          "count": 4452
+        },
+        {
+          "name": "IND",
+          "count": 592
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 105,
+        "matched": 19672,
+        "no_match": 30
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "AYUSH",
+          "count": 87,
+          "share": 0.00439,
+          "national_share": 0.00247,
+          "lift": 1.78
+        },
+        {
+          "ministry": "DRINKING WATER AND SANITATION",
+          "count": 158,
+          "share": 0.00798,
+          "national_share": 0.00484,
+          "lift": 1.65
+        },
+        {
+          "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+          "count": 99,
+          "share": 0.005,
+          "national_share": 0.00307,
+          "lift": 1.63
+        },
+        {
+          "ministry": "WATER RESOURCES, RIVER DEVELOPMENT AND GANAGA REJUVENATION",
+          "count": 178,
+          "share": 0.00899,
+          "national_share": 0.00562,
+          "lift": 1.6
+        },
+        {
+          "ministry": "WATER RESOURCES",
+          "count": 429,
+          "share": 0.02166,
+          "national_share": 0.01559,
+          "lift": 1.39
+        },
+        {
+          "ministry": "MINES",
+          "count": 160,
+          "share": 0.00808,
+          "national_share": 0.00611,
+          "lift": 1.32
+        },
+        {
+          "ministry": "RURAL DEVELOPMENT",
+          "count": 634,
+          "share": 0.03201,
+          "national_share": 0.02548,
+          "lift": 1.26
+        },
+        {
+          "ministry": "YOUTH AFFAIRS AND SPORTS",
+          "count": 280,
+          "share": 0.01414,
+          "national_share": 0.01118,
+          "lift": 1.26
+        }
+      ]
+    },
+    {
+      "state": "Sikkim",
+      "total_questions": 947,
+      "starred_count": 65,
+      "unstarred_count": 882,
+      "unique_mps": 3,
+      "unique_ministries": 54,
+      "by_lok_sabha": {
+        "13": 287,
+        "14": 79,
+        "15": 179,
+        "16": 402
+      },
+      "by_year": {
+        "2000": 131,
+        "2001": 80,
+        "2002": 60,
+        "2003": 16,
+        "2004": 27,
+        "2005": 9,
+        "2007": 23,
+        "2008": 17,
+        "2009": 12,
+        "2010": 13,
+        "2011": 46,
+        "2012": 69,
+        "2013": 37,
+        "2014": 81,
+        "2015": 137,
+        "2016": 73,
+        "2017": 49,
+        "2018": 63,
+        "2019": 4
+      },
+      "top_ministries": [
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 79
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 63
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 59
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 52
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 48
+        },
+        {
+          "ministry": "FINANCE",
+          "count": 47
+        },
+        {
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "count": 42
+        },
+        {
+          "ministry": "HOUSING AND URBAN AFFAIRS",
+          "count": 34
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "PREM DAS RAI",
+          "party": "SDF",
+          "count": 581
+        },
+        {
+          "mp_name": "BHIM PD. DAHAL",
+          "party": "SDF",
+          "count": 287
+        },
+        {
+          "mp_name": "NAKUL DAS RAI",
+          "party": "SDF",
+          "count": 79
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "SDF",
+          "count": 947
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 7,
+        "matched": 937,
+        "no_match": 3
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "DEVELOPMENT OF NORTH EASTERN REGION",
+          "count": 33,
+          "share": 0.03485,
+          "national_share": 0.00149,
+          "lift": 23.4
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 59,
+          "share": 0.0623,
+          "national_share": 0.03888,
+          "lift": 1.6
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 79,
+          "share": 0.08342,
+          "national_share": 0.05381,
+          "lift": 1.55
+        },
+        {
+          "ministry": "EXTERNAL AFFAIRS",
+          "count": 28,
+          "share": 0.02957,
+          "national_share": 0.02044,
+          "lift": 1.45
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 63,
+          "share": 0.06653,
+          "national_share": 0.04623,
+          "lift": 1.44
+        },
+        {
+          "ministry": "HOUSING AND URBAN AFFAIRS",
+          "count": 34,
+          "share": 0.0359,
+          "national_share": 0.02644,
+          "lift": 1.36
+        },
+        {
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "count": 42,
+          "share": 0.04435,
+          "national_share": 0.03389,
+          "lift": 1.31
+        },
+        {
+          "ministry": "RURAL DEVELOPMENT",
+          "count": 25,
+          "share": 0.0264,
+          "national_share": 0.02548,
+          "lift": 1.04
+        }
+      ]
+    },
+    {
+      "state": "Tamil Nadu",
+      "total_questions": 33673,
+      "starred_count": 2472,
+      "unstarred_count": 31201,
+      "unique_mps": 121,
+      "unique_ministries": 59,
+      "by_lok_sabha": {
+        "13": 4649,
+        "14": 4847,
+        "15": 11261,
+        "16": 12916
+      },
+      "by_year": {
+        "1999": 10,
+        "2000": 1276,
+        "2001": 1180,
+        "2002": 1185,
+        "2003": 989,
+        "2004": 300,
+        "2005": 1397,
+        "2006": 1245,
+        "2007": 1089,
+        "2008": 756,
+        "2009": 985,
+        "2010": 2508,
+        "2011": 1969,
+        "2012": 2778,
+        "2013": 2497,
+        "2014": 1753,
+        "2015": 3191,
+        "2016": 3232,
+        "2017": 2226,
+        "2018": 2626,
+        "2019": 481
+      },
+      "top_ministries": [
+        {
+          "ministry": "FINANCE",
+          "count": 2390
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 2101
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 1848
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 1753
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 1731
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 1549
+        },
+        {
+          "ministry": "CIVIL AVIATION",
+          "count": 1420
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 1363
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "S. K. KHARVENTHAN",
+          "party": "INC",
+          "count": 1187
+        },
+        {
+          "mp_name": "P. KUMAR",
+          "party": "ADMK",
+          "count": 1053
+        },
+        {
+          "mp_name": "RAMASUBBU S",
+          "party": "INC",
+          "count": 1053
+        },
+        {
+          "mp_name": "RADHAKRISHNAN T",
+          "party": "ADMK",
+          "count": 923
+        },
+        {
+          "mp_name": "S.R. VIJAYAKUMAR",
+          "party": "ADMK",
+          "count": 914
+        },
+        {
+          "mp_name": "E.G. SUGAVANAM",
+          "party": "DMK",
+          "count": 894
+        },
+        {
+          "mp_name": "DR. J. JAYAVARDHAN",
+          "party": "ADMK",
+          "count": 816
+        },
+        {
+          "mp_name": "P.D. ELANGOVAN",
+          "party": "PMK",
+          "count": 793
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "ADMK",
+          "count": 22574
+        },
+        {
+          "name": "INC",
+          "count": 6092
+        },
+        {
+          "name": "DMK",
+          "count": 5954
+        },
+        {
+          "name": "PMK",
+          "count": 1803
+        },
+        {
+          "name": "CPI",
+          "count": 856
+        },
+        {
+          "name": "CPM",
+          "count": 856
+        },
+        {
+          "name": "MDMK",
+          "count": 844
+        },
+        {
+          "name": "MADMK",
+          "count": 144
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 186,
+        "matched": 33418,
+        "no_match": 69
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "OCEAN DEVELOPMENT",
+          "count": 35,
+          "share": 0.00104,
+          "national_share": 0.0006,
+          "lift": 1.73
+        },
+        {
+          "ministry": "SPACE",
+          "count": 156,
+          "share": 0.00463,
+          "national_share": 0.00294,
+          "lift": 1.58
+        },
+        {
+          "ministry": "SHIPPING",
+          "count": 369,
+          "share": 0.01096,
+          "national_share": 0.00722,
+          "lift": 1.52
+        },
+        {
+          "ministry": "AYUSH",
+          "count": 124,
+          "share": 0.00368,
+          "national_share": 0.00247,
+          "lift": 1.49
+        },
+        {
+          "ministry": "EARTH SCIENCES",
+          "count": 133,
+          "share": 0.00395,
+          "national_share": 0.00267,
+          "lift": 1.48
+        },
+        {
+          "ministry": "OVERSEAS INDIAN AFFAIRS",
+          "count": 118,
+          "share": 0.0035,
+          "national_share": 0.00245,
+          "lift": 1.43
+        },
+        {
+          "ministry": "ATOMIC ENERGY",
+          "count": 259,
+          "share": 0.00769,
+          "national_share": 0.0054,
+          "lift": 1.42
+        },
+        {
+          "ministry": "CIVIL AVIATION",
+          "count": 1420,
+          "share": 0.04217,
+          "national_share": 0.03128,
+          "lift": 1.35
+        }
+      ]
+    },
+    {
+      "state": "Telangana",
+      "total_questions": 381,
+      "starred_count": 14,
+      "unstarred_count": 367,
+      "unique_mps": 3,
+      "unique_ministries": 46,
+      "by_lok_sabha": {
+        "16": 381
+      },
+      "by_year": {
+        "2015": 81,
+        "2016": 116,
+        "2017": 87,
+        "2018": 85,
+        "2019": 12
+      },
+      "top_ministries": [
+        {
+          "ministry": "FINANCE",
+          "count": 37
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 23
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 23
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 21
+        },
+        {
+          "ministry": "CHEMICALS AND FERTILIZERS",
+          "count": 18
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 17
+        },
+        {
+          "ministry": "CIVIL AVIATION",
+          "count": 17
+        },
+        {
+          "ministry": "POWER",
+          "count": 15
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "KOTHA PRABHAKAR",
+          "party": "TRS",
+          "count": 375
+        },
+        {
+          "mp_name": "DAYAKAR PASUNOORI",
+          "party": "TRS",
+          "count": 5
+        },
+        {
+          "mp_name": "KADIYAM SRIHARI",
+          "party": "TRS",
+          "count": 1
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "TRS",
+          "count": 381
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 5,
+        "matched": 374,
+        "no_match": 2
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "FINANCE",
+          "count": 37,
+          "share": 0.09711,
+          "national_share": 0.07192,
+          "lift": 1.35
+        }
+      ]
+    },
+    {
+      "state": "Tripura",
+      "total_questions": 998,
+      "starred_count": 77,
+      "unstarred_count": 921,
+      "unique_mps": 5,
+      "unique_ministries": 52,
+      "by_lok_sabha": {
+        "13": 86,
+        "14": 12,
+        "15": 309,
+        "16": 591
+      },
+      "by_year": {
+        "1999": 3,
+        "2000": 54,
+        "2001": 26,
+        "2003": 3,
+        "2004": 9,
+        "2005": 2,
+        "2006": 1,
+        "2010": 50,
+        "2011": 68,
+        "2012": 119,
+        "2013": 72,
+        "2014": 76,
+        "2015": 128,
+        "2016": 142,
+        "2017": 107,
+        "2018": 120,
+        "2019": 18
+      },
+      "top_ministries": [
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 75
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 66
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 58
+        },
+        {
+          "ministry": "FINANCE",
+          "count": 53
+        },
+        {
+          "ministry": "LABOUR AND EMPLOYMENT",
+          "count": 51
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 46
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 43
+        },
+        {
+          "ministry": "COMMERCE AND INDUSTRY",
+          "count": 39
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "KHAGEN DAS",
+          "party": "CPM",
+          "count": 319
+        },
+        {
+          "mp_name": "JITENDRA CHAUDHURY",
+          "party": "CPM",
+          "count": 301
+        },
+        {
+          "mp_name": "SANKAR PRASAD DATTA",
+          "party": "CPM",
+          "count": 295
+        },
+        {
+          "mp_name": "SAMAR CHOWDHURY",
+          "party": "CPM",
+          "count": 80
+        },
+        {
+          "mp_name": "BAJU BAN RIYAN",
+          "party": "CPM",
+          "count": 6
+        },
+        {
+          "mp_name": "KHAGEN DAS",
+          "party": "CPI(M)",
+          "count": 3
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "CPM",
+          "count": 1001
+        },
+        {
+          "name": "CPI(M)",
+          "count": 3
+        }
+      ],
+      "source_coverage": {
+        "matched": 996,
+        "no_match": 2
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "TRIBAL AFFAIRS",
+          "count": 28,
+          "share": 0.02806,
+          "national_share": 0.0087,
+          "lift": 3.22
+        },
+        {
+          "ministry": "LABOUR AND EMPLOYMENT",
+          "count": 51,
+          "share": 0.0511,
+          "national_share": 0.02154,
+          "lift": 2.37
+        },
+        {
+          "ministry": "CHEMICALS AND FERTILIZERS",
+          "count": 32,
+          "share": 0.03206,
+          "national_share": 0.01631,
+          "lift": 1.97
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 66,
+          "share": 0.06613,
+          "national_share": 0.04623,
+          "lift": 1.43
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 75,
+          "share": 0.07515,
+          "national_share": 0.05381,
+          "lift": 1.4
+        },
+        {
+          "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+          "count": 36,
+          "share": 0.03607,
+          "national_share": 0.02827,
+          "lift": 1.28
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 46,
+          "share": 0.04609,
+          "national_share": 0.03888,
+          "lift": 1.19
+        },
+        {
+          "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+          "count": 29,
+          "share": 0.02906,
+          "national_share": 0.02511,
+          "lift": 1.16
+        }
+      ]
+    },
+    {
+      "state": "Uttar Pradesh",
+      "total_questions": 45432,
+      "starred_count": 4236,
+      "unstarred_count": 41196,
+      "unique_mps": 241,
+      "unique_ministries": 59,
+      "by_lok_sabha": {
+        "13": 8663,
+        "14": 10722,
+        "15": 14745,
+        "16": 11302
+      },
+      "by_year": {
+        "1999": 9,
+        "2000": 2743,
+        "2001": 2189,
+        "2002": 1969,
+        "2003": 1736,
+        "2004": 1461,
+        "2005": 3267,
+        "2006": 2406,
+        "2007": 2046,
+        "2008": 1421,
+        "2009": 1804,
+        "2010": 3310,
+        "2011": 3066,
+        "2012": 3475,
+        "2013": 2776,
+        "2014": 1619,
+        "2015": 2502,
+        "2016": 2731,
+        "2017": 2142,
+        "2018": 2304,
+        "2019": 456
+      },
+      "top_ministries": [
+        {
+          "ministry": "FINANCE",
+          "count": 3196
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 2928
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 2728
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 2507
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 2377
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 2275
+        },
+        {
+          "ministry": "COMMUNICATIONS AND INFORMATION TECHNOLOGY",
+          "count": 1833
+        },
+        {
+          "ministry": "PETROLEUM AND NATURAL GAS",
+          "count": 1653
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "DHARMENDRA YADAV",
+          "party": "SP",
+          "count": 1997
+        },
+        {
+          "mp_name": "RAVI PRAKASH VERMA",
+          "party": "SP",
+          "count": 1436
+        },
+        {
+          "mp_name": "ASHOK KUMAR RAWAT",
+          "party": "BSP",
+          "count": 1066
+        },
+        {
+          "mp_name": "FEROZE VARUN GANDHI",
+          "party": "BJP",
+          "count": 1058
+        },
+        {
+          "mp_name": "KUWAR HARIVANSH SINGH",
+          "party": "AD",
+          "count": 1039
+        },
+        {
+          "mp_name": "CHANDRA BHUSHAN SINGH (MUNNOO BABU)",
+          "party": "SP",
+          "count": 889
+        },
+        {
+          "mp_name": "RAJKUMARI RATNA SINGH",
+          "party": "INC",
+          "count": 884
+        },
+        {
+          "mp_name": "CHANDRA NATH SINGH",
+          "party": "SP",
+          "count": 844
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "SP",
+          "count": 17691
+        },
+        {
+          "name": "BJP",
+          "count": 17191
+        },
+        {
+          "name": "BSP",
+          "count": 9766
+        },
+        {
+          "name": "INC",
+          "count": 4844
+        },
+        {
+          "name": "AD",
+          "count": 1110
+        },
+        {
+          "name": "RLD",
+          "count": 998
+        },
+        {
+          "name": "ABLTC",
+          "count": 558
+        },
+        {
+          "name": "IND",
+          "count": 272
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 236,
+        "matched": 45150,
+        "no_match": 46
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+          "count": 1435,
+          "share": 0.03159,
+          "national_share": 0.02511,
+          "lift": 1.26
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 2928,
+          "share": 0.06445,
+          "national_share": 0.05381,
+          "lift": 1.2
+        },
+        {
+          "ministry": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
+          "count": 626,
+          "share": 0.01378,
+          "national_share": 0.01175,
+          "lift": 1.17
+        },
+        {
+          "ministry": "PANCHAYATI RAJ",
+          "count": 187,
+          "share": 0.00412,
+          "national_share": 0.00356,
+          "lift": 1.16
+        },
+        {
+          "ministry": "PETROLEUM AND NATURAL GAS",
+          "count": 1653,
+          "share": 0.03638,
+          "national_share": 0.03224,
+          "lift": 1.13
+        },
+        {
+          "ministry": "HOUSING AND URBAN AFFAIRS",
+          "count": 1341,
+          "share": 0.02952,
+          "national_share": 0.02644,
+          "lift": 1.12
+        },
+        {
+          "ministry": "DRINKING WATER AND SANITATION",
+          "count": 245,
+          "share": 0.00539,
+          "national_share": 0.00484,
+          "lift": 1.11
+        },
+        {
+          "ministry": "WOMEN AND CHILD DEVELOPMENT",
+          "count": 494,
+          "share": 0.01087,
+          "national_share": 0.00986,
+          "lift": 1.1
+        }
+      ]
+    },
+    {
+      "state": "Uttarakhand",
+      "total_questions": 1452,
+      "starred_count": 106,
+      "unstarred_count": 1346,
+      "unique_mps": 16,
+      "unique_ministries": 53,
+      "by_lok_sabha": {
+        "13": 4,
+        "14": 410,
+        "15": 438,
+        "16": 600
+      },
+      "by_year": {
+        "2003": 4,
+        "2004": 68,
+        "2005": 125,
+        "2006": 109,
+        "2007": 44,
+        "2008": 61,
+        "2009": 47,
+        "2010": 80,
+        "2011": 111,
+        "2012": 93,
+        "2013": 89,
+        "2014": 76,
+        "2015": 195,
+        "2016": 167,
+        "2017": 81,
+        "2018": 83,
+        "2019": 19
+      },
+      "top_ministries": [
+        {
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "count": 120
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 114
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 106
+        },
+        {
+          "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+          "count": 82
+        },
+        {
+          "ministry": "DEFENCE",
+          "count": 75
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 71
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 67
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 64
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "RAMESH POKHRIYAL NISHANK",
+          "party": "BJP",
+          "count": 389
+        },
+        {
+          "mp_name": "K.C. SINGH BABA",
+          "party": "INC",
+          "count": 250
+        },
+        {
+          "mp_name": "BACHI SINGH RAWAT",
+          "party": "BJP",
+          "count": 177
+        },
+        {
+          "mp_name": "SATPAL MAHARAJ",
+          "party": "INC",
+          "count": 138
+        },
+        {
+          "mp_name": "K. C. SINGH BABA",
+          "party": "INC",
+          "count": 126
+        },
+        {
+          "mp_name": "(MAJ GEN (RETD.) ) BHUWAN CHANDRA KHANDURI (AVSM)",
+          "party": "BJP",
+          "count": 104
+        },
+        {
+          "mp_name": "MAJ. GEN. ( RETD) BHUWAN CHANDRA KHANDURI (AVSM)",
+          "party": "BJP",
+          "count": 94
+        },
+        {
+          "mp_name": "AJAY TAMTA",
+          "party": "BJP",
+          "count": 69
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "BJP",
+          "count": 906
+        },
+        {
+          "name": "INC",
+          "count": 554
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 4,
+        "matched": 1447,
+        "no_match": 1
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+          "count": 34,
+          "share": 0.02342,
+          "national_share": 0.00307,
+          "lift": 7.62
+        },
+        {
+          "ministry": "AYUSH",
+          "count": 27,
+          "share": 0.0186,
+          "national_share": 0.00247,
+          "lift": 7.53
+        },
+        {
+          "ministry": "ENVIRONMENT AND FORESTS",
+          "count": 120,
+          "share": 0.08264,
+          "national_share": 0.03389,
+          "lift": 2.44
+        },
+        {
+          "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+          "count": 82,
+          "share": 0.05647,
+          "national_share": 0.02827,
+          "lift": 2.0
+        },
+        {
+          "ministry": "DEFENCE",
+          "count": 75,
+          "share": 0.05165,
+          "national_share": 0.02735,
+          "lift": 1.89
+        },
+        {
+          "ministry": "YOUTH AFFAIRS AND SPORTS",
+          "count": 27,
+          "share": 0.0186,
+          "national_share": 0.01118,
+          "lift": 1.66
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 114,
+          "share": 0.07851,
+          "national_share": 0.05107,
+          "lift": 1.54
+        },
+        {
+          "ministry": "TOURISM",
+          "count": 31,
+          "share": 0.02135,
+          "national_share": 0.01464,
+          "lift": 1.46
+        }
+      ]
+    },
+    {
+      "state": "West Bengal",
+      "total_questions": 19729,
+      "starred_count": 1916,
+      "unstarred_count": 17813,
+      "unique_mps": 114,
+      "unique_ministries": 59,
+      "by_lok_sabha": {
+        "13": 4975,
+        "14": 6171,
+        "15": 5021,
+        "16": 3562
+      },
+      "by_year": {
+        "1999": 10,
+        "2000": 1187,
+        "2001": 1116,
+        "2002": 1319,
+        "2003": 1307,
+        "2004": 920,
+        "2005": 1680,
+        "2006": 1248,
+        "2007": 1309,
+        "2008": 939,
+        "2009": 685,
+        "2010": 1392,
+        "2011": 952,
+        "2012": 1154,
+        "2013": 875,
+        "2014": 668,
+        "2015": 823,
+        "2016": 640,
+        "2017": 663,
+        "2018": 749,
+        "2019": 93
+      },
+      "top_ministries": [
+        {
+          "ministry": "FINANCE",
+          "count": 1486
+        },
+        {
+          "ministry": "HEALTH AND FAMILY WELFARE",
+          "count": 1100
+        },
+        {
+          "ministry": "RAILWAYS",
+          "count": 1076
+        },
+        {
+          "ministry": "HOME AFFAIRS",
+          "count": 974
+        },
+        {
+          "ministry": "AGRICULTURE",
+          "count": 896
+        },
+        {
+          "ministry": "HUMAN RESOURCE DEVELOPMENT",
+          "count": 858
+        },
+        {
+          "ministry": "COMMERCE AND INDUSTRY",
+          "count": 730
+        },
+        {
+          "ministry": "PETROLEUM AND NATURAL GAS",
+          "count": 708
+        }
+      ],
+      "top_mps": [
+        {
+          "mp_name": "ADHIR RANJAN CHOWDHURY",
+          "party": "INC",
+          "count": 1932
+        },
+        {
+          "mp_name": "ACHARIA BASUDEB",
+          "party": "CPM",
+          "count": 1391
+        },
+        {
+          "mp_name": "PRABODH PANDA",
+          "party": "CPI",
+          "count": 1023
+        },
+        {
+          "mp_name": "NARAHARI MAHATO",
+          "party": "AIFB",
+          "count": 821
+        },
+        {
+          "mp_name": "SUNIL KHAN",
+          "party": "CPM",
+          "count": 809
+        },
+        {
+          "mp_name": "GURUDAS DASGUPTA",
+          "party": "CPI",
+          "count": 788
+        },
+        {
+          "mp_name": "NRIPENDRA NATH ROY",
+          "party": "AIFB",
+          "count": 630
+        },
+        {
+          "mp_name": "MANOHAR TIRKEY",
+          "party": "RSP",
+          "count": 595
+        }
+      ],
+      "top_parties": [
+        {
+          "name": "CPM",
+          "count": 6440
+        },
+        {
+          "name": "AITC",
+          "count": 4107
+        },
+        {
+          "name": "INC",
+          "count": 3251
+        },
+        {
+          "name": "CPI",
+          "count": 2658
+        },
+        {
+          "name": "AIFB",
+          "count": 2540
+        },
+        {
+          "name": "RSP",
+          "count": 2353
+        },
+        {
+          "name": "FBL",
+          "count": 747
+        },
+        {
+          "name": "CPI(M)",
+          "count": 31
+        }
+      ],
+      "source_coverage": {
+        "ambiguous": 107,
+        "matched": 19607,
+        "no_match": 15
+      },
+      "over_indexed_ministries": [
+        {
+          "ministry": "DISINVESTMENT",
+          "count": 97,
+          "share": 0.00492,
+          "national_share": 0.00182,
+          "lift": 2.7
+        },
+        {
+          "ministry": "STEEL",
+          "count": 295,
+          "share": 0.01495,
+          "national_share": 0.00752,
+          "lift": 1.99
+        },
+        {
+          "ministry": "COAL",
+          "count": 532,
+          "share": 0.02697,
+          "national_share": 0.01404,
+          "lift": 1.92
+        },
+        {
+          "ministry": "HEAVY INDUSTRIES AND PUBLIC ENTERPRISES",
+          "count": 282,
+          "share": 0.01429,
+          "national_share": 0.00798,
+          "lift": 1.79
+        },
+        {
+          "ministry": "LABOUR AND EMPLOYMENT",
+          "count": 603,
+          "share": 0.03056,
+          "national_share": 0.02154,
+          "lift": 1.42
+        },
+        {
+          "ministry": "CHEMICALS AND FERTILIZERS",
+          "count": 432,
+          "share": 0.0219,
+          "national_share": 0.01631,
+          "lift": 1.34
+        },
+        {
+          "ministry": "WOMEN AND CHILD DEVELOPMENT",
+          "count": 258,
+          "share": 0.01308,
+          "national_share": 0.00986,
+          "lift": 1.33
+        },
+        {
+          "ministry": "FOOD PROCESSING INDUSTRIES",
+          "count": 110,
+          "share": 0.00558,
+          "national_share": 0.00477,
+          "lift": 1.17
+        }
+      ]
+    }
+  ]
+}
